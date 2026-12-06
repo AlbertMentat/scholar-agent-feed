@@ -1,13 +1,13 @@
-# 📚 学术研究进展分析 - 2026-12-06
+# 📚 学术研究进展分析 - 2026-12-07
 
-**分析论文数**: 31 篇 | **涵盖主题**: 3 个
-**论文详情**: [papers_2026-12-06.md](papers_2026-12-06.md)
+**分析论文数**: 30 篇 | **涵盖主题**: 3 个
+**论文详情**: [papers_2026-12-07.md](papers_2026-12-07.md)
 
 ---
 
 ## 📑 目录
 
-- [LLM (大语言模型)](#llm-大语言模型) (14 篇)
+- [LLM (大语言模型)](#llm-大语言模型) (11 篇)
 - [MLLM (多模态大语言模型)](#mllm-多模态大语言模型) (9 篇)
 - [EEG / BCI (脑电与脑机接口)](#eeg--bci-脑电与脑机接口) (10 篇)
 
@@ -15,32 +15,27 @@
 
 ## 🔬 LLM (大语言模型)
 
-*本主题共 14 篇相关论文*
+*本主题共 11 篇相关论文*
 
 **高度相关论文:**
 
-- [1] **Evidence-grounded LLM -assisted framework for policy-informed decision support in dynamic line rating**
-  > This paper proposes an evidence-grounded, large language model ( LLM )-assisted framework for policy-informed decision support concerning Dynamic Line...
+- [1] **CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows**
+  > Large language model ( LLM ) agents show strong promise for automating mechanical part development, from reading drawings and standards to computer-ai...
 
-- [2] **CSLHA: Adaptive Edge-Cloud Collaborative Scheduling with Lightweight Hardware-Aware for Efficient Multimodal LLM Inference**
-  > In this paper, we propose CSLHA, a novel framework for efficient MLLM inference across heterogeneous edge-cloud systems. First, we … Second, we develo...
+- [2] **Orchestration-Level Prompt-Injection Defense for Multi-Agent LLM Systems: Placement, Linguistic Limits of Detection, and Measurement Reliability**
+  > Large language model ( LLM ) agents read tool outputs, retrieved memory, and other agents’ messages in the same context as their instructions, so prom...
 
-- [3] **LLM -PLD: An LLM -Guided Framework for Interpretable Path-Loss Discovery in Open RAN Digital Twins**
-  > This study proposes and validates LLM -guided Path-Loss Discovery ( LLM -PLD), a two-stage framework that uses an open-weight large language model ( L...
+**相关论文** (9 篇):
 
-**相关论文** (11 篇):
-
-- [4] Generative AI in Instructional Problem-Solving Structures: A Systematic Review of LLM -Based Applications Across Well-and Ill-Structured Problems
-- [5] Tracing LLM Bias across Training: an Empirical Study on Bias Emergence, Training Configurations, and Mechanisms
-- [6] Statistical Inference with LLM -Generated Synthetic Survey Data: A Review of Methods, Challenges, and Future Directions
-- [7] LAPM: Lightweight Alignment Projection Modules for Dimensionality Reduction in Multimodal Retrieval
-- [8] Evaluating Open-Ended Decision-Making with LLM -as-Environment
-- [9] LLM Judges Can Encode More About Summary Quality Than Their Scores Report
-- [10] LLM Information Fiduciaries Improve Negotiation Outcomes
-- [11] … -Grounded, Retrieval-Augmented Multimedia Platform for Machine Translation and Digital Preservation of Bakumpai, a Low-Resource Indonesian Language
-- [12] A Roadmap Toward Safety-Aligned MED-VQA Evaluation
-- [13] LLM -Based Agentic AI in Manufacturing: A Scoping Review of Applications, System Designs and Evaluation Practices
-- [14] GeoAnalysisAgent: a reliability-oriented LLM agent for autonomous geospatial analysis workflows
+- [3] Seen but Overruled: Why Multimodal LLM Judges Miss Visual Errors and What Repairs Them
+- [4] HKIPP-Agent: An LLM -based multi-agent framework via heterogeneous knowledge decoupling for adaptive machining process planning
+- [5] LLM -Assisted Exploration of Equally Good Concept Bottleneck Models
+- [6] LLM and blockchain-empowered vibe manufacturing: Framework, operation and incentive design
+- [7] A modular, LLM -assisted pipeline for accelerating scoping review drafting
+- [8] Comment on “Performance of large language models in reporting oral health concerns and side effects in head and neck cancer: a comparative study”
+- [9] Making synthetic tables semantically valid via LLM constraints
+- [10] SimRA- LLM : Simulator-gated synthesis of remedial actions with verifier-guided refinement for power systems
+- [11] An LLM -driven framework for product innovation design using online review data
 
 
 ---
@@ -49,20 +44,14 @@
 
 *本主题共 9 篇相关论文*
 
-**高度相关论文:**
+**相关论文** (4 篇):
 
-- [2] **CSLHA: Adaptive Edge-Cloud Collaborative Scheduling with Lightweight Hardware-Aware for Efficient Multimodal LLM Inference**
-  > In this paper, we propose CSLHA, a novel framework for efficient MLLM inference across heterogeneous edge-cloud systems. First, we … Second, we develo...
+- [12] Words to Masks: Pixel Grounding by Reading Out Pretrained MLLM Representations
+- [13] MAB-Sparse: Accelerating MLLM Prefill via Modality-Aware Balanced N: M Activation Sparsity
+- [14] MLLM Makes Strong Backbone for Multi-Modal Object Detection
+- [15] MLLM -Edit: Benchmarking Image Forgery Detection and Localization under MLLM -based Editing
 
-**相关论文** (5 篇):
-
-- [15] MLLM -as-an-Annotator: Online Video Annotation for On-Policy Self Distillation
-- [16] Dahlia: An MLLM -Based Metric for Fine-Grained Text-Audio Alignment in Text-to-Audio Generation
-- [7] LAPM: Lightweight Alignment Projection Modules for Dimensionality Reduction in Multimodal Retrieval
-- [17] Response-aware trigger injection for MLLM copyright tracking
-- [18] Weak Labels Suffice to Read Out Event Response Patterns from Frozen MLLM Neurons
-
-**其他提及** (3 篇): [19, 20, 21]
+**其他提及** (5 篇): [16, 17, 18, 19, 20]
 
 
 ---
@@ -71,39 +60,34 @@
 
 *本主题共 10 篇相关论文*
 
-**高度相关论文:**
+**相关论文** (10 篇):
 
-- [22] **UniEQA: Benchmarking Hierarchical EEG Understanding through a Unified Question-Answering Formulation**
-  > We construct UniEQA, a large-scale EEG -QA benchmark that transforms 14 heterogeneous public EEG datasets across clinical, BCI, cognitive, affective, ...
-
-**相关论文** (9 篇):
-
-- [23] A Multi-Stage Fusion Approach for Prefrontal EEG –FNIRS-Based Affective Disorder Assessment
-- [24] Event-based epileptic seizure prediction via multidimensional EEG feature fusion and hidden Markov modeling
-- [25] Early EEG findings and ICANS severity following CAR T-cell therapy
-- [26] EEG Signal Processing in Healthcare, Cognitive Neuroscience, and Medical Diagnosis
-- [27] Parametric removal of hardware-induced square-like artifacts in EEG signals
-- [28] EEG -Derived Brain Network Metrics for Cognitive Outcomes in Epilepsy: A Scoping Review
-- [29] EyeSort: an EEGLAB‑integrated toolbox for behaviorally informed event marking in EEG ‑EM co‑registered reading data
-- [30] COMET: Framework for EEG Short–Form Video Addiction Cross–Subject Classification
-- [31] Soft-Gated Feature Decomposition for EEG -Based Cross-Subject Emotion Recognition
+- [21] An Explainable Swin-Inspired EEG Rhythm-Flow Model for Candidate Depression Biomarker Discovery
+- [22] Region-informed federated learning for cross-dataset EEG -based Parkinson's disease classification
+- [23] Conditional variational Bayesian hierarchical optimization network for EEG -based emotion recognition
+- [24] Functional group driven binary-guest amylose complexation, release, and emotion-related EEG responses
+- [25] Multi-modal contrastive learning for cross-subject adaptation driving vigilance prediction using hybrid facial and EEG signals
+- [26] Strong EEG Decoding without EEG -Specific Pretraining: A Simple Reversible Interface for Vision Backbones
+- [27] Hybrid Machine Learning Approaches for EEG Feature Extraction: A Semi-Systematic Review of Methods, Fusion Strategies, and Emerging Directions
+- [28] Neuroengineering Methods for the Identification of EEG and MEG Biomarkers for Dementia
+- [29] Comparative Evaluation of Artefact Removal Methods for Low-Density EEG in Biomedical Applications
+- [30] Security and privacy of EEG -based brain-computer interfaces: A comprehensive review of adversarial threats, attack taxonomy, and defense strategies
 
 
 ---
 
 ## 📊 统计
 
-- **LLM (大语言模型)**: 14 篇
+- **LLM (大语言模型)**: 11 篇
 - **MLLM (多模态大语言模型)**: 9 篇
 - **EEG / BCI (脑电与脑机接口)**: 10 篇
 
 ### 关键词命中分布
 
-- **LLM**: 13 篇
+- **LLM**: 11 篇
 - **EEG**: 10 篇
 - **MLLM**: 9 篇
-- **Large Language Model**: 5 篇
-- **BCI**: 1 篇
+- **Large Language Model**: 3 篇
 
 ---
-*生成时间: 2026-12-06 05:32:57*
+*生成时间: 2026-12-07 05:30:56*
