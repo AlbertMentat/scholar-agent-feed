@@ -1,7 +1,7 @@
-# 📚 学术研究进展分析 - 2026-12-13
+# 📚 学术研究进展分析 - 2026-12-14
 
 **分析论文数**: 32 篇 | **涵盖主题**: 4 个
-**论文详情**: [papers_2026-12-13.md](papers_2026-12-13.md)
+**论文详情**: [papers_2026-12-14.md](papers_2026-12-14.md)
 
 ---
 
@@ -31,17 +31,17 @@
 
 **相关论文** (11 篇):
 
-- [4] From Software Engineer to Vibe Coder: How LLMs are Redefining Computer Programming
-- [5] LLM Sycophancy Follows Who Claims to Know, Not Who Is Judged to Know
-- [6] ForeAct: Training Autoregressive LLM Agents to Look Ahead, Not by Searching
-- [7] Poppins: Why Move So Many Bytes? Accelerating Serverless LLM Cold Starts with Lossless Compressio
-- [8] The Shelf Life of LLM Findings
+- [4] LLM -driven bridge siting and span arrangement in complex terrain via semantic representation and visual-geometric feedback
+- [5] ForeAct: Training Autoregressive LLM Agents to Look Ahead, Not by Searching
+- [6] ShadowSched: Optimizing LLM Scheduling Continually with In-Production Shadow Simulation
+- [7] LLM Evaluation Discrepancies and How to Prevent Them
+- [8] Poppins: Why Move So Many Bytes? Accelerating Serverless LLM Cold Starts with Lossless Compressio
 - [9] OpticsLab: Can LLM Agents Run Laboratory Experiments?
-- [10] Heuristic-driven deliberative reasoning for long-horizon planning with large language models
-- [11] LLM -driven bridge siting and span arrangement in complex terrain via semantic representation and visual-geometric feedback
-- [12] LLM Evaluation Discrepancies and How to Prevent Them
-- [13] ShadowSched: Optimizing LLM Scheduling Continually with In-Production Shadow Simulation
-- [14] Well Written but Not Always Faithful: A Blinded Multi - Model Comparison of Large Language Model –Generated and Author-Written Abstracts of Radiology Review
+- [10] From Software Engineer to Vibe Coder: How LLMs are Redefining Computer Programming
+- [11] Well Written but Not Always Faithful: A Blinded Multi - Model Comparison of Large Language Model –Generated and Author-Written Abstracts of Radiology Review
+- [12] Heuristic-driven deliberative reasoning for long-horizon planning with large language models
+- [13] LLM Sycophancy Follows Who Claims to Know, Not Who Is Judged to Know
+- [14] The Shelf Life of LLM Findings
 
 
 ---
@@ -57,9 +57,9 @@
 
 **相关论文** (3 篇):
 
-- [4] From Software Engineer to Vibe Coder: How LLMs are Redefining Computer Programming
-- [15] Debate Judge: Adversarial Multi-Agent MLLM Reasoning for Hateful Meme Detection on a Commodity GPU≤ 16 GB
-- [16] D2-CD: Dual-role dual-path head-level contrastive decoding for mitigating MLLM hallucination
+- [15] D2-CD: Dual-role dual-path head-level contrastive decoding for mitigating MLLM hallucination
+- [16] Debate Judge: Adversarial Multi-Agent MLLM Reasoning for Hateful Meme Detection on a Commodity GPU≤ 16 GB
+- [10] From Software Engineer to Vibe Coder: How LLMs are Redefining Computer Programming
 
 **其他提及** (6 篇): [17, 18, 19, 20, 21, 22]
 
@@ -77,15 +77,15 @@
 
 **相关论文** (9 篇):
 
-- [24] A multi-task learning framework for continuous seizure detection and type classification from multi-center EEG data
-- [25] Predicting Cognitive Workload in Air Traffic Control Using EEG Signals and Machine Learning: A Systematic Literature Review
-- [26] A framework for auditory reconstruction using EEG classification embeddings via conditional diffusion
-- [27] Low-Rank Stochastic Perturbation for robust EEG -based visual decoding under uncertain neural observations
-- [28] HiFuse: A Hierarchical Visual Fusion Framework for Unified EEG Visual Decoding
-- [29] Dynamic window optimization for EEG -based emotion recognition using Soft Actor–Critic network
-- [30] Insights from EEG experiments and text mining: Unlocking the role of emotions on user engagement in destination public opinion events
+- [24] HiFuse: A Hierarchical Visual Fusion Framework for Unified EEG Visual Decoding
+- [25] Low-Rank Stochastic Perturbation for robust EEG -based visual decoding under uncertain neural observations
+- [26] A multi-task learning framework for continuous seizure detection and type classification from multi-center EEG data
+- [27] Insights from EEG experiments and text mining: Unlocking the role of emotions on user engagement in destination public opinion events
+- [28] MoDREA-PNet: An EEG -Based Depression Screening Network with Adaptive Dual-Path Pretraining
+- [29] A framework for auditory reconstruction using EEG classification embeddings via conditional diffusion
+- [30] Dynamic window optimization for EEG -based emotion recognition using Soft Actor–Critic network
 - [31] Deep Learning-Based Decoding of Visual Categories from EEG via CLIP Semantic Alignment
-- [32] MoDREA-PNet: An EEG -Based Depression Screening Network with Adaptive Dual-Path Pretraining
+- [32] Predicting Cognitive Workload in Air Traffic Control Using EEG Signals and Machine Learning: A Systematic Literature Review
 
 
 ---
@@ -119,4 +119,4 @@
 - **Multimodal Large Language Model**: 1 篇
 
 ---
-*生成时间: 2026-12-13 13:23:41*
+*生成时间: 2026-12-14 12:38:11*
