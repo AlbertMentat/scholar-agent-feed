@@ -1,133 +1,147 @@
-# 📚 学术研究进展分析 - 2026-12-17
+# 📚 学术研究进展分析 - 2026-12-18
 
-**分析论文数**: 183 篇 | **涵盖主题**: 5 个
-**论文详情**: [papers_2026-12-17.md](papers_2026-12-17.md)
+**分析论文数**: 163 篇 | **涵盖主题**: 6 个
+**论文详情**: [papers_2026-12-18.md](papers_2026-12-18.md)
 
 ---
 
 ## 📑 目录
 
-- [LLM (大语言模型)](#llm-大语言模型) (148 篇)
-- [MLLM (多模态大语言模型)](#mllm-多模态大语言模型) (6 篇)
-- [EEG / BCI (脑电与脑机接口)](#eeg--bci-脑电与脑机接口) (11 篇)
+- [LLM (大语言模型)](#llm-大语言模型) (118 篇)
+- [MLLM (多模态大语言模型)](#mllm-多模态大语言模型) (11 篇)
+- [EEG / BCI (脑电与脑机接口)](#eeg--bci-脑电与脑机接口) (16 篇)
 - [EEG Foundation Models / Tokenization](#eeg-foundation-models--tokenization) (1 篇)
-- [Foundation Models (基础模型)](#foundation-models-基础模型) (22 篇)
+- [MI / ME (运动想象与运动执行)](#mi--me-运动想象与运动执行) (1 篇)
+- [Foundation Models (基础模型)](#foundation-models-基础模型) (24 篇)
 
 ---
 
 ## 🔬 LLM (大语言模型)
 
-*本主题共 148 篇相关论文*
+*本主题共 118 篇相关论文*
 
 **高度相关论文:**
 
-- [1] **DP-Prefix: Differentially Private Prefix Cache Sharing on LLM Serving Systems**
-  > Prefix caching allows large language model (LLM) serving systems to reuse key-value (KV) states computed for previous queries, reducing redundant pref...
+- [1] **Codebook-Aided JSCC for Image Transmission Toward MLLM -Based Understanding in IoV**
+  > Shared-prior-aided transmission is a promising way to improve image communication in Internet of Vehicles (IoV) systems under limited wireless resourc...
 
-- [2] **Self-Evolving LLM Counseling Agents with Auditable Human-in-the-Loop Control**
-  > Large language model (LLM) agents in client-facing services should improve without regressing on what already works, yet frequent revisions and shifti...
+- [2] **Not All Dot Products Are Equal: The Hidden MMA Arithmetic Design Space Drives Cross-Architecture LLM Inference Gaps**
+  > The same large language model (LLM), quantized to the same Microscaling (MX) floating-point format, produces different inference results on NVIDIA Hop...
 
-- [3] **What large language model responses to psychological tests can support: stability and language effects on attitude and mental-state measures**
-  > Large language models (LLMs) are increasingly used in psychological research as stand-ins for human participants and as respondents to psychological t...
+- [3] **ReTree: Reusing Target-Scored Branches for Training-Free Speculative Decoding to Accelerate LLM Inference**
+  > Speculative decoding accelerates large language model inference by drafting tokens cheaply and verifying them in parallel. When exact tree verificatio...
 
-- [4] **What's Lost in Leaderboards? Use-Case-Specific Criteria for Preference-Based LLM Leaderboards**
-  > Human preference-based leaderboards have become a central approach for evaluating generative AI (GenAI) models. However, these leaderboards record onl...
+- [4] **TRACE: A Three-block Reproducible Assessment Protocol for LLM-Conditioned Event Generators**
+  > Event-conditioned financial generators simulate stock prices with selected events removed. When a large language model (LLM) extracts event labels fro...
 
-- [5] **An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification**
-  > To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented g...
+- [5] **ModCue: Model-Based Failure Attribution for LLM-Based Multi-Agent Systems**
+  > In large language model (LLM)-based multi-agent systems, early errors propagate across turns before task failure. Failure attribution identifies the r...
 
-- [6] **Hidden Confidence: Certified LLM Judgment via Adaptive Representation Search**
-  > When a large language model (LLM) grades answers, which grades can we accept without human review? At similar levels of confidence, some grades closel...
+- [6] **PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking**
+  > Multi-bit watermarking enables source tracing of large language model (LLM) outputs. However, even a single bit error can lead to incorrect attributio...
 
-- [7] **From LLM Simulations to Targeting Decisions:Cross-Group Calibration**
-  > With few experimental observations per customer group, firms may overlook profitable targeting opportunities. We develop Cross-Group Calibration (CGC)...
+- [7] **CERTO: A NOVEL HYBRID LEXICAL-SEMANTIC HEURISTIC AND COOPERATIVE MULTI-LLM ENSEMBLE ARCHITECTURE ENGINEERED FOR CUSTOMER …**
+  > architecture for evidence-fused, multi - model forensic review classification. The framework … , secure API orchestration, and heterogeneous large lan...
 
-- [8] **CompJudge: Fine-Grained Comparative Evaluation using Multimodal LLM for Subject-Driven Generation**
-  > Subject-driven generation (SDG) evaluation using multi-modal LLMs (MLLMs) provides better interpretability and stronger alignment with human judgment ...
+- [8] **Automatic Clustering of Triggering Conditions for Active Safety System Failures**
+  > This thesis proposes a pipeline for automated driving event clustering using Multimodal Large Language Model ( MLLM ) generated scene descriptions. Vi...
 
-- [9] **Coordinated Participatory Sensing in Cities through Large Language Model Agents**
-  > Participatory sensing can extend urban observation beyond fixed monitoring infrastructure, but coordinating sensing needs with distributed participant...
+- [9] **NAVIS: An Authenticity-Aware Narrative Visual Storytelling System for Singapore's Cultural Heritage**
+  > NAVIS plans scenes, retrieves or generates candidate frames, verifies and reorders them, and composes context-aware narration using a multimodal large...
 
-- [10] **An LLM agent harness for plan-execution question answering in STEP-NC-based CNC machining**
-  > Conversational machine monitoring lets operators query the data of computer numerical control (CNC) machine tools in natural language. Current systems...
+- [10] **Joint Routing and Reasoning-Budget Optimization for Heterogeneous LLM Services**
+  > Large language model (LLM) inference services must balance response quality against the latency caused by reasoning at inference time. We study queuei...
 
-- [11] **Scalable Runtime Safety Enforcement for Tool-Using LLM Agents via Learned Safety Games**
-  > Tool-using large language model (LLM) agents increasingly operate as stateful software systems, making safe execution of external actions a key reliab...
+- [11] **CORE-VAD: Context-Aware Video Anomaly Detection Under Label Shift**
+  > Weakly Supervised Video Anomaly Detection (WSVAD) learns snippet-level anomaly detection from video-level labels and has achieved strong performance w...
 
-- [12] **Estimating LLM Serving Latency Near and Beyond the Training Data**
-  > Choosing hardware for serving a large language model (LLM) requires latency estimates for GPUs and models that have not been measured. In this work, w...
+**相关论文** (60 篇):
 
-**相关论文** (100 篇):
+- [12] On the Nonlinearity of Learning Rate Scaling for LLM Training
+- [13] Automated Space Mission Design via Agentic Loops
+- [14] LKG-RCA: LLM and Knowledge-Graph-Enhanced Fault Root-Cause Analysis for Complex Industrial Systems
+- [15] NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex
+- [16] How Fine-Grained Audience Profiling Shapes LLM Audience Simulation: A Study of Chinese Cultural Short Videos
+- [17] Sentence Filtering for Adaptive Retrieval-Augmented Generation in Multi-Hop Question Answering
+- [18] $\texttt{Multi}^2$: Hierarchical Multi-Agent Decision-Making with LLM-Based Agents in Interactive Environments
+- [19] Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech
+- [20] SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents
+- [21] Multi-Agent Memory Inconsistency: Where Factual Conflicts Disappear in LLM Agents
+- [22] Every Wrong Answer Counts: Distractor-Aware Psychometrics for Efficient LLM Benchmarking
+- [23] Silent Failures in Tool-Using LLM Agents
+- [24] Model Specializer: An Agentic System to Democratize LLM Fine-Tuning
+- [25] DarkPattern Teaming: Adaptive Discovery of LLM Dark Patterns in Multi-Turn Conversations
+- [26] Uncovering the Token Splitting Effect in Soft Prompts for Multi - Model LLM Training
+- [27] Learning to Extract Context for Context-Aware LLM Inference
+- [28] Knowledge or Memorisation? Weight-Space Programming on Post-Cutoff Tabular Data
+- [29] The Calibration Forward Is Part of the Artifact: Build Nondeterminism and Calibration-Execution Sensitivity in Weight-Only LLM Quantization
+- [30] NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses
+- [31] VeilGRPO: Observation-Masked GRPO for Robust Multi-Turn LLM Agents
+- 以及 [32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71]
 
-- [13] HistCaliper: A Scholar-Calibrated LLM Framework for Quantitative Historical Analysis via Idea Graph Induction
-- [14] Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning
-- [15] VeriMA: Memory-Enhanced LLM Agents for Verilog Code Generation
-- [16] Embedding Geometry Shapes LLM Routing: Tracing Failure Modes and Improving Generalization
-- [17] Easier to Mislead Than to Correct: Harmful and Beneficial Revision in LLM Conformity
-- [18] From Manuals to Worlds: Synthesizing Executable Enterprise Environments for LLM Agents
-- [19] Lumo-2-PT: Post-Training Lumo-2 for Fine-Grained Language Control
-- [20] SoloSpec: Turning Any LLM into Its Own Diffusion Drafter
-- [21] Residual Thinking Injection: Rethinking Soft Token Signals for LLM Reasoning Enhancement
-- [22] From Flat Logs to Causal Graphs: Hierarchical Failure Attribution for LLM-based Multi-Agent Systems
-- [23] Confidence-Routed Cascades From Encoders to Large Language Models for Fast Detection of Unsafe and Jailbreak Prompts
-- [24] DraftBridge: Bridging Neural Drafts and Context Reuse for Speculative Decoding
-- [25] TradingTeam: Programmatic Multi-Agent Orchestration for Financial Decision Making
-- [26] Beyond the Best Guess: Improving LLM Solution Coverage with Evolution Strategies
-- [27] When Theory of Mind Becomes Bargaining Power: Behavioral Profiles of LLM Negotiators
-- [28] Mind the Gap: A Diagnostic Study of Hybrid ICD Coding
-- [29] MIA: Runtime-Reconfigurable Access to Model Internals in LLM Inference Engines
-- [30] Expert-driven generation of synthetic longitudinal disease cohort data with agentic large language models
-- [31] How Communication Resource Disparities Hinder Cooperation and Coordination among Autonomous LLM Agents
-- [32] Validate, Diagnose, Distill: Meaning-First Evaluation of LLM Text Simplification for Accessible Psychosocial Counselling
-- 以及 [33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112]
-
-**其他提及** (36 篇): [113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142]...
+**其他提及** (47 篇): [72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101]...
 
 
 ---
 
 ## 🔬 MLLM (多模态大语言模型)
 
-*本主题共 6 篇相关论文*
+*本主题共 11 篇相关论文*
 
 **高度相关论文:**
 
-- [8] **CompJudge: Fine-Grained Comparative Evaluation using Multimodal LLM for Subject-Driven Generation**
-  > Subject-driven generation (SDG) evaluation using multi-modal LLMs (MLLMs) provides better interpretability and stronger alignment with human judgment ...
+- [1] **Codebook-Aided JSCC for Image Transmission Toward MLLM -Based Understanding in IoV**
+  > Shared-prior-aided transmission is a promising way to improve image communication in Internet of Vehicles (IoV) systems under limited wireless resourc...
 
-**相关论文** (3 篇):
+- [8] **Automatic Clustering of Triggering Conditions for Active Safety System Failures**
+  > This thesis proposes a pipeline for automated driving event clustering using Multimodal Large Language Model ( MLLM ) generated scene descriptions. Vi...
 
-- [149] Zero-Shot Mission-Level Evaluation for Aerial MLLM Agents
-- [92] ReSight: Agentic Tracking for Referring Video Object Segmentation
-- [150] Evaluating MLLM Self-Awareness via Sensorimotor Agency Matching
+- [9] **NAVIS: An Authenticity-Aware Narrative Visual Storytelling System for Singapore's Cultural Heritage**
+  > NAVIS plans scenes, retrieves or generates candidate frames, verifies and reorders them, and composes context-aware narration using a multimodal large...
 
-**其他提及** (2 篇): [151, 152]
+- [11] **CORE-VAD: Context-Aware Video Anomaly Detection Under Label Shift**
+  > Weakly Supervised Video Anomaly Detection (WSVAD) learns snippet-level anomaly detection from video-level labels and has achieved strong performance w...
+
+**相关论文** (2 篇):
+
+- [119] VisionTrim: Unified Vision Token Compression for Training-Free MLLM Acceleration
+- [120] MEMFND: MLLM Enhancements for Early Multimodal Fake News Detection
+
+**其他提及** (5 篇): [121, 122, 123, 124, 125]
 
 
 ---
 
 ## 🔬 EEG / BCI (脑电与脑机接口)
 
-*本主题共 11 篇相关论文*
+*本主题共 16 篇相关论文*
 
 **高度相关论文:**
 
-- [153] **NERVE: Noise-Variability-Robust EEG Foundation Model with Soft Electrode-Cortical Interactions**
-  > Electroencephalography (EEG) is central to brain-computer interfaces (BCIs) and many clinical applications, measuring electrical brain activity. Recen...
+- [126] **CHORD: A State-Space EEG Foundation Model with Low-Rank Cross-Channel Coupling**
+  > Electroencephalography (EEG) non-invasively records brain activity with millisecond-scale temporal resolution, and advances in deep learning have broa...
 
-- [154] **MIND-EEG: Scaling EEG Foundation Models with 800k Hours of Heterogeneous Data**
-  > Whether electroencephalography (EEG) foundation models (FMs) improve consistently with increasing pretraining data and model capacity remains an open ...
+- [127] **Motor Imagery EEG Signal Classification Using Machine Learning for Brain-Computer Interfaces: A Comparative Analysis**
+  > This paper focuses on the classification of motor imagery for EEG-based brain-computer interface (BCI) applications using machine learning. This techn...
 
-**相关论文** (6 篇):
+- [128] **The power of simplicity: band power outperforms frozen EEG embeddings in a controlled temporal test**
+  > EEG foundation models often encode short windows independently. Can a readout use the resulting sequence of vectors to detect how periods of strong an...
 
-- [155] Decoding User Satisfaction from EEG During Generated Image Evaluation
-- [156] UFOP-EEG: A two-session eight-channel dry-electrode EEG dataset for biometric and motor-task analysis
-- [157] An Adaptive EEG Learning Framework for Early Mild Cognitive Impairment Detection Using Knowledge Distillation
-- [158] STAR-EEG: Sparse-to-Dense Topology-Aware Residual Learning for EEG Reconstruction
-- [159] QSTSENet: Lightweight Quantum Hybrid Architecture for EEG-based Cognitive Workload Detection
-- [160] DeCaF: Decoder-Calibrated Flow Matching Preserves Stimulus Information in Synthetic Visual EEG
+**相关论文** (11 篇):
 
-**其他提及** (3 篇): [161, 162, 163]
+- [129] EEG Dataset-based Transformer Models for Automatic Detection of Schizophrenia-related Brain Disorders
+- [130] Fuzzy Logic-Driven EEG Model for Real-Time Cognitive Profiling in Adaptive Learning
+- [131] Scalable machine learning techniques for epileptic seizure recognition using big data EEG analytics
+- [132] SMARTNet: Signal Mapping and Adaptive Recognition Technique Network for Detecting Harmful EEG Patterns
+- [133] NeuroMDD: Frontal EEG Biomarker Discovery and Cross-Dataset Replication for Major Depressive Disorder
+- [134] EEG -based Profiles and Their Cognitive and Clinical Correlates in Individuals at Clinical High Risk for Psychosis
+- [135] Hyperscanning EEG Study of Shared Moral Decision‐Making: Neural Oscillations and Cognitive‐Affective Styles
+- [136] Heterogeneous frequency-domain and brain connectivity feature learning and interaction for cross-subject EEG emotion recognition
+- [137] May (A) I Help You?: An EEG Study on How AI Scaffolding Influences Flow in Software Development
+- [138] SpectralBind: Learning Cross-Spectral Relation Tokens for EEG -to-Image Retrieval
+- [139] Towards Fine-Grained Affective Computing: A Segment-Level EEG Benchmark and a Dynamic Localization Framework
+
+**其他提及** (2 篇): [140, 141]
 
 
 ---
@@ -138,55 +152,78 @@
 
 **高度相关论文:**
 
-- [153] **NERVE: Noise-Variability-Robust EEG Foundation Model with Soft Electrode-Cortical Interactions**
-  > Electroencephalography (EEG) is central to brain-computer interfaces (BCIs) and many clinical applications, measuring electrical brain activity. Recen...
+- [126] **CHORD: A State-Space EEG Foundation Model with Low-Rank Cross-Channel Coupling**
+  > Electroencephalography (EEG) non-invasively records brain activity with millisecond-scale temporal resolution, and advances in deep learning have broa...
+
+
+---
+
+## 🔬 MI / ME (运动想象与运动执行)
+
+*本主题共 1 篇相关论文*
+
+**高度相关论文:**
+
+- [127] **Motor Imagery EEG Signal Classification Using Machine Learning for Brain-Computer Interfaces: A Comparative Analysis**
+  > This paper focuses on the classification of motor imagery for EEG-based brain-computer interface (BCI) applications using machine learning. This techn...
 
 
 ---
 
 ## 🔬 Foundation Models (基础模型)
 
-*本主题共 22 篇相关论文*
+*本主题共 24 篇相关论文*
 
 **高度相关论文:**
 
-- [153] **NERVE: Noise-Variability-Robust EEG Foundation Model with Soft Electrode-Cortical Interactions**
-  > Electroencephalography (EEG) is central to brain-computer interfaces (BCIs) and many clinical applications, measuring electrical brain activity. Recen...
+- [126] **CHORD: A State-Space EEG Foundation Model with Low-Rank Cross-Channel Coupling**
+  > Electroencephalography (EEG) non-invasively records brain activity with millisecond-scale temporal resolution, and advances in deep learning have broa...
 
-- [154] **MIND-EEG: Scaling EEG Foundation Models with 800k Hours of Heterogeneous Data**
-  > Whether electroencephalography (EEG) foundation models (FMs) improve consistently with increasing pretraining data and model capacity remains an open ...
+- [128] **The power of simplicity: band power outperforms frozen EEG embeddings in a controlled temporal test**
+  > EEG foundation models often encode short windows independently. Can a readout use the resulting sequence of vectors to detect how periods of strong an...
 
-**相关论文** (5 篇):
+**相关论文** (13 篇):
 
-- [164] Multimodal Foundation Models for Natural Hazard Monitoring and Forecasting: Methods, Benchmarks, and Perspectives
-- [165] CATAMI-aligned benchmark and vision-language foundation models for benthic image analysis
-- [166] PhysFD: Synthesizing Signals from Physics for Fault Diagnosis Foundation Models
-- [167] Right Numbers but Wrong Decisions in Medical Foundation Models
-- [168] Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models
+- [142] What Do Foundation Models Know About Physics?
+- [143] Looking One Row Ahead: Posterior Uncertainty within Tabular Foundation Models
+- [144] Cross-Modal Prior-Guided Training with Visual Foundation Models for Unsupervised LiDAR Point Cloud Registration
+- [145] Tabular Foundation Models Across Data Regimes: A Multi-Dimensional Comparison with Traditional Learners
+- [146] How Much MRI Preprocessing Is Enough? The Cost-Utility Frontier of Data Standardization for Brain MRI Foundation Models
+- [147] Frozen RNA Foundation Models Already Generalize: On-Policy Iterative Refinement with Vizsla
+- [148] Encode to Decode: Scalable Knowledge Graph Foundation Models from Embedding Models
+- [149] Benchmarking the Transferability of Vision Foundation Models to Medical Image Classification
+- [150] TAP-CT: 3D Task-Agnostic Pretraining of Computed Tomography Foundation Models
+- [151] Controlling Feature Reliance in Radiology Foundation Models through Representation Shaping
+- [152] OmniEdu: Open Foundation Models for Learning and Teaching
+- [153] XR-Harness: Unified Embodiment Primitives for Physical Foundation Models
+- [154] FairRSFM: A Biome-Aware Benchmark and Debiasing Framework for Remote Sensing Foundation Models
 
-**其他提及** (15 篇): [169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183]
+**其他提及** (9 篇): [155, 156, 157, 158, 159, 160, 161, 162, 163]
 
 
 ---
 
 ## 📊 统计
 
-- **LLM (大语言模型)**: 148 篇
-- **MLLM (多模态大语言模型)**: 6 篇
-- **EEG / BCI (脑电与脑机接口)**: 11 篇
+- **LLM (大语言模型)**: 118 篇
+- **MLLM (多模态大语言模型)**: 11 篇
+- **EEG / BCI (脑电与脑机接口)**: 16 篇
 - **EEG Foundation Models / Tokenization**: 1 篇
-- **Foundation Models (基础模型)**: 22 篇
+- **MI / ME (运动想象与运动执行)**: 1 篇
+- **Foundation Models (基础模型)**: 24 篇
 
 ### 关键词命中分布
 
-- **LLM**: 139 篇
-- **Large Language Model**: 35 篇
-- **Foundation Models**: 22 篇
-- **EEG**: 11 篇
-- **MLLM**: 5 篇
+- **LLM**: 109 篇
+- **Large Language Model**: 28 篇
+- **Foundation Models**: 24 篇
+- **EEG**: 16 篇
+- **MLLM**: 11 篇
+- **Multimodal Large Language Model**: 4 篇
+- **BCI**: 2 篇
+- **Brain-Computer Interface**: 2 篇
 - **EEG Foundation Model**: 1 篇
-- **Neural Tokenizer**: 1 篇
-- **Multimodal Large Language Model**: 1 篇
+- **Motor Imagery**: 1 篇
 
 ---
-*生成时间: 2026-12-17 05:56:48*
+*生成时间: 2026-12-18 02:40:35*
