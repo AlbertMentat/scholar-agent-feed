@@ -1,155 +1,101 @@
-# 📚 学术研究进展分析 - 2026-12-19
+# 📚 学术研究进展分析 - 2026-12-21
 
-**分析论文数**: 169 篇 | **涵盖主题**: 4 个
-**论文详情**: [papers_2026-12-19.md](papers_2026-12-19.md)
+**分析论文数**: 31 篇 | **涵盖主题**: 3 个
+**论文详情**: [papers_2026-12-21.md](papers_2026-12-21.md)
 
 ---
 
 ## 📑 目录
 
-- [LLM (大语言模型)](#llm-大语言模型) (135 篇)
-- [MLLM (多模态大语言模型)](#mllm-多模态大语言模型) (4 篇)
-- [EEG / BCI (脑电与脑机接口)](#eeg--bci-脑电与脑机接口) (6 篇)
-- [Foundation Models (基础模型)](#foundation-models-基础模型) (27 篇)
+- [LLM (大语言模型)](#llm-大语言模型) (14 篇)
+- [MLLM (多模态大语言模型)](#mllm-多模态大语言模型) (9 篇)
+- [EEG / BCI (脑电与脑机接口)](#eeg--bci-脑电与脑机接口) (10 篇)
 
 ---
 
 ## 🔬 LLM (大语言模型)
 
-*本主题共 135 篇相关论文*
+*本主题共 14 篇相关论文*
 
 **高度相关论文:**
 
-- [1] **Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models**
-  > Multi-agent path finding (MAPF) algorithms assume agents that occupy one cell, whereas warehouse robots differ in size, occupy several cells and sweep...
+- [1] **Structured Extraction and Provenance Tracing of Attributes in Voice Processing of Financial Transactions Using Multimodal Large Language Models**
+  > The proposed method is based on utilizing a multimodal large language model ( MLLM ) as … audio signal is transmitted directly to the MLLM without an ...
 
-- [2] **Discovering Open Source Software for Social Good with LLM Agents: A Curated Dataset**
-  > Open Source Software for Social Good (OSS4SG) projects address societal challenges such as healthcare, education, and community safety. Recent studies...
+- [2] **Using LLM-Assisted Social Media Data Analysis for Evaluating Public Disaster Risk and Action Awareness Under Disaster Early Warnings**
+  > This study uses large language model (LLM)-assisted social media text analysis to examine the evolution of public’s disaster risk and action awareness...
 
-- [3] **FAIR-ALLOC: A Trajectory-Level Audit of Fairness in Feedback-Driven LLM Multi-Agent Allocation Systems**
-  > Large language model (LLM)-based multi-agent systems increasingly allocate resources, receive stakeholder feedback, and revise decisions over time. Ho...
+- [3] **Embedded Document Reader for Visually Impaired Users Using Gemini 2.5 Flash: ROUGE and TAM Evaluation**
+  > has evaluated multimodal large language model ( MLLM ) performance on heterogeneous printed … Nano edge device with the Gemini 2.5 Flash MLLM API for ...
 
-- [4] **Theory of Agent: The Science of Internalization and Externalization for LLM-based Agents**
-  > A large language model (LLM) agent is a model coupled to a harness: parametric weights that hold knowledge and reasoning ability, wrapped in an extern...
+**相关论文** (10 篇):
 
-- [5] **Identifiable but Not Followed: History-Based Source Reliance in LLM Agents**
-  > Large Language Model agents using multiple information sources must infer source usefulness from past outcomes and rely on the more useful ones (histo...
+- [4] Accessible knowledge retrieval for quality planning: A comparative evaluation of LLM -based mechanisms over a knowledge graph database
+- [5] When citations mislead: Conflict-sensitive citation faithfulness in LLM -based biomedical RAG
+- [6] From laboratory isotherms to rivers: machine learning prediction of copper adsorption on microplastics, field scaling and LLM -assisted explanation
+- [7] Classical and LLM -driven web application security: A review with a unified attack taxonomy and hands-on experiments
+- [8] Animal-inclusive AI ethics in the LLM age
+- [9] Talking in Code: A Systematic Review of Human- LLM Conversation in Writing and Reviewing Code
+- [10] Multimodal Access and Autonomous Maintenance in LLM -Based Knowledge Management Systems: A Conceptual Framework
+- [11] Ethical Safeguards in LLM -XR Research: A PICO-Informed Scoping Review of Evidence and Evaluation Gaps
+- [12] LLM -DMH: An LLM -Augmented Dual-Stage Multi-View Heterogeneous Graph Neural Network for Student Emotion Analysis in Higher Education
+- [13] LLM task faithfulness is fragile to chain-of-thought perturbations and scale does not fix it
 
-- [6] **From Relevance to Decision Value: Low-Overhead Trajectory-Grounded Memory Valuation and Selection for LLM Agents**
-  > Memory selection for large language model (LLM) agents hinges on a fundamental question: How should the value of a memory unit be defined? Existing me...
-
-- [7] **Weight-Space Programming of Reusable Neural Representations for Human Activity Recognition**
-  > Self-supervised learning and sensor foundation models mitigate label scarcity in sensor-based Human Activity Recognition (HAR) by learning representat...
-
-- [8] **Keeping a Public Story Straight: Memory Interventions for LLM Agents in AIWolf**
-  > Agents in multi-agent dialogue must maintain a consistent public account of their own actions and observations to avoid being perceived as unreliable ...
-
-- [9] **EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production**
-  > Transforming heterogeneous Earth data into reliable scientific products requires complex, labor-intensive processing, limiting the pace and scale of r...
-
-**相关论文** (80 篇):
-
-- [10] A Description is Worth a Million Clicks
-- [11] "You're Right, Let Me Fix It": How LLM Agents Damage Correct Work When Falsely Accused
-- [12] Self-Induced Livelock in LLM Agent Harnesses
-- [13] Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving
-- [14] KernelRank: Benchmarking LLM Kernel Optimization for RSI Infrastructure across GPU, PPU, and NPU
-- [15] Specific or Generic? Localising Order Effects in LLM Judgements Across Two Cognitive Paradigms
-- [16] Knowing That, Knowing How, Not Knowing When: Conditional Knowledge Failures in LLM Reasoning
-- [17] Are the Judges Really Listening? Causal Acoustic Grounding for Reliable Long-Audio Evaluation
-- [18] When Money Cannot Buy Compute: Model Design, Competition and Subsidies in the LLM Market
-- [19] Beyond Fixed Rubrics: An LLM-Written Per-Problem Verifier for Math Diagrams
-- [20] History-Aware and Scope-Constrained Skill Evolution for Coding Agents
-- [21] Jet-QSparse: Accelerating Agentic LLM Inference with 4-Bit Sparse Attention
-- [22] FastCI: Efficient GPU-Intensive CI for LLM Training Frameworks
-- [23] Beyond Numerical Accuracy: Assessing the Temporal Resolution of LLM Recall in Government Bond Yields
-- [24] Decoupling Medical LLM Reasoning with AgentTool Reinforcement Learning
-- [25] Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation
-- [26] Rethinking Standard Compliance in the LLM Era
-- [27] LatentSkill: From In-Context Textual Skills to In-Weight Latent Skills for LLM Agents
-- [28] Structure Before Scale? Exploratory Evidence on Formatting User Interaction Histories for LLM-based Generative Retrieval
-- [29] StackEvolve: How Much Faster Can AI Make State-of-the-Art LLM Systems?
-- 以及 [30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89]
-
-**其他提及** (46 篇): [90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119]...
+**其他提及** (1 篇): [14]
 
 
 ---
 
 ## 🔬 MLLM (多模态大语言模型)
 
-*本主题共 4 篇相关论文*
+*本主题共 9 篇相关论文*
 
-**相关论文** (4 篇):
+**高度相关论文:**
 
-- [37] Reflect and Retrieve: Multimodal Agentic Retrieval with Reflection and Query Agents for Document Search
-- [136] Enhancing 3D Medical MLLM via Reverse Chain-of-Thought Reasoning
-- [67] TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery
-- [137] ADOPD: Calibrated Reference-Privileged On-Policy Distillation for MLLM-Based Industrial Anomaly Detection
+- [1] **Structured Extraction and Provenance Tracing of Attributes in Voice Processing of Financial Transactions Using Multimodal Large Language Models**
+  > The proposed method is based on utilizing a multimodal large language model ( MLLM ) as … audio signal is transmitted directly to the MLLM without an ...
+
+- [3] **Embedded Document Reader for Visually Impaired Users Using Gemini 2.5 Flash: ROUGE and TAM Evaluation**
+  > has evaluated multimodal large language model ( MLLM ) performance on heterogeneous printed … Nano edge device with the Gemini 2.5 Flash MLLM API for ...
+
+**其他提及** (7 篇): [15, 16, 17, 18, 19, 20, 21]
 
 
 ---
 
 ## 🔬 EEG / BCI (脑电与脑机接口)
 
-*本主题共 6 篇相关论文*
+*本主题共 10 篇相关论文*
 
-**相关论文** (4 篇):
+**相关论文** (10 篇):
 
-- [138] Mid-level visual statistics, not semantic embeddings, are the right target for EEG image retrieval
-- [139] NeuroEdge SoC: Characterizing Latency--Resource Trade-offs of HW/SW Partitioning in a CNN-Based EEG Seizure Detector
-- [140] Brain-Guided Personalized Calibration for EEG-to-Image Retrieval Beyond Encoder Adaptation
-- [141] AdaRelate: Learning to Acquire Multiscale Evidence for EEG Emotion Recognition
-
-**其他提及** (2 篇): [142, 143]
-
-
----
-
-## 🔬 Foundation Models (基础模型)
-
-*本主题共 27 篇相关论文*
-
-**高度相关论文:**
-
-- [7] **Weight-Space Programming of Reusable Neural Representations for Human Activity Recognition**
-  > Self-supervised learning and sensor foundation models mitigate label scarcity in sensor-based Human Activity Recognition (HAR) by learning representat...
-
-**相关论文** (12 篇):
-
-- [144] Faster, lighter, better: compressed earth observation foundation models
-- [145] Scale-Invariant Training for Time Series Foundation Models
-- [146] Training-Free Label Ranking with Tabular Foundation Models
-- [147] Toward Wireless Foundation Models: Architecture, Training Pipeline, and Case Study
-- [148] The Supervision Ladder for Tabular Foundation Models
-- [149] On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs
-- [150] Assessing Cross-Cohort Generalization of Medical Foundation Models for MRI-based Alzheimer's Disease Classification
-- [151] Privacy-Preserving Token Adaptation for Geometric Foundation Models
-- [152] GFM-UIB: Unlearning for Graph Foundation Models via Information Bottleneck
-- [153] What Do Foundation Models Know About Physics?
-- [154] The Evolution of Foundation Models for Power Systems: From Cross-Domain Foundation Models to Grid-Native Intelligence
-- [155] Bridging Temporal Priors and Spatial Dependencies for Urban Computing: Graph Adaptation of Time-Series Foundation Models
-
-**其他提及** (14 篇): [156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169]
+- [22] Paired Structured-Statistics Intervention for Joint Subject–Stimulus Generalization in EEG –EMG Emotion Recognition
+- [23] NeuroConcept-XAI: Concept Bottleneck Learning and Counterfactual Auditing of EEG -Based Classification of Alzheimer's-and Parkinson's-Labeled Recordings
+- [24] Imagined speech decoding using EEG : A thorough comparative review on existing literature and future directions
+- [25] Portable EEG Reveals Demographic Analysis and Affective Neural Correlates in Immersive Environment
+- [26] Reference-conditioned CVAE harmonization with graph attention for multi-cohort resting-state EEG classification of major depressive disorder
+- [27] Transformer-Based EEG Visual Classification: Cross-Subject Generalization and Contrastive Learning Strategies
+- [28] Combining EEG , EMG, and TMS to Probe Motor E/I Balance in Adults with History of Alcohol-Induced Blackout
+- [29] Mutual-neighbour pattern analysis for dataset compatibility: A cross-patient EEG study
+- [30] MSRT: A Novel Multiscale Residual Transformer for EEG -Based Perioperative Anxiety State Recognition Using Fused Entropy Features
+- [31] Structured network representation of EEG -based brain state transition dynamics under acupuncture stimulation
 
 
 ---
 
 ## 📊 统计
 
-- **LLM (大语言模型)**: 135 篇
-- **MLLM (多模态大语言模型)**: 4 篇
-- **EEG / BCI (脑电与脑机接口)**: 6 篇
-- **Foundation Models (基础模型)**: 27 篇
+- **LLM (大语言模型)**: 14 篇
+- **MLLM (多模态大语言模型)**: 9 篇
+- **EEG / BCI (脑电与脑机接口)**: 10 篇
 
 ### 关键词命中分布
 
-- **LLM**: 123 篇
-- **Large Language Model**: 35 篇
-- **Foundation Models**: 27 篇
-- **EEG**: 6 篇
+- **LLM**: 12 篇
+- **EEG**: 10 篇
+- **MLLM**: 9 篇
+- **Large Language Model**: 3 篇
 - **Multimodal Large Language Model**: 2 篇
-- **MLLM**: 2 篇
 
 ---
-*生成时间: 2026-12-19 02:25:50*
+*生成时间: 2026-12-21 01:57:35*
