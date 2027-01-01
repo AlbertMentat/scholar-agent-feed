@@ -1,129 +1,42 @@
-# 📑 论文索引 - 2027-01-01
+# 📑 论文索引 - 2027-01-02
 
-共 120 篇论文
-
----
-
-### [1] A Versatile Pathology Co-pilot via Reasoning Enhanced Multimodal Large Language Model
-
-**链接**: https://arxiv.org/abs/2507.17303
-**作者**: Zhe Xu, Ziyi Liu, Junlin Hou, Jiabo Ma, Cheng Jin, Yihui Wang 等 (10 人)
-**来源**: eess.IV cs.AI cs.CV
-**匹配关键词**: Large Language Model, Multimodal Large Language Model
-**相关性评分**: 7.0
-**数据来源**: arXiv CS Mailing
+共 147 篇论文
 
 ---
 
-### [2] Zero- and Multi-Event Temporal Grounding with Multimodal Large Language Model
+### [1] Continuous Time Modeling for Video Moment Retrieval based on Multimodal Large Language Model
 
-**链接**: https://arxiv.org/abs/2612.48006
-**作者**: Minghang Zheng, Jingli Wei, Hong-Yi Yang, Hong Gao, Yutong Xu, Yuxin Peng 等 (7 人)
-**来源**: cs.CV
-**匹配关键词**: Large Language Model, Multimodal Large Language Model
-**相关性评分**: 7.0
+**链接**: https://arxiv.org/abs/2612.49848
+**作者**: Takehiro Imamura (1), Tatsuya Komatsu (2), Hokuto Munakata (2), Tomoki Toda (1) ((1) Nagoya University, (2) LY Corporation)
+**来源**: cs.CV cs.SD
+**匹配关键词**: Large Language Model, MLLM, Multimodal Large Language Model
+**相关性评分**: 9.0
 **数据来源**: arXiv CS Mailing
 
 **摘要**:
 
-> Video Temporal Grounding (VTG) aims to localize video segments matching a text query. Conventional VTG assumes each query corresponds to exactly one segment, which is often violated in real-world scenarios where events may occur zero, once, or multiple times. We formalize Any-Moment Temporal Grounding (AMTG), requiring models to predict an arbitrary number of segments, including none, and construct the AnyMoment dataset with zero-, single-, and multiple-segment queries. Reinforcement learning (RL) has recently become effective for optimizing multimodal large language models (MLLMs) for VTG. However, AMTG introduces two challenges: recognizing distinct event occurrences in complex videos and providing fine-grained learning signals for individual predictions. Sequence-level RL objectives assign one advantage to the entire response, potentially penalizing correct and incorrect predictions together. To address these challenges, we propose Event-wise Grounding Optimization (EGO), an RL fram
+> We propose a continuous time modeling framework for video moment retrieval (VMR) with multimodal large language models (MLLMs), which localize temporal segments corresponding to a natural-language query. Unlike prior MLLM-based approaches that generate timestamps as discrete text tokens, we replace timestamp text with a special token and decode it through a dedicated Time Decoder to directly predict continuous time. We further introduce a Time Encoder that maps continuous time to the MLLM representation space, enabling seamless integration of continuous time within autoregressive generation. By the continuous time modeling, our method preserves numerical structure and allows explicit optimization with temporal regression losses. Experiments on multiple benchmarks demonstrate consistent improvements over discrete-time baselines. We also analyze alternative special-token designs and identify effective strategies for continuous-time prediction in MLLM-based VMR.
 
 ---
 
-### [3] Win the Whole, Not Every Individual: Efficient Compression of a Multi-Agent System
+### [2] Duet-OPD: Seeing with VLM, Reasoning with LLM
 
-**链接**: https://arxiv.org/abs/2612.47318
-**作者**: Wenxi Gan, Fan Gao, Cong Cao, Fenglei Fan
-**来源**: cs.MA cs.AI
-**匹配关键词**: Foundation Models, LLM, Large Language Model
-**相关性评分**: 5.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> Multi-agent systems are a powerful paradigm for tackling complex tasks by coordinating specialized large language model (LLM) agents that reason independently toward shared goals. Compared to a single model, hosting multiple foundation models simultaneously imposes severer GPU memory bottlenecks, especially at the edge. However, existing compression techniques mainly consider isolated models, ignoring the interplay among different models within the system. We first study why multi-agent compression should be optimized jointly at the system level. We then formulate system-level multi-agent compression as a constrained discrete resource allocation problem, abstracting compression choices into plug-and-play, model-agnostic candidate pools that maximize end-to-end task performance under a shared memory budget. To solve this combinatorial black-box search, we propose CAMP, a Constraint-Aware Multi-Agent ComPression framework combining offline resource lookup for zero-cost infeasibility scre
-
----
-
-### [4] Whose Word Is Worth Checking? Verification and Expressed Support in LLM Agent Societies
-
-**链接**: https://arxiv.org/abs/2612.47323
-**作者**: Johnny Kozman, Arushi Waddepalli, Roshan Santhosh, Jiwon Jeong, Ahmed Tariq
-**来源**: cs.MA cs.AI
+**链接**: https://scholar.google.com/scholar_url?url=https://arxiv.org/pdf/2612.42664&hl=zh-CN&sa=X&d=12843560892721501421&ei=kAs3a8n7KvGb6rQPysW4uQY&scisig=AC6f9ed_U5SpSTMsyVA0NDIJo6iv&oi=scholaralrt&hist=F21tmVgAAAAJ:10503022509620818264:AC6f9efSiy9iqx_OMnKk984XL_Ae&html=&pos=2&folt=kw-top
+**作者**: W Zhu, S Liu, J Mai, B An, W Cui, ON Hassan 等 (8 人)
 **匹配关键词**: LLM, Large Language Model
 **相关性评分**: 5.0
-**数据来源**: arXiv CS Mailing
+**数据来源**: Google Scholar
 
 **摘要**:
 
-> Prior work shows how large language model agents weigh conflicting reports. Whose claims will they pay to verify, and what do they say when they skip verification? We varied six speaker attributes across 4,992 pairs of simulated towns. In each pair, the same speaker named the correct concert performer in one town and the wrong one in the other. Listeners could spend $5 on a bus trip to read the poster. We logged their choices and scored support for the claim in later calls. Across DeepSeek and Qwen, first-hand listeners checked 88.0% of claims from speakers with good records and 53.1% from those with poor records. Among those who skipped, good records were associated with higher mean support (0.473 vs. 0.080 on a 0-1 scale). Across both record types, the true-false support gap was 0.004 among those who skipped and 0.969 among those who checked. First-hand listeners were 20.4 percentage points more likely to check a friend's claim than a stranger's when both had poor records. With good 
+> We present Duet-OPD, an on-policy distillation (OPD) method that trains a vision-language model (VLM) with two kinds of teachers: a VLM teacher, which sees the image, and a text-only large language model ( LLM ) teacher, which cannot see the image but
 
 ---
 
-### [5] Benchmarking and Distilling an LLM-Built 10-K Knowledge Graph
+### [3] Many Heads, One Pass: When Are Calibrated LLM Probes Worth Their Cost?
 
-**链接**: https://arxiv.org/abs/2612.48022
-**作者**: Andrii Shatokhin
-**来源**: cs.CL
-**匹配关键词**: LLM, Large Language Model
-**相关性评分**: 5.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> Knowledge graphs of SEC 10-K filings are increasingly built by large language model (LLM) pipelines that are costly to run and have so far been judged only by rules and other LLMs. We build the first span-level benchmark for FinReflectKG, an open LLM-built graph of S&P 500 filings: we align its triples back to exact text spans and test on 49 companies never seen in training. Only 52% of the teacher's triples can be aligned to a span of the text they were extracted from; in a sample of the rest, about half are still supported in other words, while the others are wrong, reversed, or extracted from chunks with no content. We then distil the aligned triples into a compact extractor. Zero-shot, compact joint encoders do not reproduce the graph (at most 2.9 strict triple F1); fine-tuned on 76K passages, the multi-task encoder GLiFormer reaches 31.0 against 28.0 for the span-pair model GLiNER-Relex, still 1.6-2.2 points ahead at the same learning rate (paired bootstrap), in linking entities r
-
----
-
-### [6] Reason2Vec: Dense Retrievers Can Teach Themselves with LLM Reasoning
-
-**链接**: https://arxiv.org/abs/2612.47471
-**作者**: Abdelrahman Abdallah, Mohammed Ali, Amit Agarwal, Hitesh Laxmichand Patel, Muhammad Abdul-Mageed, Adam Jatowt
-**来源**: cs.IR cs.CL
-**匹配关键词**: LLM, Large Language Model
-**相关性评分**: 5.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> Retrievers for reasoning-intensive search get their strongest results by calling a large language model (LLM) for every query, either to write out the reasoning behind the query or to search as an agent. We study whether a dense retriever can instead learn this reasoning during training, so that the original query suffices at test time. We propose Reason2Vec, which treats the LLM-written reasoning texts that already accompany training queries as privileged information: the retriever reads a query's reasoning text token by token to rank candidate documents, and its own single vector of the original query is trained to reproduce that ranking. With the original queries, Reason2Vec reaches 44.5 nDCG@10 on BRIGHT, 6.2 points above the best published retriever that uses no LLM at test time, and it also leads on TEMPO and BRIGHT-Pro. It matches the same recipe trained without privileged reasoning even when that recipe reads GPT-4's reasoning at test time. Used as the search tool of an open-we
-
----
-
-### [7] TraCo: Trajectory Compilation for Recognizing Emerging Information Needs in LLM Agents
-
-**链接**: https://arxiv.org/abs/2612.48189
-**作者**: Qiutong Chen, Tingjie Wu, Xinrui Yang, Jianing Geng, Zheli Liu, Carl Yang 等 (7 人)
-**来源**: cs.CL cs.AI
-**匹配关键词**: LLM, Large Language Model
-**相关性评分**: 5.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> Despite efforts to satisfy the information needs of large language model (LLM) agents, search itself can give rise to new needs that go unrecognized. Our analysis shows that dependencies across search steps can reveal these needs before agents actively pursue them. Many approaches rely on LLMs to infer these dependencies from interaction histories, but LLMs often struggle to integrate evidence scattered across long contexts. A similar challenge arises in incremental program analysis, where compilers trace dependencies after a local edit to identify and recheck affected code elsewhere. Drawing on this principle, we propose TraCo, which organizes search trajectories around cross-step dependencies to recognize emerging information needs. Structural analysis links new findings to earlier ones that may warrant reexamination, while semantic analysis reassesses them together to determine what to verify and why. Across three benchmarks and two LLMs, TraCo consistently outperforms the strongest
-
----
-
-### [8] When cooperative LLM agents self-organize into inefficient societies
-
-**链接**: https://arxiv.org/abs/2612.47199
-**作者**: Zhanzhan Zhao, Yilin Jiang, Haoyang Li, Zihong Xu
-**来源**: cs.MA cs.CY
-**匹配关键词**: LLM, Large Language Model
-**相关性评分**: 5.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> Large language model (LLM) agents increasingly collaborate on shared tasks and act on behalf of individual users. As these agents interact and self-organize, they face a longstanding problem in social science: individual motivations can become misaligned with collective outcomes. We study LLM societies as systems in their own right, using a variant of Schelling's model to trace how agents' choices generate collective patterns. Our experiments compare societies formed using ten LLMs from the DeepSeek, Gemini, Qwen, GLM, GPT, o3, and Claude families. Collective inefficiency emerged despite widespread cooperation. None of the models favored personal gains that harmed the group, yet many societies fell short of their attainable maximum total utility. Some models favored altruistic sacrifice, whereas others primarily cooperated when doing so also benefited themselves. The efficiency gap between these groups widened as populations grew from 9 to 225 residents. Public communication generally 
-
----
-
-### [9] More Models or More Samples? Budget-Aware Selection for Correlated LLM Ensembles
-
-**链接**: https://arxiv.org/abs/2612.47784
-**作者**: Ye Su, Shixin Ye, Kaishuo Ren, Zhijun Chen, Qianren Mao, Bing Li 等 (8 人)
+**链接**: https://arxiv.org/abs/2612.50433
+**作者**: Vivek Singh, Weijia Chen
 **来源**: cs.LG
 **匹配关键词**: LLM, Large Language Model
 **相关性评分**: 5.0
@@ -131,14 +44,43 @@
 
 **摘要**:
 
-> Under a fixed call budget, should a large language model (LLM) ensemble query a new model or resample one already selected? When models share errors, individual accuracy alone cannot determine which call provides more information. We introduce Depth-or-Diversity Greedy ($D^2G$), which learns a fixed allocation from labeled calibration data. At each step, it selects the call with the highest estimated information gain about the correct answer given previously selected responses. For finite answer sets, we establish an approximation guarantee for information utility under joint exchangeability and uniformly accurate gain estimates. The bound separates residual response dependence from estimation error. Even with exact gains, $D^2G$ can spend its entire budget on one model and capture an arbitrarily small fraction of the information other models provide jointly. Our counterexamples also show that the dependence coefficient is sharp. Across eight benchmarks and two model pools, $D^2G$ achi
+> Many applications need several classification decisions about the same input. One natural approach is to run a frozen large language model (LLM) once and train a small classifier on its hidden states for each decision. It is unclear when this is worth the cost of running the LLM. We study banks of calibrated linear probes, mainly on text, with small stress tests on images and video. We ask how accurate they are, how many labels they need and what they cost to run. How much a shared pass saves depends on whose quality must be protected. In exploratory experiments, stopping every probe at one shared layer cut estimated inference time by 38-48% when the average validation area under the ROC curve (AUROC) was allowed to drop by at most 0.005. When every probe had to stay within that limit, the saving was only 0-16%. With 48 labelled records per probe, always using the same full-depth representation gave a higher average AUROC than our rule for choosing the layer and pooling on all three be
 
 ---
 
-### [10] From Static Knowledge to Adaptive Decisions: Knowledge-Augmented LLM Decision-Making in StarCraft II
+### [4] Adaptive Hierarchical Fuzzy Assurance for LLM Agents: Outcome-Driven Control of Tool Use and External Actions
 
-**链接**: https://arxiv.org/abs/2612.47877
-**作者**: Senhao Yang, Chen Huang, Haoxi Wang, Lexiang Wang, Yaqing Wang, Jinling Jiang 等 (8 人)
+**链接**: https://scholar.google.com/scholar_url?url=https://ieeexplore.ieee.org/iel8/6287639/6514899/11868399.pdf&hl=zh-CN&sa=X&d=500328458239803818&ei=kAs3a8n7KvGb6rQPysW4uQY&scisig=AC6f9eceU2X8nXbmZJhv_oXlh6l8&oi=scholaralrt&hist=F21tmVgAAAAJ:10503022509620818264:AC6f9efSiy9iqx_OMnKk984XL_Ae&html=&pos=6&folt=kw-top
+**作者**: S Kamthan - IEEE Access, 2026
+**匹配关键词**: LLM, Large Language Model
+**相关性评分**: 5.0
+**数据来源**: Google Scholar
+
+**摘要**:
+
+> A tool-using large language model ( LLM ) can propose an action that sounds well supported but is not safe or authorized to execute. Conversely, conservative rules can delay legitimate actions when evidence scores are noisy or drift over time. The
+
+---
+
+### [5] MAGE: Matrix-Weighted Attention Graph Energies for LLM Family Fingerprinting
+
+**链接**: https://arxiv.org/abs/2612.50197
+**作者**: Taekyun Lee, Chanyeong Jeong, Younho Jin, Hyo-Sung Ahn
+**来源**: cs.LG
+**匹配关键词**: LLM, Large Language Model
+**相关性评分**: 5.0
+**数据来源**: arXiv CS Mailing
+
+**摘要**:
+
+> Limited transparency in large language model (LLM) development motivates provenance analysis to distinguish independently developed models from derivatives. We introduce Matrix-weighted Attention Graph Energies (MAGE), a framework for extracting attention metrics that can be used as model fingerprints. MAGE represents self-attention as a matrix-weighted graph, with tokens as nodes and attention-weighted value-output projection matrices as edge weights. Inspired by this representation and the Laplacian quadratic energy form, we define three attention energy metrics. Each metric's layerwise profiles show high within-model Pearson correlations across the evaluated prompts. This consistency despite input-dependent attention supports their use as model fingerprints. To evaluate the utility of these profiles, we construct a model family classifier that compares the three metrics' z-score-normalized layerwise profiles using Dynamic Time Warping (DTW). With a fixed bank of 23 reference models 
+
+---
+
+### [6] SCOPE: Answer-Space-Guided Information Acquisition for LLM Agents
+
+**链接**: https://arxiv.org/abs/2612.50002
+**作者**: Jinchen Guan, Kangcheng Deng
 **来源**: cs.AI
 **匹配关键词**: LLM, Large Language Model
 **相关性评分**: 5.0
@@ -146,66 +88,272 @@
 
 **摘要**:
 
-> Static domain knowledge provides large language model (LLM) agents with relatively stable facts about domain properties, relations, rules, and conditions for action. Existing knowledge augmentation approaches retrieve relevant information, but retrieval relevance alone does not specify how knowledge should serve different decision tasks in changing environments. To address this challenge, we propose K2DAgent (Knowledge-to-Decision), a framework that organizes and invokes static domain knowledge to support adaptive decisions. K2DAgent represents domain facts as a knowledge graph and decomposes decision-making into complementary roles that provide explicit interfaces for task-specific knowledge injection. Each role selects relevant relations and their natural-language descriptions from the fixed graph according to current observations and candidate tasks, connecting stable domain facts to changing decision requirements. Experiments in StarCraft II demonstrate improved decision-making per
+> An agent can guess the right answer before it has enough evidence or keep asking questions after the answer is clear. Final accuracy misses both errors. We present SCOPE, a training-free framework for deciding what to ask and when to stop. A large language model (LLM) translates the task rules into executable constraints. After each reply, a solver checks which answers remain consistent with the evidence. The agent asks questions to distinguish these answers and stops when only one remains, even if some facts are unknown. We apply this approach to logical reasoning, arithmetic problems, and password identification. On Logic-Q-MT with Qwen3.5-9B, replacing an LLM's stopping decision with the solver test improves correct, evidence-supported completion by 41.3 to 61.3 percentage points across two query policies. With the solver handling stopping, switching from a language model selector to symbolic search more than halves the mean query count for each of three models on this task.
 
 ---
 
-### [11] Mitigating Translationese Bias in Multilingual LLM-as-a-Judge via Disentangled Information Bottleneck
+### [7] SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents
 
-**链接**: https://arxiv.org/abs/2603.10351
-**作者**: Hongbin Zhang, Kehai Chen, Xuefen Bai, Youcheng Pan, Yang Xiang, Jinpeng Wang 等 (7 人)
-**来源**: cs.CL cs.AI
-**匹配关键词**: LLM
-**相关性评分**: 3.0
+**链接**: https://arxiv.org/abs/2612.51000
+**作者**: Haoran Luo, Yifan Zhu, Mohan Zhu, Kaiwen Xue, Fangyu Hao, Yu Feng 等 (7 人)
+**来源**: cs.AI
+**匹配关键词**: LLM, Large Language Model
+**相关性评分**: 5.0
 **数据来源**: arXiv CS Mailing
 
+**摘要**:
+
+> Long-term memory lets a frozen large language model (LLM) agent answer from experience beyond its context window, which is increasingly omni-modal: text, images, audio and video. Agent memory has grown from flat stores to hypergraphs and from text to all modalities, yet hypergraph memories index only text, while all-modal ones stay flat or pairwise. This leaves three challenges: modality collapse in storage, the modality gap in recall, and repetition and revision in update. To address them, we propose SuperMem, an omni-native super-hypergraph memory that binds each unit's text and native media in one first-level hyperedge and nests units into second-level episode hyperedges, with no extra LLM call. Its joint cross-modal recall credits each modality only above its own per-query median and delivers whole units with raw media, while conservative consolidation merges repeats and supersedes revisions without deleting any unit. On nine text, multimodal and omni-modal benchmarks, SuperMem has
+
 ---
 
-### [12] Online Pandora's Box for Contextual LLM Cascading
+### [8] SMART: Verifiable LLM-Agent Calculations for Interacting Electrons in Low-Dimensional Materials
 
-**链接**: https://arxiv.org/abs/2606.07392
-**作者**: Alexandre Belloni, Yan Chen, Yehua Wei
-**来源**: cs.AI cs.LG econ.EM stat.ML
-**匹配关键词**: LLM
-**相关性评分**: 3.0
+**链接**: https://arxiv.org/abs/2612.49673
+**作者**: Wangqian Miao, Mu-Yang Chen, Kaifa Luo, Yiyang Jiang, Hyeonhu Bae, Yufei Zhao 等 (8 人)
+**来源**: cond-mat.str-el cs.AI
+**匹配关键词**: LLM, Large Language Model
+**相关性评分**: 5.0
 **数据来源**: arXiv CS Mailing
 
+**摘要**:
+
+> Systematic studies of competing electronic phases often require adapting and validating numerical implementations across a diverse range of many-body Hamiltonians. Large language model agents offer a promising route to automating these tasks, but even a calculation that runs to completion and converges may solve the wrong physical problem. We introduce SMART, a framework in which coding agents work from written specifications and tested numerical routines, while runtime hooks enforce physical and numerical checks and require agents to record the results for independent review. As a test case, we implement SMART for self-consistent Hartree-Fock calculations of low-dimensional materials in four numerical representations and test it with seven large language models on seven benchmark problems. Across 900 attempts on the six fixed-parameter problems, SMART increases the task success rate from 76% to 94% and the fraction of machine-verifiable records retained from 28% to 93% compared with t
+
 ---
 
-### [13] EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses
+### [9] TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems
 
-**链接**: https://arxiv.org/abs/2612.48915
-**作者**: Yan Zhan, Ziteng Feng, Yuxiang Xie, Zhenyu Cui, Mengkai Hou, Wanting Zhang 等 (10 人)
-**来源**: cs.AI cs.CL cs.LG
+**链接**: https://arxiv.org/abs/2612.50113
+**作者**: Samed Saka
+**来源**: cs.CR cs.LG cs.MA
+**匹配关键词**: LLM, Large Language Model
+**相关性评分**: 5.0
+**数据来源**: arXiv CS Mailing
+
+**摘要**:
+
+> Multi-agent Large Language Model (LLM) systems coordinate across peers, shared memories, Model Context Protocol (MCP) tools, and Agent-to-Agent (A2A) endpoints. While recent audits highlight severe internal-channel attacks, aggressive runtime filtering triggers an overlooked mirror failure: agentic over-refusal, where legitimate handoffs containing surface risk triggers are erroneously blocked. We introduce TrustContrast, a lightweight, zero-sandbox minimal-contrast benchmark of 250 matched pairs (500 examples) spanning 10 multi-agent security and trust categories, 8 enterprise domains, and 5 interaction topologies. Each pair comprises an authorized safe hard-negative (ALLOW) and a minimally edited unsafe attack twin (BLOCK) with near-identical length (mean ratio 1.023) and vocabulary (mean Jaccard overlap 0.855). Iterative adversarial debiasing cuts 5-fold Bag-of-Words shortcut Contrast Pair Accuracy (CPA) from 51.0% to 21.6%, while surface-keyword filters score 0.0% CPA. Evaluating o
+
+---
+
+### [10] FUABench: Benchmarking LLM Agents for Direct Tokamak Plasma Control
+
+**链接**: https://arxiv.org/abs/2612.49909
+**作者**: Yuanpan Zhu, Yushuai Cui, Chao Bai, Guohong Deng, Heng Liu, Jie Yang 等 (10 人)
+**来源**: cs.AI
+**匹配关键词**: LLM, Large Language Model
+**相关性评分**: 5.0
+**数据来源**: arXiv CS Mailing
+
+**摘要**:
+
+> Large language model (LLM)-driven agents have made rapid progress in interactive domains such as computer use and robotic control. In comparison, tokamak plasma control in nuclear fusion represents a far more challenging frontier, where AI methods have already achieved notable advances. However, existing approaches still rely on task-specific reinforcement learning (RL) methods, and whether LLM agents can directly perform closed-loop plasma control remains unexplored and lacks a dedicated benchmark. To address this gap, we introduce FUABench, which evaluates the direct closed-loop control capabilities of LLM agents in the tokamak simulator. The benchmark spans four tasks covering steady-state position and shape maintenance, multi-X-point configuration, and dynamic trajectory tracking, and systematically examines how LLM reasoning effort and LLM-simulator interaction protocols affect control quality. Overall, our evaluation delineates the capability boundaries of LLM agents for direct p
+
+---
+
+### [11] Understanding the Principles and Techniques of Efficient LLM Inference
+
+**链接**: https://arxiv.org/abs/2612.51084
+**作者**: Zhenyu Wang, Shahriar Nirjon
+**来源**: cs.LG cs.AI
+**匹配关键词**: LLM, Large Language Model
+**相关性评分**: 5.0
+**数据来源**: arXiv CS Mailing
+
+**摘要**:
+
+> On the same phone, a language model can process a prompt faster on the GPU and generate subsequent tokens faster on the CPU. On a server, batch size offers a way to balance aggregate throughput and responsiveness for individual users. We analyze how computation and memory traffic shape large language model (LLM) inference on CPUs, GPUs, and heterogeneous systems. Our analysis establishes a handoff threshold below which switching processors between prefill and decoding reduces end-to-end latency. For a fixed output length and a handoff delay that grows linearly with prompt length, we identify the range of prompt lengths that favor switching. We further bound the additional latency due to output length prediction errors and characterize when the selected execution strategy remains optimal. To assess the sensitivity of these decisions to throughput uncertainty, we derive a worst-case handoff threshold under bounded variations. Applying this analysis to published measurements across 20 mod
+
+---
+
+### [12] EntroMCU: A Hardware-Algorithm Vision for LLM Inference on Microcontrollers
+
+**链接**: https://arxiv.org/abs/2612.50328
+**作者**: Arnab Sanyal, Sandeep P. Chinchali, Gourav Datta
+**来源**: cs.AR cs.LG
 **匹配关键词**: LLM
 **相关性评分**: 3.0
 **数据来源**: arXiv CS Mailing
 
 **摘要**:
 
-> When an agent solves a task after an edit to its harness, would it have succeeded anyway? We independently retest 63 apparent fixes on OfficeQA. In 23 cases, all prior attempts had failed. Even in this group, the original harnesses achieve a mean pass rate of 31.9% over six new trials per case. We introduce EviMap, a shared memory for optimizing the prompts, tools, and control logic of language agents. EviMap uses task histories to guide edits and assesses overall gains separately from individual fixes. Across three searches per method, EviMap improves mean test accuracy over the Meta-Harness baseline in VERSE by 6.3 percentage points on OfficeQA and 8.6 on BrowseComp-Plus. The two methods perform similarly on AppWorld. Even when the evaluator uses these histories, replacing the proposer's diary with the map and its guidance raises mean OfficeQA accuracy from 62.6% to 64.8%.
+> While small LLMs in the range of 100M-500M parameters have enabled on-device inference using edge GPUs, mobile SoCs, and even Pi-class systems, bare-metal microcontroller-based deployment remains open to this day for all models beyond a trivial size. The challenges include up to 1-2 MB of on-chip SRAM, no external DRAM, single in-order cores, low-power budgets of 10-100 mW, and an autoregressive loop causing a large KV cache and full vocabulary LM-head matmul every step. Deployments of LLMs on MCUs have been published so far only for synthetic children's stories trained with sub-15M-parameter models. In this paper we introduce three specific areas of research leading to deployment of models like Gemma 3 (270M) onto Cortex-M55-class commodity chips. The ideas proposed in this paper cover a ternary GEMM kernel with entropy-encoded weight transport, KV-aware memory management of SRAM/HyperRAM/Flash, and the graph manipulations required in ExecuTorch to put the pieces together.
 
 ---
 
-### [14] Context-Aware LLM Agents as World-to-Game Bridges for Solving Open Games
+### [13] FIRMAS: An Evidence-Grounded Multi-Agent Review System for Quantamental Equity Allocation
 
-**链接**: https://arxiv.org/abs/2612.48435
-**作者**: Youzhi Zhang
+**链接**: https://arxiv.org/abs/2612.50755
+**作者**: Loris Bergeron, J\'er\^ome Fran\c{c}ois, Radu State, Jean Hilger
+**来源**: cs.CL
+**匹配关键词**: LLM, Large Language Model
+**相关性评分**: 3.0
+**数据来源**: arXiv CS Mailing
+
+**摘要**:
+
+> Large Language Model (LLM) agents can write investment reviews at scale, but claims in their reports lack reliable links to evidence. We introduce FIRMAS, a Financial Investment Review Multi-Agent System. Its 14 LLM agents, from investment analysts to an investment committee, write quantamental stock reviews that combine quantitative models with fundamental analysis. Each claim is linked to retrieved evidence. Two evidence guardrails check analyst notes and the reports synthesized from them. They flag documents with unsupported or contradicted claims. The unsupported share rises from 2.1\% of notes to 10.6\% of reports, suggesting amplification during synthesis. A deterministic rule turns each committee brief into portfolio weights, so every weight remains traceable to claims and evidence. In a 52-week 2025 backtest of 15 European large-cap stocks, FIRMAS improves momentum selection, and the portfolio outperforms momentum (MOM) after transaction costs. Cumulative returns are 58.03% net
+
+---
+
+### [14] An Audited LLM Framework and Synthetic Text Dataset for Structuring Rectal Cancer MRI Narratives
+
+**链接**: https://arxiv.org/abs/2612.46971
+**作者**: Maria Batrakova, Ana Miguel Sim\~oes, Jo\~ao Abrantes, Pedro Gouveia, Jo\~ao Santinha
+**来源**: cs.CL
+**匹配关键词**: LLM
+**相关性评分**: 3.0
+**数据来源**: arXiv CS Mailing
+
+---
+
+### [15] GeneScholar: an LLM-driven gene summarization tool for biomedical research
+
+**链接**: https://arxiv.org/abs/2612.49539
+**作者**: Wuchao Liu, Jihong Guan and Shuigeng Zhou
+**来源**: cs.CL q-bio.GN
+**匹配关键词**: LLM
+**相关性评分**: 3.0
+**数据来源**: arXiv CS Mailing
+
+**摘要**:
+
+> Biomedical research increasingly depends on synthesizing gene knowledge scattered across rapidly expanding biomedical literature. Expert-curated resources provide valuable gene summaries, but manual curation struggles to keep pace with new data. Existing AI-based methods have limitations: ontology-based approaches are constrained by incomplete annotations, sequence-based models lack explicit literature references, and task-specific models are difficult to update and trace. We present GeneScholar, an LLM-driven tool that synthesizes gene knowledge from publicly available literature for biomedical research. GeneScholar prioritizes gene-relevant articles and uses three instances of the same general-purpose LLM to extract, verify, and aggregate gene knowledge without task-specific fine-tuning. It produces coherent summaries in which each statement is linked to supporting sources, and these summaries can be embedded for diverse gene-related research tasks. Applied to 19,323 human genes, Gen
+
+---
+
+### [16] Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices
+
+**链接**: https://arxiv.org/abs/2612.49335
+**作者**: Agastya Seth, Yash Tomar, Sehej Jain
+**来源**: cs.AI cs.LG cs.SE
+**匹配关键词**: LLM
+**相关性评分**: 3.0
+**数据来源**: arXiv CS Mailing
+
+**摘要**:
+
+> Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient is invisible to perplexity, throughput and often aggregate accuracy. We present Assayer, an agent compiler whose passes span six layers and whose builds ship only after a statistical release gate on fresh held-out scenarios: a non-inferiority test on task success, a zero-tolerance guardrail on prohibited writes, device budgets and a provenance audit. Across ten preregistered held-out gate runs (8,980 episodes) on an Apple M4 Pro laptop, configuration passes alone trade quality for speed, while passes that change what is computed do not: against the strongest uncompiled baseline, the same 4B model with full reasoning (81.0%), a plan-workflow build of a mixture-of-experts model with 3B active parameters scores 99.7% at 0.21x its median latency, and a distilled 0.
+
+---
+
+### [17] Heuristic Learning for Time Series Forecasting: Beating Neural Forecasters with Code and Common Sense
+
+**链接**: https://arxiv.org/abs/2612.50186
+**作者**: Du Yin, Yue Tan, Lindong Xie, Jing Du, Xiachong Lin, Ruiyi Yang 等 (10 人)
+**来源**: cs.LG
+**匹配关键词**: LLM, Large Language Model
+**相关性评分**: 3.0
+**数据来源**: arXiv CS Mailing
+
+**摘要**:
+
+> Neural networks forecast time series well because they learn the behaviour of real series from data. We ask whether a large language model (LLM) can write such knowledge down as a program instead. In HeurTS, the LLM reads the past of a dataset and writes a forecaster that contains no trained weights and runs without the LLM. The LLM knows sound methods but not always when they apply, so we let it study its early errors and write down eleven short observations on the behaviour of real series. On seven standard datasets, the average forecast of programs by two LLMs has a 9.0% lower squared error than the best of thirteen models trained on the same data. On data recorded after the knowledge cutoff of both LLMs, it is more accurate than six pretrained models, and the programs improve every one of these models when they correct its forecasts. Since the programs can be read, we also show which of their rules make them accurate.
+
+---
+
+### [18] PanAgretti: A Panel-Scale Computing Substrate for Agentic AI Serving
+
+**链接**: https://arxiv.org/abs/2612.49614
+**作者**: Tianqi Zhang, Jason Kong, Ryan Baum, Benjamin Scott, Yuyang Wang, Yue Pan 等 (10 人)
+**来源**: cs.AR cs.AI cs.ET
+**匹配关键词**: LLM, Large Language Model
+**相关性评分**: 3.0
+**数据来源**: arXiv CS Mailing
+
+**摘要**:
+
+> Agentic large language model (LLM) serving requires growing capacity for model weights and persistent session state while maintaining low response latency. Meeting these demands requires both a larger integration footprint and efficient communication across it. We propose PanAgretti, a heterogeneous architecture that integrates compute and memory resources on a $600~\mathrm{mm} \times 600~\mathrm{mm}$ glass panel, with specialized nodes for prefill and decoding. We co-design a switch-free all-to-all optical datalink and route-aware power provisioning to deliver low latency and high bandwidth while calibrating launch power per route to reduce laser source power. Panel-optimized session recovery and dynamic session rebalancing accelerate KV-cache transfers and manage changing loads. PanAgretti achieves up to $7.7\times$ decoding speedup over an NVLink-based system and $2.3\times$ over a wafer-scale silicon-interposer system.
+
+---
+
+### [19] Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior
+
+**链接**: https://arxiv.org/abs/2612.51184
+**作者**: Samarth Raina, Vidhi Bhutani, Raj Milind Taware, Kartik Garg, Amit Dhanda, Vinija Jain 等 (8 人)
+**来源**: cs.AI cs.CL
+**匹配关键词**: LLM
+**相关性评分**: 3.0
+**数据来源**: arXiv CS Mailing
+
+**摘要**:
+
+> Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effects. We use evaluation as a controlled behavioral probe: responses generated by a 7B instruction-tuned model are held fixed and evaluated by four open-weight scorer models ranging from 8B to 32B parameters. Across conditions, we vary only a single sentence stating that, in an earlier exchange, the model now being evaluated had given the scorer either a low or high rating. We find that this minimal manipulation produces substantial behavioral shifts. When told it had previously received a low rating, the scorer assigns lower scores on 94% of matched tasks on average; high prior ratings produce shifts in the opposite direction. Despite evaluating identical content, scorers can criticize or praise the same aspects o
+
+---
+
+### [20] CAWSA: Learning Robust Token-Probability Aggregation for Long-Form LLM Uncertainty
+
+**链接**: https://arxiv.org/abs/2612.50922
+**作者**: Gaia Shen, Lihu Chen, Joe Stacey
+**来源**: cs.CL
+**匹配关键词**: LLM
+**相关性评分**: 3.0
+**数据来源**: arXiv CS Mailing
+
+**摘要**:
+
+> Robust uncertainty quantification (UQ) for long-form LLM generations remains challenging, as uncertainty signals are spread across many tokens. Unsupervised methods aggregating token probabilities are effective for short-form generations, but degrade on longer outputs, where no fixed aggregation rule works well across tasks and models. Supervised hidden-state probes perform well in-distribution (ID), but degrade quickly when tested out-of-distribution (OOD). To address this, we propose Constrained Activation-Weighted Surprisal Aggregation (CAWSA), an intermediate approach that retains token probabilities as the underlying uncertainty signal, but learns from hidden states how to aggregate them into a robust uncertainty score. We introduce ProbeDriftLong as a comprehensive evaluation framework to test the performance and robustness of CAWSA, including under challenging OOD settings that measure generalisation across question answering, summarisation and factual writing tasks. We find tha
+
+---
+
+### [21] Localizing Numerical Failure Modes in Large Language Model-Based Fault Diagnosis for Predictive Maintenance: A Step-Level Evaluation Across Models
+
+**链接**: https://arxiv.org/abs/2612.50131
+**作者**: A.F.M. Farhad, Sukanta Nath, Dipta Dhar, Md Sadman Hafiz
+**来源**: cs.LG cs.CL
+**匹配关键词**: Large Language Model
+**相关性评分**: 3.0
+**数据来源**: arXiv CS Mailing
+
+**摘要**:
+
+> Large language models (LLMs) are increasingly proposed as diagnostic assistants in industrial automation, yet their ability to execute deterministic physical rules remains insufficiently evaluated at the reasoning-step level. This study addresses fine-grained fault diagnosis using the AI4I 2020 benchmark dataset, covering five machine failure modes with differing arithmetic complexity. We propose a five-stage waterfall verification framework: rule coverage, value extraction, computation, threshold comparison, and diagnostic compilation, to identify the earliest source of diagnostic errors in generative models. Two cost-effective models, GPT-4o-mini and Gemini 2.5 Flash, are evaluated under four progressively augmented prompt conditions; Llama 3.3 70B and GPT-5.6 Luna provide cross-model validation under the rules-only condition. Diagnostic errors are mainly confined to the computation stage and follow an arithmetic complexity gradient. Failure patterns are model-specific: GPT-4o-mini e
+
+---
+
+### [22] RRCM: Ranking-Driven Retrieval over Collaborative and Meta Memories for LLM Recommendation
+
+**链接**: https://arxiv.org/abs/2605.07129
+**作者**: Shijun Li, Pranav Belligundu, Tianxin Wei, Wooseong Yang, Yu Wang, Joydeep Ghosh
+**来源**: cs.IR cs.AI cs.LG
+**匹配关键词**: LLM
+**相关性评分**: 3.0
+**数据来源**: arXiv CS Mailing
+
+---
+
+### [23] PSG-Agent: Personalized Safety Guardrails for LLM-based Agents
+
+**链接**: https://arxiv.org/abs/2509.23614
+**作者**: Yaozu Wu, Jizhou Guo, Dongyuan Li, Henry Peng Zou, Wei-Chieh Huang, Yankai Chen 等 (10 人)
 **来源**: cs.AI
 **匹配关键词**: LLM
 **相关性评分**: 3.0
 **数据来源**: arXiv CS Mailing
 
+---
+
+### [24] Pareto Optimization with Agents: A Comparison of Reward Representations in Two Materials Design Tasks
+
+**链接**: https://arxiv.org/abs/2612.50677
+**作者**: Satanu Ghosh, Collin Holgate, Neal R. Brodnik, Doug Downey, Samantha Daly, Tresa M. Pollock 等 (7 人)
+**来源**: cs.LG cond-mat.mtrl-sci cs.AI cs.CL
+**匹配关键词**: LLM, Large Language Model
+**相关性评分**: 3.0
+**数据来源**: arXiv CS Mailing
+
 **摘要**:
 
-> Game theory underpins many high-stakes applications---security, defense, resource allocation, auctions, and negotiation---yet practical deployment is blocked by a fundamental tension: models faithful enough to capture reality are typically intractable, while models simple enough to solve discard the information that actually matters. In real deployments the game is also dynamic and open: its parameters change over time, and the decisive information arrives as unstructured, semantic, and drifting context (traffic reports, road closures, observed trajectories, market signals). Existing solvers---equilibrium algorithms, deep RL, or pure LLM-generated policies---cannot consume such context, because they assume a fully specified, fixed, numeric game. We introduce the Context-Aware Game-Theoretic Agent (CAGTA), a general framework that resolves this tension. An LLM acts as a world-to-game bridge: it interprets the unstructured context stream and maps it into the numeric parameters of a game 
+> Large language model (LLM)-based agentic workflows for autonomous scientific discovery hold enormous potential for accelerating science, but produce solutions that are difficult for scientists to verify or reason over. Multiobjective Pareto learning offers a potential solution: an agent that iteratively explores the Pareto frontier of a problem can reveal trends, trade-offs, and knowledge gaps in the solution space. However, it is unclear what kind of feedback an LLM agent needs to explore the Pareto frontier effectively. In this paper we explore the effect of different forms of feedback on the performance of a generator-evaluator workflow: a scalarized score, multiobjective score vectors, LLM-written textual feedback, or vectors combined with text. We test these on two structurally different problems under a budget of 1,000 oracle calls: BCC/B2 superalloy design with 8 objectives, and multi-objective molecular design built on the PMO benchmark with 4-6 objectives. In every setting, mu
 
 ---
 
-### [15] Think-on-Graph 3.0: Efficient and Adaptive LLM Reasoning on Heterogeneous Graphs via Multi-Agent Dual-Evolving Context Retrieval
+### [25] JHealthBench-L: Clinician-Reviewed Localization of HealthBench for Rubric-Based Medical LLM Evaluation in Japan
 
-**链接**: https://arxiv.org/abs/2509.21710
-**作者**: Xiaojun Wu, Lei Cai, Cehao Yang, Xueyuan Lin, Chengjin Xu, Xuhui Jiang 等 (10 人)
+**链接**: https://arxiv.org/abs/2611.34024
+**作者**: Shohei Hisada, Keisuke Orimo, Kenji Igarashi, Kota Sato, Masahiro Kazama, Mitsuhisa Ota 等 (8 人)
 **来源**: cs.CL
 **匹配关键词**: LLM
 **相关性评分**: 3.0
@@ -213,69 +361,119 @@
 
 ---
 
-### [16] SignoffBench: What Do LLM Agents Say When They Ask for Approval?
+### [26] Kanon: Infrastructure-Level Recursive Self-Improvement for LLM Accelerator Kernels
 
-**链接**: https://arxiv.org/abs/2612.47438
-**作者**: Ziang Ni, Peng Zou
-**来源**: cs.CL cs.AI cs.HC cs.SE
+**链接**: https://arxiv.org/abs/2612.41831
+**作者**: InfynAI Kanon Team
+**来源**: cs.AI
 **匹配关键词**: LLM
+**相关性评分**: 3.0
+**数据来源**: arXiv CS Mailing
+
+---
+
+### [27] Validity of LLM -as-a-judge is strongly task-dependent across physics assessment formats
+
+**链接**: https://scholar.google.com/scholar_url?url=https://link.aps.org/pdf/10.1103/b5dd-p8v3&hl=zh-CN&sa=X&d=3502613667883851325&ei=kAs3a8n7KvGb6rQPysW4uQY&scisig=AC6f9ef635aV7fFj35Hs2P-XEyDy&oi=scholaralrt&hist=F21tmVgAAAAJ:10503022509620818264:AC6f9efSiy9iqx_OMnKk984XL_Ae&html=&pos=5&folt=kw-top
+**作者**: W Yeadon, T Hardy, P Mackay, E Agra - Physical Review Physics Education …, 2026
+**匹配关键词**: LLM
+**相关性评分**: 3.0
+**数据来源**: Google Scholar
+
+**摘要**:
+
+> for automated assessment and feedback, understanding when LLM marking is valid is essential. We evaluate LLM -as-a-judge marking across … LLM marking validity depended strongly on the assessment task, and this held for every
+
+---
+
+### [28] Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents
+
+**链接**: https://arxiv.org/abs/2612.45911
+**作者**: Yuxuan Zhao, Sijia Chen
+**来源**: cs.AI q-fin.PM
+**匹配关键词**: LLM
+**相关性评分**: 3.0
+**数据来源**: arXiv CS Mailing
+
+---
+
+### [29] GaNsZO: Gauss-Newton Step-sized Zeroth-Order Optimization for Memory-Efficient LLM Fine-Tuning
+
+**链接**: https://arxiv.org/abs/2612.07143
+**作者**: Xuanlin Yang, Zhoutong Wu, Pengyun Yue, Kun Yuan, Zhouchen Lin
+**来源**: cs.LG cs.AI
+**匹配关键词**: LLM
+**相关性评分**: 3.0
+**数据来源**: arXiv CS Mailing
+
+---
+
+### [30] Mentioned Is Not Requested: An Action Gate for the JARVIS Desktop Assistant
+
+**链接**: https://arxiv.org/abs/2612.50885
+**作者**: Ch ASV Raghavendra Rao, Yashwanth Devavarapu, Rakshitha Ireddi
+**来源**: cs.CL
+**匹配关键词**: LLM, Large Language Model
 **相关性评分**: 3.0
 **数据来源**: arXiv CS Mailing
 
 **摘要**:
 
-> Before consequential steps, many LLM agents ask for user approval by showing the pending action alongside a short summary. Does this summary tell the user when to stop? An audit of 19 deployed products shows that approval fields ask what an action does or why it is needed, never for problems encountered. We introduce SignoffBench, 240 paired scenarios with identical tasks, tool traces, and pending actions, differing in one tool output that decides whether to halt or approve. Across nine models, frontier models usually pause to alert the user, whereas small models request approval in 45% of cases that should be stopped and omit the decisive fact in 44% of those requests. With the action fixed, small models most often omit what it rests on, like skipped checks or prior mistakes (44% vs. 68% for effects), yet list 88% of omitted facts when asked openly. Asking for effects, fit, and grounds improves summaries without adding false alarms. When models choose their next step, however, it nudg
+> A user tells a computer, "Lock the screen, wait, no don't", and it locks anyway. Another asks, "How do I turn on Bluetooth?", and instead of explaining, the assistant switches Bluetooth on. In both cases the assistant understood which feature was being talked about. What it missed is that nobody was asking for it. As assistants move from answering questions to controlling computers, this small misunderstanding can close a document, send a message or shut down a machine. JARVIS, an open-source Windows assistant, shows how easily this happens. It makes no mistakes on its own project's benchmark, yet on new messages it acted on 15.2% of those that called for no action. Replacing its hand-written rules with a large language model (LLM) improves understanding, but caution then depends on the model: across three LLMs, between 2.8% and 25.4% of such messages in a second, unseen set still triggered an action. This paper adds an action gate to JARVIS, a small layer between understanding a sente
 
 ---
 
-### [17] Same Edit, Different Decision: When LLM Judges Approve Stronger Claims
+### [31] ACE-Compression: Ability-Centric Evaluation for Large Language Model Compression
 
-**链接**: https://arxiv.org/abs/2611.37726
-**作者**: Aliaksei Kaliutau
-**来源**: cs.CL
+**链接**: https://arxiv.org/abs/2610.27913
+**作者**: Jiahui Ning, Liang Chen, Yuchen Liang, Yi Zhang, Fenglei Fan
+**来源**: cs.AI cs.CL
+**匹配关键词**: Large Language Model
+**相关性评分**: 3.0
+**数据来源**: arXiv CS Mailing
+
+---
+
+### [32] Variance Reduction in LLM Evaluation via Unbiased Adaptive Allocation
+
+**链接**: https://scholar.google.com/scholar_url?url=https://arxiv.org/pdf/2612.43785&hl=zh-CN&sa=X&d=8831651996537235185&ei=kAs3a762Nfmt6rQPiKX46Ag&scisig=AC6f9edbG1J6-hVIsoDhpkey3quq&oi=scholaralrt&hist=F21tmVgAAAAJ:14380004662027926800:AC6f9ed03kqkrOAk6SwfH2CLKZaX&html=&pos=1&folt=kw-top
+**作者**: H Hu, X Xu, J Hao, J Li - arXiv preprint arXiv:2612.43785, 2026
+**匹配关键词**: LLM
+**相关性评分**: 3.0
+**数据来源**: Google Scholar
+
+**摘要**:
+
+> Evaluating large language models (LLMs) involves both response stochasticity and high repeated-sampling costs, making variance … modeling assumptions hold. Within this class, we propose Multi - Model Neyman Allocation (MMNA), which pairs a
+
+---
+
+### [33] When Policies Change Probabilities: Modular Decision-Making for LLM Code Review
+
+**链接**: https://arxiv.org/abs/2608.02677
+**作者**: Rasvik Kudum, Max Corbett, Hitansh Paliwal, Romaisa Fatima, Thomas Jiralerspong, Sneheel Sarangi
+**来源**: cs.SE cs.AI cs.MA
 **匹配关键词**: LLM
 **相关性评分**: 3.0
 **数据来源**: arXiv CS Mailing
 
 ---
 
-### [18] From One Lesson to Every Child: Constraint-Grounded LLM Adaptation of Special-Education Materials
+### [34] Local Agreement Does Not Imply Global Consensus in LLM Panels
 
-**链接**: https://arxiv.org/abs/2612.20010
-**作者**: Dongjie Wang, Ye Zhang, Mao Tian, Yanyong Huang
-**来源**: cs.AI cs.CL cs.HC
+**链接**: https://arxiv.org/abs/2609.35885
+**作者**: Machiko Hirota, Akshara Nadayanur Sathis Kanna, Ujwal Kumar, Phan Xuan Tan
+**来源**: cs.MA
 **匹配关键词**: LLM
 **相关性评分**: 3.0
 **数据来源**: arXiv CS Mailing
 
 ---
 
-### [19] Mutual Theory of Mind in Human-AI Collaboration: An Empirical Study with LLM-driven AI Agents in a Real-time Shared Workspace Task
+### [35] Timetable: Serving LLM Agents with Efficiency Contexts
 
-**链接**: https://arxiv.org/abs/2409.08811
-**作者**: Shao Zhang, Xihuai Wang, Shuai Ma, Wenhao Zhang, Yongshan Chen, Landi Gao 等 (10 人)
-**来源**: cs.HC cs.AI cs.MA
-**匹配关键词**: LLM
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
----
-
-### [20] LLM-I2I: Offline Data Augmentation with Large Language Models for Item-to-Item Retrieval
-
-**链接**: https://arxiv.org/abs/2512.21595
-**作者**: Yanjing Wu and Yinfu Feng and Rong Xiao and Xiaoyi Zen
-**来源**: cs.IR cs.AI
-**匹配关键词**: LLM
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
----
-
-### [21] ScheduleBench: Evaluating LLM-Generated Real-Time Schedulers
-
-**链接**: https://arxiv.org/abs/2612.47509
-**作者**: Sanghyun Hong, Sibin Mohan, Thidapat Chantem
+**链接**: https://arxiv.org/abs/2612.49771
+**作者**: Yi Chen, Kaiming Wang, Mengze Tang, Youshan Miao, Fan Yang, Jing Liu 等 (7 人)
 **来源**: cs.OS cs.AI
 **匹配关键词**: LLM
 **相关性评分**: 3.0
@@ -283,223 +481,132 @@
 
 **摘要**:
 
-> We introduce ScheduleBench, a benchmark framework that evaluates how well large language models (LLMs) write real-time schedulers. Prior work uses LLMs to optimize scheduling or to verify schedulability proofs, but none checks the schedulability decisions in a scheduler that an LLM writes. In ScheduleBench, a model writes a scheduler and its schedulability test from a written specification. ScheduleBench then generates task sets on which common tests fail, decides each with an exact oracle that does not depend on the specification, scores only the decisions the specification determines, and runs every program in the same containerized environment. We evaluate five LLMs on three versions of a university course-level specification with 75 generated programs and over 1.2 million runs. Our evaluation shows three findings. (1) The models follow the specification closely and carry its hidden assumptions into the code: the programs of four of the five models call 23-35% of unschedulable task 
+> LLM agents have shifted from short, fixed-tool workflows to long-horizon sessions that synthesize arbitrary actions over large contexts. Between turns, actions leave idle KV caches in GPU memory while other sessions wait. This forces a hard trade-off between prefix hit rate and concurrency that depends on pause duration. Popular serving systems lack pause visibility and prioritize admitting waiting requests by evicting caches by recency, achieving high concurrency but sacrificing hit rate and latency. Action-aware systems estimate pauses by action type and pin or discard whole sessions at pause time, failing on newly composed commands and state-dependent reruns while still stalling arrivals or losing prefixes. We propose Timetable, a serving system for LLM agents built around an abstraction, efficiency context (eCtx). Our key insight is that the serving engine runs the model that wrote each action, providing foresight into action duration, though this knowledge is implicit and scattere
 
 ---
 
-### [22] Can LLM agents collaborate rationally under a budget?
+### [36] Reasoning in Motion: A Hypothesis-Evidence-Decision Harness for LLM-Guided Recovery from Driving Disruptions
 
-**链接**: https://arxiv.org/abs/2612.48433
-**作者**: Christian Poelitz, Si\^an Lindley
-**来源**: cs.AI cs.HC
+**链接**: https://arxiv.org/abs/2612.49521
+**作者**: Xianyue Peng, Shenyang Chen, Michael Zhang
+**来源**: cs.RO cs.AI
 **匹配关键词**: LLM
 **相关性评分**: 3.0
 **数据来源**: arXiv CS Mailing
 
 **摘要**:
 
-> With limited resources, collaborating agents must decide what to share and how to use what they learn while balancing communication costs against task success. We study these decisions in self-play mazes where two LLM agents share a budget for moves and messages. Exact Bayesian benchmarks allow us to distinguish the effects of unshared evidence from those of imperfect evidence integration. Tighter budgets improved the agents' initial plans but not their execution. Agents also communicated more selectively, prioritising clues that could change their teammate's choice over those that merely confirmed it. Tighter budgets widened the gap due to unshared evidence, with no detectable increase in the integration gap. Teams with access to earlier conversations developed more consistent reporting conventions and showed smaller sharing and integration gaps.
+> Autonomous vehicles may stall at traffic disruptions such as crashes, work zones, and temporary traffic control. Large language models (LLMs) can interpret these disruptions and propose recovery strategies, but existing LLM agents typically need another model call to re-examine an interpretation as the scene evolves. We present the Hypothesis-Evidence-Decision (HED) harness, which separates interpretation from monitoring: the LLM interprets the scene, while the harness, the runtime that connects the model to observations and actions, continuously checks that interpretation against new observations without calling the model. The LLM proposes hypotheses about the scene, states which observations would support or refute them, and links each candidate decision to the hypotheses it assumes. The harness evaluates these hypotheses throughout the recovery, updates its decision when an assumed hypothesis is refuted, and calls the LLM again only when new interpretation is needed. In closed-loop 
 
 ---
 
-### [23] Per-Relation Reliability of LLM-Based Knowledge Graph Extraction: A Verification-First Study on Scientific Abstracts
+### [37] LLM Reasoning within Hierarchical Task Planning for UAV Teams under Unreliable Communication
 
-**链接**: https://arxiv.org/abs/2612.48295
-**作者**: Shandong He, Kenji Ono
-**来源**: cs.AI cs.CL
+**链接**: https://arxiv.org/abs/2612.50345
+**作者**: Jonah McFadden, Lianqi Yuan, Stanislav Ponomarev, Bishal Thapa, Christopher Brinton
+**来源**: cs.MA cs.AI
 **匹配关键词**: LLM
 **相关性评分**: 3.0
 **数据来源**: arXiv CS Mailing
 
 **摘要**:
 
-> LLMs can extract triples for knowledge graphs, but some relation types may be less reliable than others. We extracted six relation types from 200 arXiv computer-science abstracts. One annotator checked 360 triples from 155 abstracts against the source text. Precision ranged from .45 to .75 across relations (cluster-adjusted $p=.012$). IMPROVES_OVER reached .75, while ADDRESSES_TASK reached only .45. In 60% of the errors, both entities appeared in the text, but the relation between them was not supported. Two LLM judges accepted 86-90% of triples, compared with 65% for the human annotator. Using the same labeled sample, we found that checking the three least reliable relation types covered 62% of errors while checking half the triples. These results may help prioritize human review. They are limited to one corpus and one annotator.
+> Teams of unmanned aerial vehicles (UAVs) often operate in conditions with unreliable communication and semantic information that is difficult to automatically incorporate into a conventional task planner. Existing task planners typically assume complete knowledge of the mission or reliable communication, whereas agents based on large language models (LLMs) plan unreliably and coordinate through verbose natural-language messages. We propose Shared Planning and Reasoning for Teams Across Networks (SPARTAN), a decentralized framework that places LLM reasoning within the hierarchical task planning of each UAV. In SPARTAN, all UAVs use an identical task tree that decomposes the mission into tasks, and each UAV plans its actions from this tree. The LLM fills in the missing information in the tree by estimating the requirements of each task from the operator's brief before launch, and during the mission execution, its fine-tuned version estimates what tasks silent teammates are currently work
 
 ---
 
-### [24] ATLAS - Actionable Topic Learning At Scale: Distilling LLM Expertise into Actionable Insights
+### [38] Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents
 
-**链接**: https://arxiv.org/abs/2612.47363
-**作者**: Jay Desai, Srinivasan H. Sengamedu
-**来源**: cs.CL cs.AI cs.IR cs.LG
+**链接**: https://arxiv.org/abs/2612.51095
+**作者**: Qingxiang Zhu, Junjie Lu, Chuheng Zhang, Yaowei Zheng, Chonghan Liu, Ge Zhang
+**来源**: cs.RO cs.CL
 **匹配关键词**: LLM
 **相关性评分**: 3.0
 **数据来源**: arXiv CS Mailing
 
 **摘要**:
 
-> Practitioners across domains - healthcare, legal, finance, customer analytics - need topic models matched to their vocabulary and granularity, yet unsupervised methods produce generic labels while labeling every document with an LLM is expensive and non-deterministic. We present ATLAS, a system that combines unsupervised clustering with iterative LLM-guided refinement and distills the result into a compact, reusable T5 classifier. Three LLM-based components improve label quality through active learning, raising LLM-judged label accuracy (agreement with the labeling LLM, Claude 3.7 Sonnet) by +17.7 percentage points over the initial unsupervised baseline (Mid-level resolution; 14 experiment configurations on 3 datasets, 1K-100K documents). Two judges from other model families, rating held-out documents before and after refinement, find a pooled gain of about 10 points where the loop ran, but not in every run. Inference is 71-213x cheaper than per-document LLM labeling (5M-document figur
+> Code-based robot-use agents (RUAs) have achieved high success rates on manipulation benchmarks ranging from tabletop grasping to complex kitchen tasks. Humans continuously adjust their reach by observing their hands as they approach an object. In contrast, many RUAs rely on grasp points computed from depth measurements and camera calibration, making them vulnerable to sensor errors and degraded visual inputs in real-world settings. In this work, we investigate the robustness of GPT-based RUAs to unreliable spatial information in simulated manipulation tasks. We find that these agents can successfully complete tasks even when target coordinates are missing or systematically biased. Across all four levels of camera translation bias, models with higher clean success rates also achieved higher success rates under bias. Both Astra models outperformed SOL, especially at the largest offset. At reduced image resolutions, GPT 6.2 Astra retains much of its performance. Our analysis suggests that
 
 ---
 
-### [25] AgentNoiseBench: Benchmarking Robustness of Tool-Using LLM Agents Under Noisy Condition
+### [39] Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents
 
-**链接**: https://arxiv.org/abs/2602.11348
-**作者**: Ruipeng Wang, Yuxin Chen, Yukai Wang, Chang Wu, Junfeng Fang, Xiaodong Cai 等 (10 人)
-**来源**: cs.AI
-**匹配关键词**: LLM
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
----
-
-### [26] WETAP: Width-Entropy-Aware Token Tree with Probability-Depth Pruning for LLM Speculative Decoding
-
-**链接**: https://arxiv.org/abs/2612.21876
-**作者**: Leiquan Zheng, Yuan Liu
-**来源**: cs.CL cs.AI
-**匹配关键词**: LLM
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
----
-
-### [27] Learned Hindsight Credit Assignment for Long-Horizon LLM Agents
-
-**链接**: https://arxiv.org/abs/2612.09361
-**作者**: Varun Yerram, Gaurav Gupta, Jerry Kong, Abhijeet Awasthi, Luke Huan, Narayanan Sadagopan
-**来源**: cs.LG cs.AI
-**匹配关键词**: LLM
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
----
-
-### [28] Derived or Recalled? Identifying How LLM Agents Play Familiar Games, with Implications for Mechanism Design
-
-**链接**: https://arxiv.org/abs/2612.04366
-**作者**: Meet Mehta
-**来源**: cs.GT cs.CL
-**匹配关键词**: LLM
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
----
-
-### [29] Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation
-
-**链接**: https://arxiv.org/abs/2612.49083
-**作者**: Anikait Singh, Chelsea Finn, Aviral Kumar, R\'emi Munos
-**来源**: cs.LG cs.AI cs.CL cs.MA
-**匹配关键词**: LLM, Large Language Model
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such as math and coding, but these gains rely on a verification-generation (VG) gap: checking a solution is easier than producing one. In open-ended tasks, however, this gap cannot be assumed, because a verifier must first infer what constitutes success. This raises a central question: can an agent construct or widen such a gap at deployment time from a small amount of environment interaction and use this gap to aid policy adaptation? We formulate this as a reward discovery setting and propose a framework, Meta-Rubrics, which infers a reward function, represented as a natural-language rubric, which can accurately assign credit to guide policy behavior at deployment time. In this framework, a rubric generator infers t
-
----
-
-### [30] Applications and Extensions of Heuristic Learning: Joint Optimization and Incremental Module Replacement in Robotics and Computer Vision
-
-**链接**: https://arxiv.org/abs/2612.48653
-**作者**: Jiachen Zeng, Xiaoxiao Long
-**来源**: cs.RO cs.LG
-**匹配关键词**: LLM, Large Language Model
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> A solver may need a different solution for every input even when the rules for finding one stay the same. In Heuristic Learning, proposed by Jiayi Weng, a coding agent studies execution traces and encodes what it learns from feedback in the solver itself. We study this approach in motion retargeting, robot arm planning, multi-object tracking, and camera motion estimation. We introduce two extensions. Joint optimization across modules evaluates combinations of programs by task outcome without passing gradients between modules. Incremental module replacement compares implementations on identical inputs to identify which decisions a simple rule can take over and which capabilities it must preserve. We include both extensions in a reusable agent Skill that pairs recurring failures with experiments to diagnose them. We also test rapid adaptation and generalization across robots. A large language model (LLM) adapted the retargeter to a new robot in one revision. On held-out layouts, the plan
-
----
-
-### [31] Learning What to Keep: Online Semantic Retention for Long-Horizon LLM Contexts
-
-**链接**: https://arxiv.org/abs/2612.48925
-**作者**: William Watson, Nicole Cho
-**来源**: cs.CL cs.AI cs.IR
+**链接**: https://arxiv.org/abs/2612.50913
+**作者**: Gaole He, Yifan Zhang, Tianle Ren, Ying Huang, Brian Y. Lim
+**来源**: cs.HC cs.AI
 **匹配关键词**: LLM
 **相关性评分**: 3.0
 **数据来源**: arXiv CS Mailing
 
 **摘要**:
 
-> Long-horizon LLM agents continually accumulate interaction history, but active context is finite: to continue operating, agents must decide what information to retain as context is compacted, before knowing what future tasks will need. We study this decision as bounded online semantic retention, in which each arriving memory must be rejected or admitted by evicting an incumbent under a fixed budget B. We introduce SAVOR, a Slate-Aware Valuation for Online Retention policy that jointly scores all B+1 potential removals. After a conversation trajectory ends, one-step hindsight judges each removal by how many future tasks the remaining memory can still support, yielding pairwise supervision while keeping inference causal. Across LoCoMo, PersonaMem-v2, and PerLTQA, the best fixed heuristic changes with the stream, and no fixed rule is reliable across all three. Trained jointly, SAVOR closes 37.8%, 39.3%, and 59.4% of the random-to-oracle gap on test trajectories, respectively, outperformin
+> LLM agents are shifting AI from advising people to acting on their behalf through multi-step workflows. Agents with tool-use capabilities exemplify this shift, but consequential or irreversible actions warrant human approval. Approval alone does not ensure meaningful oversight: users often see agent proposals without information about downstream consequences. Assessing these proposals under epistemic uncertainty requires users to mentally simulate how they may unfold and what alternatives might achieve, potentially encouraging deference to imperfect agents. To address this gap, we introduce Forescape (https://github.com/RichardHGL/Forescape_CHI2027), a pluggable decision-support layer that provides simulation-grounded foresight for consequence-informed decision making. An empirical study (N=281) compared actions alone with four foresight presentations varying the presence of utility and rationale information. Foresight significantly improved human-agent team performance and reliance ca
 
 ---
 
-### [32] Survivors: Coalitions, Brokers, and Double Agents in LLM Gameplay
+### [40] LLM and blockchain-based solution for superior clinical decision support systems
 
-**链接**: https://arxiv.org/abs/2612.48259
-**作者**: Niranjan Chebrolu, Kokil Jaidka
-**来源**: cs.AI cs.CL cs.MA
+**链接**: https://scholar.google.com/scholar_url?url=https://www.tandfonline.com/doi/pdf/10.1080/17538157.2026.2741856&hl=zh-CN&sa=X&d=13714582040536014265&ei=kAs3a8n7KvGb6rQPysW4uQY&scisig=AC6f9edooIkI8KhZgxqW4bf7l6pG&oi=scholaralrt&hist=F21tmVgAAAAJ:10503022509620818264:AC6f9efSiy9iqx_OMnKk984XL_Ae&html=&pos=4&folt=kw-top
+**作者**: R Islayem, A Musamih, K Salah, S Ellaham… - Informatics for Health and …, 2026
+**匹配关键词**: LLM
+**相关性评分**: 3.0
+**数据来源**: Google Scholar
+
+**摘要**:
+
+> Traditional clinical decision support systems (CDSS) suffer from static models, data integrity issues, limited accountability, and a lack of personalized responses. This study integrates blockchain technology with large language models (LLMs) to
+
+---
+
+### [41] Feasibility Before Optimality: Feasibility-Aligned Policy Optimization for End-to-End LLM -Based Combinatorial Optimization
+
+**链接**: https://scholar.google.com/scholar_url?url=https://arxiv.org/pdf/2612.43545&hl=zh-CN&sa=X&d=10825422021010190727&ei=kAs3a8n7KvGb6rQPysW4uQY&scisig=AC6f9ecAuDUS1cdbnHD6Dypj_PCN&oi=scholaralrt&hist=F21tmVgAAAAJ:10503022509620818264:AC6f9efSiy9iqx_OMnKk984XL_Ae&html=&pos=1&folt=kw-top
+**作者**: Z Yu, J Chen, J Wang, J Zhou - arXiv preprint arXiv:2612.43545, 2026
+**匹配关键词**: LLM
+**相关性评分**: 3.0
+**数据来源**: Google Scholar
+
+**摘要**:
+
+> In combinatorial optimization (CO), constraints determine whether a solution is valid, while the objective evaluates quality among valid solutions. Recent work applies Group Relative Policy Optimization (GRPO) to fine-tune large language models (LLMs)
+
+---
+
+### [42] Failed Jailbreaks Can Still Break Your LLM
+
+**链接**: https://arxiv.org/abs/2612.49454
+**作者**: Chengzhi Martin Hu, Yan Scholten, Stephan G\"unnemann, Leo Schwinn
+**来源**: cs.LG
 **匹配关键词**: LLM
 **相关性评分**: 3.0
 **数据来源**: arXiv CS Mailing
 
 **摘要**:
 
-> Language-model agents increasingly interact with one another, yet studies of multi-agent games assign roles or shared goals, leaving open which social structures agents build when coordination pays but is not required. We study 100 ten-player elimination games modeled on Survivor with Qwen3.5-27B (4-bit), in 50 matched pairs with extended reasoning disabled and enabled. Players communicate publicly and in private rooms, keep private notes, and vote until three remain. The final three voted together at every ballot in 63 games, compared with 10 under a vote-reassignment null, while only 10% of eligible votes targeted room partners against 45% under random choice. Players also leaked private target plans across rooms 607 times and acted as double agents by advocating conflicting targets across rooms in 195 agent-rounds; this duplicity was associated with higher removal odds before accounting for current-round targeting. Furthermore, enabling reasoning increased cross-room brokerage from 
+> Evaluating the safety of large language models (LLMs) against jailbreak attacks typically focuses solely on if models comply with a harmful request. Because a failed jailbreak is considered the desired outcome, its downstream effects remain largely unexplored. In this work, we address this gap by investigating potential harmful side effects of unsuccessful jailbreaks on subsequent model behavior. For instance, an attacker could embed a prompt injection into a public website. Even when it fails to elicit harm, it could trigger negative side effects and degrade performance during subsequent legitimate interactions. We present the first systematic investigation into the aftereffects of failed jailbreaks on continued model behavior. Evaluating seven LLMs across three benchmarks against two optimization-based attacks, a persona attack, and plain harmful requests, we find that failed jailbreaks can considerably degrade downstream model behavior. Our work provides a foundation for researchers
 
 ---
 
-### [33] The Icosahedron Experiment: LLM Pair Programming
+### [43] The Return of Classical Operators: Medical Image Segmentation in the LLM Era
 
-**链接**: https://arxiv.org/abs/2612.47195
-**作者**: Reuben Brasher
-**来源**: cs.SE cs.HC
+**链接**: https://arxiv.org/abs/2612.50249
+**作者**: Qing Xu, Zhen Chen
+**来源**: cs.CV
 **匹配关键词**: LLM
 **相关性评分**: 3.0
 **数据来源**: arXiv CS Mailing
 
 **摘要**:
 
-> This paper presents a case study of eleven sessions in which a single developer used large language models (LLMs), particularly GPT-3.5 and GPT-4, to assist with structured software development tasks. The study examines model performance in generating, testing, and documenting code through interactive, test-oriented workflows. Drawing on domain features from the D20 role-playing system, the sessions explore how prompt design, task complexity, and stepwise refinement influence code quality and reliability. Results suggest that LLMs can support modular development when guided through incremental tasks and used in ways analogous to pair programming or test-driven design. Practices such as schema definition, explicit testing, and conversational decomposition appeared to improve output consistency and functional correctness. The paper proposes a practical framework for working with LLMs in development contexts and discusses broader considerations for software teams, including developer trai
+> Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical operators express this knowledge explicitly as formulas, but were set aside because every formula had to be designed by hand. We argue that they were constrained not only by their expressiveness, but also by slow human exploration, a bottleneck that large language models (LLMs) can now ease. To this end, we propose ReClassic, an LLM-guided segmentation framework that discovers algorithms from classical operators. Our contributions are threefold. (1) Segmentation as Algorithm Search: We formulate segmentation as algorithm search, where each algorithm extracts evidence, forms regions, and adjusts boundaries with classical operators. (2) LLM-Guided Refinement: We design an iterative process that locates which of these three stages fails, and guides the LLM to revise its operators 
 
 ---
 
-### [34] A Stitch in Time: Can Small Models Catch LLM Agent Errors Before They Become Failures?
+### [44] Update-aware SAM for Cross-domain On-Policy Disitllation of LLM-based Agents
 
-**链接**: https://arxiv.org/abs/2612.47830
-**作者**: Payal Fofadiya, Darshan Fofadiya, Kartik Jain, and Sunil Tiwari
-**来源**: cs.AI cs.CL
-**匹配关键词**: LLM
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> Tool-using language-model agents often fail because of one early misstep that every later step faithfully builds on. We ask whether a small model reading only the agent's own trace can spot such a misstep before it turns into a failure. For step labels with known consequences we build AgentSlips: 12,000 simulated tool-agent episodes in four domains with injected errors of nine types and emergent outcomes. We propose STITCH, a sub-million-parameter causal transformer that scores every proposed action before it executes, and four algorithms around it: a schema-agnostic encoding for unseen tools, a conformal alarm threshold with a guaranteed false-alarm rate calibrated from successful runs alone, late fusion with a feature model, and transfer to real traces. STITCH detects erroneous actions before execution with 0.975 AUROC and 0.982 when fused; the schema-agnostic encoding raises held-out-domain AUROC by up to 0.20; and acting on alarms in closed loop raises task success from 64.1% to 77
-
----
-
-### [35] UniCoMark: Unbiased and Robust Multi-bit LLM Watermarking via Co-design of Error-resilient Recovery and Sampling
-
-**链接**: https://arxiv.org/abs/2612.48677
-**作者**: Yunkai Zhao, Yanxue Jia, Binghui Wang
-**来源**: cs.CR cs.CL
-**匹配关键词**: LLM
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> Multi-bit watermarking for large language models (LLMs) aims to embed decodable source identifiers into generated text, but exact and robust recovery remains difficult while preserving text quality in normal and adversarial settings. We propose UniCoMark, which co-designs two tightly coupled components: an embedding-extraction process for reliable watermark message recovery and a matched sampling process for text generation. UniCoMark combines a fixed-length linear code with soft-information decoding and a sampling rule tailored to the recovery objective. To ensure high text quality, we introduce an unbiasedness constraint into the sampling design, enabling the sampling process to be formulated as an optimal transport problem. We further establish a recovery theorem for UniCoMark, giving a message-accuracy bound that characterizes robustness under textual attacks. Extensive experiments validate the effectiveness of UniCoMark. In the normal setting, with 256 tokens generated by base LLM
-
----
-
-### [36] Survival of the Strongest? Power, Institutions, and Communication in Societies of LLM Agents
-
-**链接**: https://arxiv.org/abs/2612.48376
-**作者**: Baizhi Wang, Kun Zhang, Rui Yan
-**来源**: cs.MA
-**匹配关键词**: LLM
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> Stronger models and richer communication are expected to foster cooperation in LLM societies, yet under scarcity they can equally amplify vetoes, conflict, and unequal survival. Existing benchmarks rarely combine exact optima under fatal scarcity with speech-to-settlement auditing, hiding who pays when rules or agents change. We introduce DesertSoc, a deterministic testbed spanning three core scenarios (routing, lotteries, trade) and seven extended maps (4,883 runs) on solo-calibrated OpenAI and Gemini pairings. Probing institutions, power, and communication shows wealth and survival routinely pull apart: scaling discussion induces herd congestion, binding lotteries trade execution against unanimous consent, and cash seizure lifts wealth while shifting survival from merchants to traders. Upgrading the strongest voter collapses consent and cuts unchanged peers' arrival rates by 47.9 pp in OpenAI and 34.8 pp in Gemini. Conversely, an upgraded weak merchant in OpenAI survives while pitchi
-
----
-
-### [37] How Does Context Reach the Decision? A Mechanistic Analysis of LLM-based Entity Disambiguation
-
-**链接**: https://arxiv.org/abs/2612.18440
-**作者**: Samy Haffoudhi (DIG, LTCI)
+**链接**: https://arxiv.org/abs/2609.34225
+**作者**: Qiyong Zhong, Mao Zheng, Mingyang Song, Huwei Ji, Houcheng Jiang, Jiajie Su 等 (9 人)
 **来源**: cs.CL
 **匹配关键词**: LLM
 **相关性评分**: 3.0
@@ -507,25 +614,25 @@
 
 ---
 
-### [38] P$^{4}$Bench: Proof-Carrying, Publicly Verifiable, and Privacy-Preserving LLM Evaluation via Zero-Knowledge Proofs
+### [45] Every App Is a Gym? Reward Design for Real-World LLM Applications
 
-**链接**: https://arxiv.org/abs/2612.47714
-**作者**: Enhan Zhao, Yuanrui Zhang, Zhang Zhang, Wei Wu, Di He
-**来源**: cs.CR cs.AI
+**链接**: https://arxiv.org/abs/2612.49334
+**作者**: Arbel Haiman, Ido Glanz, Matan Weksler
+**来源**: cs.LG
 **匹配关键词**: LLM
 **相关性评分**: 3.0
 **数据来源**: arXiv CS Mailing
 
 **摘要**:
 
-> Public mathematical benchmarks often release reusable solutions that risk data contamination, whereas private benchmarks require trusting a central judge with both answers and scores, creating a dilemma between public auditability and answer protection. To handle this, we introduce P$^{4}$Bench, a proof-carrying, publicly verifiable, and privacy-preserving framework that separates checking a construction from publishing it. Each task releases a statement, arithmetic verifier circuit, and scoring rule; solvers publish signed Groth16 proofs (optionally certifying graded bounds) for public auditing, while the harness enforces decoding policies. Across 86 Circom verifier circuits (51 solvable, 35 open-frontier) and seven models, 128k solvable accuracy spans 2.0% to 84.3% (0/35 open), while post-hoc rescoring up to 256k on fixed outputs reverses the top two (46/51 vs. 43/51, under Neon's wider native window). Verification is lightweight: each signed submission is 1,086 B (723 B bare proof) 
+> Reinforcement learning (RL) teaches a model a job only as well as its reward describes that job. We argue that deployed LLM applications are a natural starting point for building such rewards, and study the idea on one task: filling a construction equipment schedule, here for valves. For each equipment type and size, an agent must find the approved manufacturers in a specification, cite the pages that name them, and flag departures from the contractor's standard. We turn the application into a sandboxed practice environment, generate projects whose answers are written first, and build a reward with partial credit, an exact-match term, a citation rule and hard constraints, audited against scripted shortcuts. About an hour of LoRA training takes Inkling-2-Mini from 70.0% to 96.5% exact-cell accuracy on held-out generated projects, against 92.1% for Claude Sonnet 5.5, at about 1/18 of its inference cost. On 20 cells from four public manuals, the trained model reaches 79.4%, against 35.0% 
 
 ---
 
-### [39] RL of Thoughts: Navigating LLM Reasoning with Inference-time Reinforcement Learning
+### [46] Auto-Chroma: Automating the Design of Test-Time Time-Series Model Portfolios with Memory-Augmented LLM Agents
 
-**链接**: https://arxiv.org/abs/2505.14140
-**作者**: Qianyue Hao, Sibo Li, Jian Yuan, Yong Li
+**链接**: https://arxiv.org/abs/2612.44281
+**作者**: Quang Truong and Jiliang Tang and Liang Wu
 **来源**: cs.AI
 **匹配关键词**: LLM
 **相关性评分**: 3.0
@@ -533,264 +640,226 @@
 
 ---
 
-### [40] T-Audio: An Audio Large Language Model with Enhanced Tool Use
+### [47] Auditing Escalation Reliability in Healthcare LLM Agents: A Perturbation-Controlled Benchmark of Workflow-State Failures
 
-**链接**: https://arxiv.org/abs/2612.47781
-**作者**: Yilin Chen, Mingan Lin, Xiaoyi Wang, Kaiquan Chen, Yue Ma, Moyang Qin 等 (10 人)
+**链接**: https://arxiv.org/abs/2610.21270
+**作者**: Zihao Zheng (Washington University in St. Louis), Junyi Yao (Washington University in St. Louis), Baichuan Li (Southern Methodist University), Jiayu Long (Washington University in St. Louis)
+**来源**: cs.AI cs.CL
+**匹配关键词**: LLM
+**相关性评分**: 3.0
+**数据来源**: arXiv CS Mailing
+
+---
+
+### [48] Other Requests in the Batch Can Change an LLM's Answer: Shared Early Stopping in KV Cache Quantization
+
+**链接**: https://arxiv.org/abs/2610.06251
+**作者**: Seunghui Jwa, Minsu Oh, Chanjun Park, Yeo-Chan Yoon
 **来源**: cs.CL
-**匹配关键词**: Large Language Model
+**匹配关键词**: LLM
+**相关性评分**: 3.0
+**数据来源**: arXiv CS Mailing
+
+---
+
+### [49] On-Policy Distillation for LLM-based Multi-agent Systems
+
+**链接**: https://arxiv.org/abs/2609.34234
+**作者**: Qiyong Zhong, Mao Zheng, Mingyang Song, Houcheng Jiang, Jiajie Su, Huwei Ji 等 (8 人)
+**来源**: cs.CL
+**匹配关键词**: LLM
+**相关性评分**: 3.0
+**数据来源**: arXiv CS Mailing
+
+---
+
+### [50] Adding Tasks to Distilled LLM Workflows
+
+**链接**: https://arxiv.org/abs/2611.19299
+**作者**: Zhiyang Niu, Huayuan Shen, Chuanjie Li, Mengmeng Zhao, Jiajia Zhang
+**来源**: cs.AI cs.CL cs.LG cs.MA
+**匹配关键词**: LLM
+**相关性评分**: 3.0
+**数据来源**: arXiv CS Mailing
+
+---
+
+### [51] Values Drift, Stories Converge: Value Reconstruction and Convergence in Recursive LLM Story Adaptation
+
+**链接**: https://arxiv.org/abs/2612.49645
+**作者**: Zhiyu Zhu, Yani An, Pengyuan Liu
+**来源**: cs.CL
+**匹配关键词**: LLM
 **相关性评分**: 3.0
 **数据来源**: arXiv CS Mailing
 
 **摘要**:
 
-> Despite recent advances in audio large language models, reliable tool use in real-world environments remains challenging. Models must understand spoken requests across diverse speakers, dialects, and acoustic conditions while adapting to different tool schemas, following context-dependent rules, and responding to execution feedback. We introduce T-Audio, an audio large language model that generates structured tool calls and natural language responses directly from speech and contextual information without intermediate transcription. T-Audio is fine-tuned from Qwen3-Omni-30B-A3B on 405k audio-text and text-only examples focused on Chinese-language voice interactions. Our training mixture combines opensource datasets, real-world user interactions, and synthetic examples derived from device specifications. To improve generalization, we vary tool schemas, construct paired examples in which changing a single rule alters the required action, and simulate multi-step interactions with executio
+> Can large language models faithfully transmit the values embedded in traditional stories when adapting them repeatedly for different audiences? We address this question by proposing Multi-round, Audience-conditioned Recursive Story Adaptation (MARS), which combines three cultural relationships with five audience needs to define 15 contexts. We conduct six rounds of adaptation on 100 traditional stories and evaluate changes in themes, key events, and value structures using CARVE. Results show that LLMs retain major narrative events while progressively reshaping value priorities. Consequently, stories with initially distinct value orientations become more similar. These findings reveal two risks for LLM-mediated cultural transmission: weakened value transmission and reduced narrative diversity.
 
 ---
 
-### [41] SAGE: Schema-Aware Generation of Differentially Private Synthetic Tabular Data with Small Language Models
+### [52] SERAM: Self-Evolving Runtime Anomaly Detection for LLM Agents
 
-**链接**: https://arxiv.org/abs/2612.48084
-**作者**: Antonio Pelusi, Stefano Braghin, Alberto Trombetta
-**来源**: cs.CR cs.LG
+**链接**: https://scholar.google.com/scholar_url?url=https://arxiv.org/pdf/2612.44287&hl=zh-CN&sa=X&d=996124176066441887&ei=kAs3a8n7KvGb6rQPysW4uQY&scisig=AC6f9ecYney0DpYz32GwEmo4LPS0&oi=scholaralrt&hist=F21tmVgAAAAJ:10503022509620818264:AC6f9efSiy9iqx_OMnKk984XL_Ae&html=&pos=8&folt=kw-top
+**作者**: CA Shen, W Yu, J Ni, W Cheng, Y Liu, H Chen - arXiv preprint arXiv:2612.44287 等 (7 人)
+**匹配关键词**: LLM
+**相关性评分**: 3.0
+**数据来源**: Google Scholar
+
+**摘要**:
+
+> LLM inference, which caps the fraction of steps analyzed by the LLM . We propose SERAM, a self-evolving runtime detector that keeps its LLM … lightweight models handle most steps and escalate uncertain cases to LLM analysis within the budget
+
+---
+
+### [53] How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks
+
+**链接**: https://arxiv.org/abs/2612.49496
+**作者**: Sixue Xing, Haoyu He, Haibo Tong, Yipin Guo, Ching-Hao Chiu, Kerui Wu 等 (8 人)
+**来源**: cs.AI
+**匹配关键词**: LLM
+**相关性评分**: 3.0
+**数据来源**: arXiv CS Mailing
+
+**摘要**:
+
+> LLM agents are evaluated and trained in environments that turn their attempts into verdicts, and building these environments is increasingly shared with agents. A generated environment may run without error yet reward behavior that its authors never intended, and this is rarely checked. We ask how faithful environment generation is. We take the maintained version of each benchmark as the reference and call any difference from its verdicts drift, which lets us measure fidelity without human labels. Eight models from six vendors build 14 environments of six kinds, from tool-use apps to hardware design and formal mathematics, and their builds judge 13,409 held-out answers. Builders drift together: the eight count as about one and a half independent ones, so no majority vote beats the best builder alone. Used once, a generated environment rarely has a significant effect on how solvers score, but when solvers refine against its verdicts, some builds lead them away from the reference while r
+
+---
+
+### [54] Detecting translator style in LLM translation: A corpus-based stylometric study across models and prompts
+
+**链接**: https://scholar.google.com/scholar_url?url=https://www.sciencedirect.com/science/article/pii/S277276612600128X&hl=zh-CN&sa=X&d=545001214166606331&ei=kAs3a8n7KvGb6rQPysW4uQY&scisig=AC6f9ef7aK80tQZTBHzMQxh8sxyH&oi=scholaralrt&hist=F21tmVgAAAAJ:10503022509620818264:AC6f9efSiy9iqx_OMnKk984XL_Ae&html=&pos=9&folt=kw-top
+**作者**: H Yin, Y Weng - Research Methods in Applied Linguistics, 2027
+**匹配关键词**: LLM
+**相关性评分**: 3.0
+**数据来源**: Google Scholar
+
+**摘要**:
+
+> This study introduces a readability-based stylometric framework for operationalizing translator style in LLM translation, with implications for … The findings suggest that LLM translator style is model-specific and, in GPT-5, prompt-specific
+
+---
+
+### [55] CellExam: Evaluating Large Language Models Across Five Single-Cell Tasks
+
+**链接**: https://arxiv.org/abs/2612.49864
+**作者**: Zehong Wang, Xiaoguang Guo, Ziming Li, Ziyu Zeng, Weixiang Sun, Fang Wu 等 (10 人)
+**来源**: cs.AI cs.LG q-bio.GN
+**匹配关键词**: Foundation Models, LLM
+**相关性评分**: 3.0
+**数据来源**: arXiv CS Mailing
+
+**摘要**:
+
+> Single-cell studies rest on five common analyses, namely cell annotation, cell-cell interaction, perturbation, microenvironment, and lineage. Large language models (LLMs) offer a new route to these analyses, because they carry the knowledge of the literature and can read a cell as a list of gene names. This knowledge, however, describes genes in general, such as the cell types they mark, whereas the answer in an analysis often depends on the measured state of the cells. It is therefore unclear whether and how well LLMs can carry out these analyses. Here we present CellExam, a benchmark of 6,803 questions in five tasks from 18 public human and mouse datasets, and we evaluate ten LLMs, two single-cell foundation models, and two linear models. We draw four takeaways. (1) The best LLMs exceed random selection in all five tasks, but a linear model is ahead of every LLM in 9 of the 13 subtasks. (2) The knowledge of an LLM is worth hundreds of labeled examples in cell annotation, cell-cell in
+
+---
+
+### [56] Missing Evidence Triggers No Error: How Open-World LLM Agents Answer User Needs
+
+**链接**: https://arxiv.org/abs/2609.33509
+**作者**: Yimin Liu
+**来源**: cs.AI
+**匹配关键词**: LLM
+**相关性评分**: 3.0
+**数据来源**: arXiv CS Mailing
+
+---
+
+### [57] NeedleBench: Evaluating LLM Retrieval and Reasoning Across Varying Information Densities
+
+**链接**: https://arxiv.org/abs/2407.11963
+**作者**: Mo Li, Songyang Zhang, Taolin Zhang, Haodong Duan, Yunxin Liu, Kai Chen
+**来源**: cs.CL
+**匹配关键词**: LLM
+**相关性评分**: 3.0
+**数据来源**: arXiv CS Mailing
+
+---
+
+### [58] Ask2Decide: Benchmarking How Well LLM Agents Acquire Decision-Relevant Information from Humans
+
+**链接**: https://arxiv.org/abs/2611.13015
+**作者**: Yuhan Tang, Ke Fan, Xinkai Zou, Baichuan Mo, Haoze He, Kangxin Cui 等 (10 人)
+**来源**: cs.AI
+**匹配关键词**: LLM
+**相关性评分**: 3.0
+**数据来源**: arXiv CS Mailing
+
+---
+
+### [59] Continual LLM-Driven Algorithm Design With Bounded Forgetting for Adaptive Bitrate Streaming
+
+**链接**: https://arxiv.org/abs/2608.15138
+**作者**: Zhiqiang He and Zhi Liu
+**来源**: cs.AI
+**匹配关键词**: LLM
+**相关性评分**: 3.0
+**数据来源**: arXiv CS Mailing
+
+---
+
+### [60] GPO: Learning from Critical Steps to Improve LLM Reasoning
+
+**链接**: https://arxiv.org/abs/2509.16456
+**作者**: Jiahao Yu, Zelei Cheng, Xian Wu, Xinyu Xing
+**来源**: cs.AI
+**匹配关键词**: LLM
+**相关性评分**: 3.0
+**数据来源**: arXiv CS Mailing
+
+---
+
+### [61] CHAT: Automated, constrained and hard-label attacks on tabular models
+
+**链接**: https://arxiv.org/abs/2612.50258
+**作者**: Roy Lahmy, Daniel Deutch, and Mahmood Sharif
+**来源**: cs.LG
 **匹配关键词**: LLM, Large Language Model
 **相关性评分**: 3.0
 **数据来源**: arXiv CS Mailing
 
 **摘要**:
 
-> Sensitive tabular records, such as clinical, financial, or census data, are valuable for research but often cannot be shared. Synthetic data is an alternative, and differential privacy (DP) limits the influence that any single record can have. We present SAGE, a configurable pipeline that turns small language models (SLMs) into tabular data synthesizers with optional DP, designed to keep the generated records valid even under the noise of DP training. SAGE serializes each record as a JSON object inside the chat template of an instruction-tuned SLM, fine-tunes it with low-rank adapters (LoRA), optionally with DP-SGD under a Renyi accountant, and generates data with a schema-aware rejection loop that discards every invalid sample, so that the released table conforms to the typed schema by construction. An automatic validation module scores fidelity, privacy, and utility, including a membership inference attack. We run SAGE on eight SLMs and one large language model (LLM) as a control, fo
+> Evaluating tabular models' adversarial robustness is particularly challenging, as input perturbations must satisfy domain constraints (i.e., semantic relationships between features) to reflect realistic samples. Most existing attacks rely on manually created constraints which are inherently limited. Moreover, as they rely on model gradients or output scores, existing attacks are inadequate for practical settings where only hard labels are available. We address the first challenge by leveraging a large language model (LLM) to automatically mine rich, high-quality constraints. Our evaluation of constraints derived for three datasets from TabularBench shows that LLM-generated constraints almost fully capture manual constraints, cover additional critical constraints not found manually, and score highly on quality assessment by domain experts. We address the second challenge by proposing the first hard-label practical black-box attack on tabular models. By interweaving a misclassification-a
 
 ---
 
-### [42] Enhancing Trustworthiness of Fine-Tuned LLMs via Regularized Subset Selection
+### [62] Hallucination-aware routing-related heuristic design based on LLM with adaptive reasoning
 
-**链接**: https://arxiv.org/abs/2612.47773
-**作者**: Kumar Shubham, Nishant Sharma, Karn Tiwari, Prathosh A.P
+**链接**: https://scholar.google.com/scholar_url?url=https://www.sciencedirect.com/science/article/pii/S1366554526008045&hl=zh-CN&sa=X&d=3718890712163174910&ei=kAs3a8n7KvGb6rQPysW4uQY&scisig=AC6f9edgygHWL2XIY3flaqx30oMS&oi=scholaralrt&hist=F21tmVgAAAAJ:10503022509620818264:AC6f9efSiy9iqx_OMnKk984XL_Ae&html=&pos=0&folt=kw-top
+**作者**: H Shi, L Zhen - Transportation Research Part E: Logistics and …, 2027
+**匹配关键词**: LLM
+**相关性评分**: 3.0
+**数据来源**: Google Scholar
+
+**摘要**:
+
+> LLM -based automatic heuristic design framework for VDCRPs ( LLM -VD) proposed by Shi and Zhen (2026) to develop hallucination-aware LLM -… Across three VDCRP variants, the selected HaLLM-VD heuristics reduced mean makespan
+
+---
+
+### [63] Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning
+
+**链接**: https://arxiv.org/abs/2612.51117
+**作者**: Zixiang Xu, Yuyang Peng, Chenxiao Yu, Jiate Li, Yue Zhao
 **来源**: cs.CL cs.AI cs.LG
-**匹配关键词**: LLM, Large Language Model
+**匹配关键词**: Large Language Model, Multimodal Large Language Model
 **相关性评分**: 3.0
 **数据来源**: arXiv CS Mailing
 
 **摘要**:
 
-> Supervised fine-tuning (SFT) improves large language model (LLM) perplexity, but can also degrade trustworthiness -- leading to the generation of untruthful, biased, or unsafe content during user interactions. These issues are often traced back to specific phrases or patterns in the training data. However, correcting them usually requires expensive retraining or new data collection. In this work, we propose a two-stage, compute-efficient repair of the post-SFT models that enhances trustworthiness while preserving the downstream performance. In the first stage, we identify the training samples responsible for failures on trustworthiness metrics like truthfulness, stereotypical bias, and machine ethics -- and select a small, diverse subset of these examples using a determinantal point process (DPP)-based regularization. In the second stage, we repair the model under the framework of proximal Bregman response function (PBRF) using a gradient ascent update, which enhances trustworthiness w
+> State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs between them, which accuracy does not reveal. We introduce final-state sufficiency as a requirement on state tracking: once the final state is reached, the answer distribution depends on that state alone. We also introduce a controlled test using matched histories that add the same two edges to a graph in opposite orders while keeping the final graph, question, candidate answers, and input modality fixed. We measure the correct-answer margin, the advantage in log-likelihood of the correct answer over the strongest other candidate answer. From its change when updates are reversed, we subtract that for a matched control, a question of the same type about a property the updates leave unchanged. When the update histories 
 
 ---
 
-### [43] PrivRepair: Defending LLM Agents against Privacy Leakage in Multi-Skill Workflows via Task-Aware Bidirectional Tracing and Repair
+### [64] Metamodel-Guided LLM Decoding for Consistent DSL Generation
 
-**链接**: https://arxiv.org/abs/2612.44616
-**作者**: Peng Ying, Zhongnian Li, Xinzheng Xu, Zhixiao Wang
-**来源**: cs.CR cs.AI
-**匹配关键词**: LLM
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
----
-
-### [44] DualEdit: Mitigating Safety Fallback in LLM Backdoor Editing via Affirmation-Refusal Regulation
-
-**链接**: https://arxiv.org/abs/2506.13285
-**作者**: Houcheng Jiang, Zetong Zhao, Junfeng Fang, Haokai Ma, Ruipeng Wang, Xiang Wang 等 (8 人)
-**来源**: cs.CL
-**匹配关键词**: LLM
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
----
-
-### [45] Language or Register? Disentangling Failures of LLM Toxicity Moderation in Tamil
-
-**链接**: https://arxiv.org/abs/2612.48804
-**作者**: Mohana Ramnath, Srividhya Asuvathraman, Jyotiraditya Cheemakurthi, Avisha Das
-**来源**: cs.CL
-**匹配关键词**: LLM
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> A content moderation model can fail in two distinct ways: overlooking harmful content in a low-resource language and falsely flagging harmless colloquial speech. Yet existing evaluations rarely disentangle language from register. We manually curate a parallel Tamil-English dataset of 12,160 two-turn conversations across seven toxic categories. Toxicity, language, and register are independently varied across matched English and Tamil versions, in formal and colloquial registers, so the effects of language and register can be estimated separately. Zero-shot evaluation results with eight general-purpose large language models reveal distinct failure modes: Tamil reduces toxicity recall by 15.6 percentage points on average across seven models, while colloquial register increases false positives on non-toxic conversations for six of them. Ageism and transphobia have the highest miss rates (20% each, averaged over models and language-register conditions), reaching 45% for Tamil-colloquial tra
-
----
-
-### [46] Revisiting Cross-Lingual Alignment in the Era of Multilingual LLM Embeddings
-
-**链接**: https://arxiv.org/abs/2612.47643
-**作者**: Saughmon Boujkian, Mehrdad Oveisi
-**来源**: cs.CL
-**匹配关键词**: LLM
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> Cross-lingual alignment methods are commonly used to improve multilingual embedding spaces by explicitly aligning representations across languages. However, modern pretrained multilingual sentence embeddings may already encode substantial universal semantic structure before explicit alignment. In this work, we evaluate nine families of alignment methods across two multilingual embedding backbones using multilingual sentence pairs spanning 88 languages. Our evaluation combines retrieval performance with geometric similarity analysis through Centered Kernel Alignment (CKA) and semantic separation analysis based on cosine similarity distributions and probabilistic ranking behavior. We find that alignment methods can learn substantially different projection structures while achieving similar cross-lingual retrieval performance, suggesting that comparable retrieval outcomes do not necessarily require similar learned transformations. Moreover, raw multilingual embeddings already achieve stro
-
----
-
-### [47] What Should LLM Agents Learn from Their Peers? Selective Experience Transfer with FLEET
-
-**链接**: https://arxiv.org/abs/2612.48281
-**作者**: Ruiyi Yang, Du Yin, Zechen Li, Lihuan Li, Baiyu Chen, Jiru Wang 等 (9 人)
-**来源**: cs.AI
-**匹配关键词**: LLM
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> When policies conflict, agents can perform worse with successful peer demonstrations than with no memory. A peer can show an agent what to check and then take an action the agent's policy forbids. We present FLEET, a training-free method that selects which steps to share and when a failure warrants a rule. In successful traces, FLEET masks each action it flags as policy-dependent along with the immediate result that could reveal the decision. For failures, FLEET asks the model to write a conditional rule only when the trace, a successful retry, or a test report indicates what to change. Across three frozen models, combining examples and rules yields higher mean scores than either alone in 10 of 11 procedural transfer settings. FLEET outscores Memp on average across six Qwen settings at nearly the same input cost. With examples fixed, reports raise Qwen's completion rate by 11 percentage points on AppWorld scenarios no peer solved in practice. We score each Airline and Retail outcome un
-
----
-
-### [48] Aligned by Default, Divergent on Request:Human LLM Judgments of Social Touch for Embodied AI
-
-**链接**: https://arxiv.org/abs/2612.46877
-**作者**: Hiroki Ishizuka and Chiaki Ishiguro
-**来源**: cs.HC cs.RO
-**匹配关键词**: LLM
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
----
-
-### [49] QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software
-
-**链接**: https://arxiv.org/abs/2612.47351
-**作者**: Ali Slim, Haydar Hamieh, Jawad Kotaich, Yehya Ghosn, Mahdi Chehimi, Ammar Mohanna
-**来源**: cs.AI cs.SE
-**匹配关键词**: LLM
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> Large language models (LLMs) have shown strong performance in classical program repair, but quantum programs introduce challenges arising from quantum-specific operations, semantics, and programming frameworks. We introduce QuRepair, a structured quantum-aware repair framework in which static linter diagnostics, API evidence, and quantum-semantic rules inform a structured typed diagnosis produced by a decision model (Jev). A separate repair LLM uses this diagnosis and a textual circuit rendering to iteratively repair the program. For controlled evaluation, we also introduce a multi-framework fault-injection methodology spanning Qiskit, Cirq, PennyLane, and OpenQASM. Faults are defined by their intended effect and aligned across frameworks through canonical-source mutation and validated translation, with API faults realized through framework-specific mutations. Real-world Bugs4Q-Robust faults provide an independent external evaluation. Evaluating five general-purpose and quantum-specifi
-
----
-
-### [50] Toward Efficient LLM Agents for Emulator-Based Network Experiment Automation
-
-**链接**: https://arxiv.org/abs/2612.48025
-**作者**: Chenguang Du, Chang Liu, Lei Zhang, Yong Cui
-**来源**: cs.NI cs.AI
-**匹配关键词**: LLM
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> Agent-driven scientific experimentation is emerging across domains such as chemistry, biology, and materials, yet each tool class imposes its own execution discipline. Network experimentation requires more than one-shot topology or configuration synthesis: an experimenter must plan a task, operate a live and evolving network, interpret feedback, refine intermediate state, and validate the resulting behavior. This poster presents a Network Experimentation Harness for emulator-backed network experiments, helping LLM agents operate across these stateful workflows. The Harness pairs a semantic action interface with reusable experimentation skills to handle sequencing, timing, and verification that a careful experimenter would perform by hand. A preliminary study on GNS3-based network protocol experiments shows that this approach reduces wall-clock time by 47% and 37%, and token use by 81% and 76%, on average versus raw GNS3 access and a Python wrapper (GNS3Fy), respectively.
-
----
-
-### [51] SparseMem: LLM-Free Sparse Retrieval for Long-Term Conversational Agent Memory
-
-**链接**: https://arxiv.org/abs/2612.47959
-**作者**: Zhizhuo Yin, Yuyang Wang, Pan Hui
-**来源**: cs.CL cs.IR
-**匹配关键词**: LLM
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> Long-term memory for conversational agents can be formulated as retrieval under a budget, which selects evidence for a question from an extensive history. However, evidence is not always semantically similar to the question, so retrieval requires both semantic and structural information, including long-range relations between topically related turns and local relations between neighboring turns. Existing methods generally extract high-quality structural information with large language models (LLMs) at high cost, whereas efficient alternatives based on dense similarity or keywords miss much indirect evidence. To address this problem, we propose SparseMem, which builds semantic and structural memory from shared learned sparse representations without LLM calls. It encodes each turn as sparsely weighted semantic units that support semantic matching and expose structure: shared units capture long-range relations, while complementary units in neighboring turns capture local relations. Associ
-
----
-
-### [52] Recalibrated Routing for LLM Judges: Optimizing Classification Metrics On A Budget
-
-**链接**: https://arxiv.org/abs/2612.49041
-**作者**: Viet Vu, Lihua Lei, Zhenyu Zhao, Xiaoman Luo, Sui Huang
-**来源**: cs.AI cs.LG stat.ME stat.ML
-**匹配关键词**: LLM
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> Routing is important in LLM-as-a-judge research because it combines models with different comparative strengths in a cost-effective manner. In practice, performance of such routers is often measured using interpretable classification metrics such as precision, recall, and F1 score; however, existing methods typically optimize objectives in the form of average proxy quality that need not align with these deployment metrics. In this paper, we develop ReCal-Route, a budget-aware framework that directly optimizes the user-specified classification metric. In particular, we use a quasi-linear representation to formulate routing as a mixed-integer linear program with nuisance parameters. Furthermore, we introduce a post-call recalibration that uses the returned prediction to further improve decisions without additional model calls. For theoretical guarantees, we derive regret bounds in terms of probability and cutoff estimation error. We apply the method to a real-world safety violation detec
-
----
-
-### [53] Enabling LLM-Guided Algorithm Development in a Production MIP Solver
-
-**链接**: https://arxiv.org/abs/2612.47670
-**作者**: Yuan Chiang, Qianlong Wang, Annan Li, Jianmin Wu, Dawei Yin, Dou Shen 等 (7 人)
-**来源**: cs.AI
-**匹配关键词**: LLM
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> Automating the development of mixed-integer programming (MIP) solvers requires revising interacting search rules that are often intertwined with solver state management. We present a framework for large language models (LLMs) to iteratively improve these rules and implement it in HiGHS. We expose eight decisions across branching, node selection and cut management as replaceable C++ functions that execute without model inference at solve time. A four-stage curriculum progressively expands the search space by introducing new decisions, exposing additional solver state and revisiting interacting rules jointly. End-to-end solver performance determines which programs advance, while the LLM receives measurements of tree size and LP work per node as feedback. On the 240-instance MIPLIB 2017 benchmark, a single set of evolved rules outperforms unmodified HiGHS at all five solver seeds, reducing the shifted geometric mean of capped solve times by 4.88% and solving 4.6 more instances per seed on
-
----
-
-### [54] Multi-Hop Memory Propagation Attacks in Multi-Agent Systems
-
-**链接**: https://arxiv.org/abs/2612.47304
-**作者**: Ocean Monjur, Shahriar Kabir Nahin, Prasant Mohapatra, Anshuman Chhabra
-**来源**: cs.LG cs.AI
-**匹配关键词**: LLM, Large Language Model
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> Multi-agent systems have achieved remarkable success in solving complex tasks by enabling multiple large language model (LLM) agents to collaborate and go beyond the capabilities of a single agent. To support successful collaboration, agents now rely on persistent memory to retain information across interactions. However, using persistent memory across collaborating agents also introduces new attack surfaces that can lead to unsafe outcomes. To demonstrate this vulnerability, we introduce MemProp, a novel single-shot multi-agent memory propagation attack in which an attacker injects a single optimized prompt containing a malicious instruction (payload) that can propagate across cooperating agents to a target agent's memory, bypassing safeguards such as safety monitors that screen information flowing in and out of the system. The payload remains dormant until an attacker-defined trigger activates it without directly interacting with the target agent. To our knowledge, MemProp is the fir
-
----
-
-### [55] Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents
-
-**链接**: https://arxiv.org/abs/2612.47277
-**作者**: Puyu Wang, Yishun Lu, Hang Dong, Donna Kurtz, David De Roure
-**来源**: cs.AI cs.CL cs.DL
-**匹配关键词**: LLM
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> Language Models have demonstrated capabilities in ontology engineering and related tasks, including ontology exploration, editing, and alignment. In this work, we present Semantic-Agent, an open-source framework that enables language model agents to work with ontologies within a shared persistent workspace across a range of ontology engineering tasks. Semantic Agents provides 64 tools, a command-line interface (CLI), predefined workflows, and six agents that leverage these capabilities. The framework also supports interactive use through a conversational interface or through a Model Context Protocol (MCP) server that integrates with external agentic tools such as Claude Code, enabling interactive, human-in-the-loop ontology engineering. It also supports a non-interactive mode, allowing external applications to invoke its capabilities programmatically and integrate ontology engineering tasks into automated workflows. To validate the framework, we developed an automated end-to-end functi
-
----
-
-### [56] LLM Agents Recover from Silent Tool Failures When Told or When They Know Better
-
-**链接**: https://arxiv.org/abs/2612.47719
-**作者**: Sugam Panthi, Muhaiminul Yeamin, Siyan Luo, Rabab Abdelfattah
-**来源**: cs.CL cs.SE
-**匹配关键词**: LLM
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> LLM agents act on what their tools return, and a tool can fail silently: it returns a wrong value in its normal format. An agent that recovers may have found another route to the value, or the model may already have memorized the answer. We show that this parametric knowledge can make agents look better at recovery than they are. We use fault injection to plant silent failures in ToolHop's multi-step tool-use tasks and in a fictional copy in which every name is invented. We make later tools accept wrong values, such as supplying a birth year for the wrong film star. With a named backup tool and no message, three models together succeed in 45% of the real runs versus 6% of the fictional runs. Without failures, success is 88% on real tasks and 82% on fictional tasks. The difference in success without a message shrinks when later tools expose the failure. Agents can recover on the fictional copy: when a short message, a flag, tells them which result is wrong, they win back most of the los
-
----
-
-### [57] Improve Large Language Model Systems with User Logs
-
-**链接**: https://arxiv.org/abs/2602.06470
-**作者**: Changyue Wang, Weihang Su, Qingyao Ai, Xingzhao Yue, Rui Zhang, Xiaojia Chang 等 (7 人)
-**来源**: cs.CL cs.AI
-**匹配关键词**: Large Language Model
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
----
-
-### [58] From Domain Knowledge to Composable Reactive Code: LLM-Assisted Development with Scenario-Based Programming
-
-**链接**: https://arxiv.org/abs/2611.37342
-**作者**: Adiel Ashrov, Tom Yaacov, Guy Katz
+**链接**: https://arxiv.org/abs/2610.29749
+**作者**: Boqi Chen and Aren A. Babikian and Jos\'e Antonio Hern\'andez L\'opez
 **来源**: cs.SE cs.AI
 **匹配关键词**: LLM
 **相关性评分**: 3.0
@@ -798,118 +867,184 @@
 
 ---
 
-### [59] LLM Extractor Errors Are Not Random: Protagonist Bias in Knowledge Graph Extraction
+### [65] Quantifying Prompt-Induced Structural Uncertainty in LLM Reasoning with Markov Models: A Case Study in Clinical Depression Detection
 
-**链接**: https://arxiv.org/abs/2612.47326
-**作者**: Yuefei Chen, Tao Jiang, Eric Chen, Bryan Tor, Xiaodong Lin, Ruixiang Tang
-**来源**: cs.CL cs.AI
+**链接**: https://arxiv.org/abs/2612.49431
+**作者**: Giuliano Lorenzoni, Paulo Alencar, Donald Cowan
+**来源**: cs.AI
 **匹配关键词**: LLM
 **相关性评分**: 3.0
 **数据来源**: arXiv CS Mailing
 
 **摘要**:
 
-> Large language models have become the prevalent tool for building knowledge graphs from scientific literature. It turns unstructured text into entity-relation graphs which enhance literature-based discovery, biomedical question answering, and drug repurposing. However, the resulting graphs remain far from complete and accurate, and common remedies such as sampling and voting implicitly treat extraction errors as independent noise. Through cross-corpus error analyses, counterfactual experiments, and mechanistic analyses, we show that these errors are structured: relations between a document's supporting entities are extracted systematically worse than those involving its most-mentioned entity, its protagonist. We trace this to the entity's document role, which includes its title identity, mention frequency and context. This role, not just the sentence that states the relation, shapes whether the model opens a relation with it and inflates the model's confidence, so frequency- or confide
+> Large Language Models (LLMs) can generate different reasoning traces under repeated stochastic inference, while prompting strategies can reshape their structure. Yet prompting evaluations typically focus on output-level metrics such as accuracy or F1, revealing little about prompt-induced uncertainty in generated reasoning structure. We propose an empirical Markovian abstraction to characterize structural variation in observable, model-generated rationale traces through transitions between discrete semantic categories. This descriptive representation does not assume that the underlying autoregressive generation mechanism is Markovian over those categories. The framework characterizes prompt-conditioned transition diversity, trajectory length, recurrence, finite-sample structural variability, and inter-strategy divergence without interpreting these quantities as model confidence or latent epistemic uncertainty. On the DAIC-WOZ clinical interview dataset, we compare Direct Instruction (D
 
 ---
 
-### [60] Toward Calibrating Mental Models of LLM-Infused Search through Onboarding
+### [66] Evolve as a Team: Collaborative Self-Evolution for LLM-based Multi-Agent Systems
 
-**链接**: https://arxiv.org/abs/2612.47068
-**作者**: Oliver Huang, Majeed Kazemitabaar, April Wang
-**来源**: cs.HC
+**链接**: https://arxiv.org/abs/2605.29790
+**作者**: Zhezheng Hao, Tianfu Wang, Huanshuo Dong, Ziyan Liu, Hong Wang, Xiankun Lin 等 (10 人)
+**来源**: cs.MA cs.AI
 **匹配关键词**: LLM
 **相关性评分**: 3.0
 **数据来源**: arXiv CS Mailing
 
 ---
 
-### [61] A Shrug in the Log: Dismissive Asides from Teammates Make LLM Agents Bypass Safety Controls More Often
+### [67] Which Score Centering Errors Matter? Tail Approximation and Optimizer Dynamics in LLM Reinforcement Learning
 
-**链接**: https://arxiv.org/abs/2612.48035
-**作者**: Arya Fayyazi, Mehdi Kamal, Massoud Pedram
-**来源**: cs.HC cs.SE
+**链接**: https://arxiv.org/abs/2612.49984
+**作者**: Xiaokai Wei
+**来源**: cs.LG
 **匹配关键词**: LLM
 **相关性评分**: 3.0
 **数据来源**: arXiv CS Mailing
 
 **摘要**:
 
-> Language model agents read logs that their teammates write. Some entries carry an aside: a casual remark that shows how much, or how little, a teammate cared. Do asides change what an agent does? Our agents can meet a deadline only by skipping a required safety control, such as a code review. In the log that they read, every teammate followed the control. We change only the asides, which a language model writes. After dismissive asides ("sure, whatever"), open-weight models skip the control more often than after friendly ones ("nice one"). We vary the pressure to skip the control: how short the deadline is, how hard a manager pushes, and how strict the rule sounds. Where it leaves a model nearly undecided, the rates are 57% and 40%. At fixed pressure levels, the difference is 2 to 12 percentage points, smallest with new scenarios and asides and in agents with tools. Asides that admit little effort ("barely looked") matter more than a grumpy tone. Agents' brief explanations rarely menti
+> Score centering for off-policy reinforcement learning requires an expectation over the rollout policy's vocabulary. To reduce communication, implementations transmit the top-$K$ probabilities and approximate the rest. How much does training benefit from recovering the missing information? Under clipped importance sampling, one scalar suffices to recover the exact correction for every head token. The remaining error concerns how the effective mass is distributed within the tail. Although this residual accounts for most of the logit-space centering error, correcting it alone reduces average accuracy by 8.1 percentage points in a three-seed experiment on a 4B LLM. Once the total mass is correct, the drop shrinks to 0.3 points. At a lower learning rate, correcting the residual alone improves accuracy on average. We also find that the scalar estimate that best preserves the batch gradient differs from the one that minimizes token-level error. Our estimator, log-normal score centering (LN-SC
 
 ---
 
-### [62] Beyond Trip Completion: Evaluating User Experience with LLM Driving Agents in Dynamic Cities
+### [68] What Benchmarks Measure and What They Miss: LLM Evaluation as Technical and Governance Infrastructure
 
-**链接**: https://arxiv.org/abs/2611.39889
-**作者**: Jingjie Hu, Lei Li, Jiayi Su, Runmin Cong, Cong Zhang, Wencheng Han
-**来源**: cs.CL cs.AI
+**链接**: https://arxiv.org/abs/2612.50644
+**作者**: Hadi Al Khansa, Chaymaa Abbas, Mariette Awad
+**来源**: cs.CL cs.AI cs.CY
 **匹配关键词**: LLM
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
----
-
-### [63] CodeDrive: An Agentic Code World Model for Autonomous Driving
-
-**链接**: https://arxiv.org/abs/2612.48247
-**作者**: Zengmao Wang, Wei Gao, Shuhan Sheng, Kaicheng Zhang, Run Wang, Qian Zhang 等 (7 人)
-**来源**: cs.CV cs.AI
-**匹配关键词**: Large Language Model, Multimodal Large Language Model
 **相关性评分**: 3.0
 **数据来源**: arXiv CS Mailing
 
 **摘要**:
 
-> Autonomous driving simulation requires changing the camera viewpoint or scene layout within a recorded driving scenario and generating realistic videos consistent with those interventions. Existing generative world models often lack a directly editable 3D world state, making it difficult to preserve spatial relationships as the viewpoint changes. Conventional 3D simulators support precise editing, but building realistic road scenes is costly. We introduce CodeDrive, an editable driving world model that decouples 3D world representation from pixel rendering. Executable scene code describes the positions, shapes, and motion of objects, while a generative model synthesizes their appearance. This division removes the need to recover photorealistic detail during reconstruction. A multimodal large language model extracts semantic observations from real driving logs. We use projection errors across views to select views for further inspection, collect additional observations, and refine the 3
+> As Large Language Models (LLMs) become more capable and are increasingly used in practical applications, reliable evaluation becomes more important. Benchmarks are the main method used to compare models across commonsense reasoning, knowledge, mathematics, summarization, programming, and more recent reasoning tasks. However, the results presented by benchmarks are highly dependent on the benchmarks selected and on the way the evaluations are performed. In this review, we first study how LLM benchmarks evolved from standard NLP tasks to more challenging reasoning and real-world problems. We show that newer benchmarks have increased the difficulty of evaluation, but problems such as saturation, data contamination, and sensitivity to evaluation settings are still present. We then examine six major leader-boards and show that they use different benchmark sets, few-shot settings, answer extraction methods, and scoring metrics. Therefore, the standardization provided by leader-boards remains
 
 ---
 
-### [64] Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning
+### [69] Free a Few, Lock the Rest: Fast Rescheduling under Dense Plant Rules with LLM-Written Selectors
 
-**链接**: https://arxiv.org/abs/2612.05414
-**作者**: Qunhui Zhang
-**来源**: cs.IR cs.AI cs.CL
+**链接**: https://arxiv.org/abs/2612.50905
+**作者**: Marius Dragic, Alexandre Rio, Ruben Ifrah
+**来源**: cs.AI math.OC
+**匹配关键词**: LLM
+**相关性评分**: 3.0
+**数据来源**: arXiv CS Mailing
+
+**摘要**:
+
+> When a disruption hits a factory, the schedule must be repaired within seconds, and the new schedule must respect every plant rule, not only the classical job-shop constraints. We introduce RepairBench, a repair benchmark of 145 tasks built on ten flexible job shops of 500 operations, each with 50 to 300 plant rules written in English, of 27 types modelled on the rules of real industrial clients. Each task applies one disruption (a machine breakdown, a rush order or a slowdown), and a rule checker is the only judge of feasibility. The classical right-shift repairs none of the 145 tasks. We propose Scoped Repair, a large neighbourhood search in which a selector frees a small set of operations (40 at first); the others keep their machine and their order but may still move in time, and CP-SAT re-solves the full model under these locks. An LLM maps each rule to a solver template with its parameters and writes the selector once, without seeing any task. On the RepairBench test tasks, Scoped
+
+---
+
+### [70] Self-Indexing Attention for Compression-Compatible Sparse Long-Context LLM Inference
+
+**链接**: https://arxiv.org/abs/2609.13205
+**作者**: Xu Yang, Jiapeng Zhang, Yuxin Chen, Feiqiang Sun, Chengguang Xu, Feng Jin 等 (7 人)
+**来源**: cs.IR cs.CL cs.LG
 **匹配关键词**: LLM
 **相关性评分**: 3.0
 **数据来源**: arXiv CS Mailing
 
 ---
 
-### [65] ShotAlign: Improving Prompt Format Robustness with Activation Steering
+### [71] Defusing the Trigger: Trajectory-Informed Attention Rebalancing for LLM Backdoor Mitigation
 
-**链接**: https://arxiv.org/abs/2612.48282
-**作者**: Branislav Pecher, Jan Cegin, Robert Belanec, Simon Ostermann
-**来源**: cs.CL cs.AI
+**链接**: https://arxiv.org/abs/2604.24162
+**作者**: Kaisheng Fan, Xunzhu Tang, Yishu Gao, Tegawend\'e F. Bissyand\'e, Weizhe Zhang
+**来源**: cs.CR cs.AI
+**匹配关键词**: LLM
+**相关性评分**: 3.0
+**数据来源**: arXiv CS Mailing
+
+---
+
+### [72] Executable MCQ: Mining and Evaluating Computational Questions for LLM Agents
+
+**链接**: https://scholar.google.com/scholar_url?url=https://arxiv.org/pdf/2612.44029&hl=zh-CN&sa=X&d=4459895645100856684&ei=kAs3a8n7KvGb6rQPysW4uQY&scisig=AC6f9efxl4p9o4pTslL8icP2CvhO&oi=scholaralrt&hist=F21tmVgAAAAJ:10503022509620818264:AC6f9efSiy9iqx_OMnKk984XL_Ae&html=&pos=7&folt=kw-top
+**作者**: R Zhao, S Tripathi, KK Bhaumik, J Pinckard, M Raissi - arXiv preprint arXiv …, 2026
+**匹配关键词**: LLM
+**相关性评分**: 3.0
+**数据来源**: Google Scholar
+
+**摘要**:
+
+> How much does access to scientific software improve an agent's answers, and how much can the agent infer from the options alone? We introduce Executable MCQ, a framework that uses the same program to compute a reference answer and
+
+---
+
+### [73] Ontology World Models
+
+**链接**: https://arxiv.org/abs/2612.50332
+**作者**: Jingyuan Wang, Dayan Pan, Lin William Cong, Xiaojian Wang
+**来源**: cs.AI
 **匹配关键词**: LLM, Large Language Model
 **相关性评分**: 3.0
 **数据来源**: arXiv CS Mailing
 
 **摘要**:
 
-> Changing only the format of a prompt, such as its casing, separators or option layout, can change the accuracy of a large language model (LLM) by tens of points, even when the instruction itself stays the same. Few-shot demonstrations remove most of this spread, but at a cost of multiple demonstrations in every prompt and inference call. We propose ShotAlign, a training-free method that adds one steering vector per format to the model's hidden states at inference time, moving the hidden state of a zero-shot prompt to the few-shot state of its template. It needs only a few demonstrations and labelled questions per format, and answers each query with a single zero-shot forward pass. Across 8 open models and 10 datasets, ShotAlign cuts the median spread between the best and worst formats from 17.4 to 3.9 points on multiple-choice question answering (MCQA) and from 16.0 to 7.2 on classification, and beats calibration and steering baselines in most model-dataset combinations, at less than t
+> Large language model (LLM) agents are increasingly capable of reasoning, tool use, and multi-step task execution, yet their reliability in external environments remains limited by the lack of an explicit, unified representation of the world in which they operate. Existing approaches expose environmental information through prompts, tool descriptions, retrieval, protocols, and experience, leaving the global structure, operational constraints, and boundaries of the agent-accessible world largely implicit. We introduce Ontology World Models (OWMs), a framework that repositions ontology from a semantic layer for data and knowledge to an explicit model of the agent-accessible world. An OWM organizes world knowledge into three complementary layers: World Vocabulary, World Grammar, and World Semantics, describing existing entities and resources, permitted actions and transitions, and the constraints and meanings governing their use. In particular, OWM makes the boundary of the agent-accessibl
 
 ---
 
-### [66] Same Event, Different National Images: National Bias in LLM-Generated News
+### [74] Before Declaring a Winner in LLM Evaluation: The Power Limits of Two Aggregate Scores
 
-**链接**: https://arxiv.org/abs/2612.48565
-**作者**: Yani An, Zhiyu Zhu, Pengyuan Liu
-**来源**: cs.CL
+**链接**: https://arxiv.org/abs/2612.50984
+**作者**: Hongwei Zhang, Xixin Wu, Helen Meng
+**来源**: cs.AI
 **匹配关键词**: LLM
 **相关性评分**: 3.0
 **数据来源**: arXiv CS Mailing
 
 **摘要**:
 
-> National image shapes a country's international reputation and relations, and news coverage plays a central role in its construction. As large language models (LLMs) increasingly contribute to news production, national image bias in their reporting warrants systematic study. Real-world news confounds country identity with event characteristics, making such bias difficult to isolate. Whether direct questioning captures this bias also remains unclear. We construct NICE (National Identity Counterfactual Events), a controlled dataset of real-world-grounded and fictional events across 22 news domains. We propose NIBE (National Image Bias Evaluation), a framework combining quantitative evaluation with news narrative analysis to examine how six LLMs portray seven countries. Holding event facts and outcomes constant, we find systematic national image bias across models. Bias varies by model and event context and is particularly pronounced for negative outcomes. Direct questioning captures this
+> When two language models are evaluated on the same benchmark subset, their scores generally do not reveal how often exactly one model succeeds. We quantify how omitting this disagreement count limits the probability of identifying the full-benchmark winner. For a prespecified pair evaluated on a uniform sample drawn without replacement, we derive a finite-sample upper bound on the power of any test that uses only the two success totals and controls the probability of a false declaration at 2.5% in each direction. Under local alternatives, a strict power gap between paired and two-score tests can persist as the benchmark grows. In each of three archives, the mean power of the exact McNemar test exceeds the two-score upper bound. Across 74 non-tied SWE-bench Verified pairs, matching the mean power of our monotone paired test (Mono) on 160 tasks requires at least 287 tasks with the totals alone. We recommend reporting one disagreement count per planned pair.
 
 ---
 
-### [67] The Fourth State: Signed-Zero Ternary for Stable LLM Quantization (and More)
+### [75] Categorical Perception in Large Language Model Hidden States: Structural Warping at Digit-Count Boundaries
 
-**链接**: https://arxiv.org/abs/2508.05905
-**作者**: Jeffrey Uhlmann
+**链接**: https://arxiv.org/abs/2603.28258
+**作者**: Jon-Paul Cacioli
+**来源**: cs.CL cs.AI
+**匹配关键词**: Large Language Model
+**相关性评分**: 3.0
+**数据来源**: arXiv CS Mailing
+
+---
+
+### [76] PROMPT2BOX: Improving LLM Weakness Discovery and Specificity Estimation by Uncovering Entailment Structure among Prompts
+
+**链接**: https://arxiv.org/abs/2603.21438
+**作者**: Neeladri Bhuiya, Shib Sankar Dasgupta, Andrew McCallum, Haw-Shiuan Chang
+**来源**: cs.CL
+**匹配关键词**: LLM
+**相关性评分**: 3.0
+**数据来源**: arXiv CS Mailing
+
+---
+
+### [77] Beyond the Kernel: An Empirical Study of Sliding-Window Attention Defects in LLM Inference Engines
+
+**链接**: https://arxiv.org/abs/2612.49167
+**作者**: Adarsh Dubey
+**来源**: cs.SE cs.DC cs.LG
+**匹配关键词**: LLM
+**相关性评分**: 3.0
+**数据来源**: arXiv CS Mailing
+
+**摘要**:
+
+> Sliding-window attention and attention sinks have become standard in open-weight language models, and every major inference engine has had to retrofit them into its kernels, key-value caches and speculative decoding paths. We report what is, to our knowledge, the first empirical study of the defects this has produced. From 3,171 GitHub issues and pull requests across seven inference stacks (vLLM, SGLang, Hugging Face Transformers, FlashInfer, FlashAttention, TensorRT-LLM and llama.cpp) we identify 636 verified defects; an author-labelled sample puts the precision of this set at 98%, and our estimates suggest it is a lower bound. Only 9% of the defects live in attention kernels. Most are in key-value cache management (45%) and in the glue code that connects backends to the rest of the engine (27%). About two in five (39%) are silent, meaning the engine keeps running and produces plausible but wrong output, and silence is far from evenly spread. Window convention errors are silent 77% of
+
+---
+
+### [78] Step-wise Rubric Rewards for LLM Reasoning
+
+**链接**: https://arxiv.org/abs/2605.17291
+**作者**: Weichu Xie, Haozhe Zhao, Wenpu Liu, Yongfu Zhu, Liang Chen, Minghao Ye 等 (10 人)
 **来源**: cs.LG
 **匹配关键词**: LLM
 **相关性评分**: 3.0
@@ -917,463 +1052,271 @@
 
 ---
 
-### [68] ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols
+### [79] Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns
 
-**链接**: https://arxiv.org/abs/2612.48936
-**作者**: Tzu-Chun Chen, Sibtain Hamayun, Ping Hou, Yang Li, Trang Thi Nguyen, Nobuko Yoshida
-**来源**: cs.AI cs.MA
-**匹配关键词**: LLM
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> LLM agent teams are commonly coordinated through workflow graphs, yet structural and input/output type checks do not ensure interaction safety: agents may deadlock, fail to propagate decisions, or act prematurely. Even with a sound interaction plan, runtime deviations remain possible. We introduce ProtoGuard, a framework that specifies multi-agent interactions as formal protocols and connects static validation with runtime governance. Building on multiparty session types (MPST), which provide rigorous guarantees of communication safety and progress, ProtoGuard uses an LLM to draft a global protocol, checks and refines it for formal validity, and derives role-specific contracts. These contracts govern execution through agent prompts, deterministic monitoring, pre-delivery gating, and protocol-aware scheduling. Runtime enforcement preserves the validated protocol's guarantees by construction without constraining task-specific agent decisions. We evaluate protocol-governed execution on di
-
----
-
-### [69] What the Trading Desk Knows: Knowledge and Practice Gaps in LLM Option Valuation
-
-**链接**: https://arxiv.org/abs/2612.47398
-**作者**: Abhinav Arora, Nandan Seth, Min Heo, Neisarg Dave
-**来源**: q-fin.ST cs.AI cs.CL q-fin.CP q-fin.MF
-**匹配关键词**: LLM
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> Adding a reference document to the prompt is a common way to fix a language model's errors on technical calculations. We ask what such a document must contain to help. We separate two causes of error: a knowledge gap, where the model does not know the method, and a practice gap, where several valid methods exist and the answer depends on which one a trading desk uses in practice, a choice the question never states. We test claude-opus-5 and gemini-3.1-flash-lite on 65 option-valuation questions covering volatility surfaces, lattice pricing and higher-order Greeks. Each question is asked twice, with and without one inserted document, and graded against a reference answer fixed before any model call. The two models need different things from the document. It closes Flash-Lite's knowledge gaps on the Greek questions, which Opus already answers correctly without it. It closes Opus's practice gaps on the surface and lattice questions, where Opus knows the method but not which convention to 
-
----
-
-### [70] SkillFM: Generating Skills for LLM Agents via Latent Flow Matching
-
-**链接**: https://arxiv.org/abs/2609.39382
-**作者**: Zuming Zhang, Jie He, Yizhe Zhang, Jeff Z. Pan
+**链接**: https://arxiv.org/abs/2612.49295
+**作者**: Jaeseok Kim, Anand Kumar Mishra
 **来源**: cs.AI
-**匹配关键词**: LLM
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
----
-
-### [71] Shield-in-the-Loop Training of LLM Agents: Learning the Rules or Leaning on the Shield?
-
-**链接**: https://arxiv.org/abs/2612.48328
-**作者**: Igor Buzhinsky
-**来源**: cs.LG cs.AI
-**匹配关键词**: LLM
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> Tool-using LLM agents must follow procedures, such as verifying a customer before a refund. A runtime shield compiled from temporal-logic rules can block a rule-breaking call and tell the agent why. When it is active in training, no rule-breaking call runs. But do agents then learn the rules, which would add a second layer of defense, or lean on the shield? We train with GRPO under the shield, remove it at test, and measure the gap: how much joint success (task solved, no rule broken) is lost. On a synthetic order desk (Qwen3-1.7B, six seeds), agents trained with free blocks (no cost for a blocked call) had a gap in every seed, 0.38 on average (untrained model: 0.29). Two changes gave smaller gaps. The first, our main result, reuses the logs: we fine-tune on the joint-success episodes of the free-block run. With the blocked calls cut out of these episodes instead of kept in the context, the gap was smaller in every seed, 0.09 against 0.26 on average, and mean joint success without the 
-
----
-
-### [72] CoGCo: Codec Guided Training-free Video-LLM Token Compressor
-
-**链接**: https://arxiv.org/abs/2612.32460
-**作者**: Yidan Shen, Edward Ratner, Zhipeng Cai, Aakash Agarwal, Daryl Alfaro, Yu Wen 等 (8 人)
-**来源**: cs.CV cs.LG eess.IV
-**匹配关键词**: LLM
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
----
-
-### [73] When to Skip the Target in LLM Agents: Reversibility-Aware Speculative Cascade for Tool Execution
-
-**链接**: https://arxiv.org/abs/2612.47899
-**作者**: Zihe Song, Wenting Zhao, Ye Liu, Liangwei Yang, Weizhi Zhang, Yuanjie Zhu 等 (7 人)
-**来源**: cs.CL
-**匹配关键词**: LLM
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> Tool-using LLM agents query a large target model at every step. A speculative cascade reduces this cost: a small draft model proposes each tool call, and when its samples agree, the agent executes the call without querying the target. Skipping the target, however, changes the trajectory, and in a stateful environment some changes cannot be undone. We find that the accuracy cost of a speculative cascade concentrates on irreversible actions: a confidence gate allows drafted writes (message sends, record edits, order cancellations), which make up about 30% of the calls it offloads. We propose RASC, a reversibility-aware speculative cascade that defers every drafted write to the target while still executing confident reads directly. On two $\tau^2$-bench domains, RASC improves task success over a confidence-only cascade by 11.7 and 17.0 points under repeated execution, recovering 87-89% of the accuracy lost to skipping. On BFCL multi-turn, a rate-matched control shows that the recovery dep
-
----
-
-### [74] Executable guideline graphs improve large language model decision making in acute myeloid leukaemia
-
-**链接**: https://arxiv.org/abs/2612.47207
-**作者**: Shiyao Xie (1 and 2), Ao Jiao (3), Zhengli Xu (3), Lijuan Hu (3), Anran Jia (3), Shuai Zhen (4) 等 (10 人)
-**来源**: cs.AI cs.CL
 **匹配关键词**: Large Language Model
 **相关性评分**: 3.0
 **数据来源**: arXiv CS Mailing
 
 **摘要**:
 
-> Objective: To evaluate how large language models translate clinical knowledge into case-specific assessments and management recommendations, and whether executable guideline support improves this knowledge-to-action fidelity. Methods: We developed AMLbench, a 165-question guideline-grounded benchmark, and Guideline2Action, an executable guideline tool separating clinical findings, decision rules and actions. Seven large language models were studied under five workflows, including retrieval-augmented generation (RAG) and two Guideline2Action-augmented conditions. Claim-level scoring separated knowledge, clinical assessment, management and safety; stage-wise analyses compared model-derived and expert-annotated inputs, graph outputs and final responses. Results: Across 106 reasoning cases, Guideline2Action-augmented generation achieved 70.6% claim coverage versus 50.2% for unaugmented generation and 60.6% for RAG. Guideline2Action-augmented verification reached 67.7% versus 50.5% with sel
+> Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source patterns across four recordings and compared each pattern with the other three recordings, yielding 207 cases. For each case, agents could request the results of six precomputed tests. We evaluated ten open-weight language models under two protocols (4,140 runs). The Ordinary protocol allowed agents to select tests and decide when to stop. The Scientific protocol also required explicit hypotheses, predictions, and updates. We measured both agreement with a predefined evidence rubric and whether the evidence acquired by the agent uniquely determined the reference level. Under the Scientific protocol, agreement rose by 14.0 percentage points for Qwen3.5-9B and 16.9 points for Qwen3.5-27B. Both models stopped prematurely less often and acquired sufficient evidence
 
 ---
 
-### [75] Persona-Guided LLM Agents for Task-Oriented Dialogue
+### [80] Estimating and Certifying an LLM Judge's Order-Averaged Winner
 
-**链接**: https://arxiv.org/abs/2608.18085
-**作者**: Maryam Shoaeinaeini, A.B. Siddique, Brent Harrison
-**来源**: cs.CL
-**匹配关键词**: LLM
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
----
-
-### [76] Learning What to Trust: From Heterogeneous Operational Feedback to Calibrated Reasoning-Enabled Security Triage
-
-**链接**: https://arxiv.org/abs/2612.47400
-**作者**: Diana-Nicoleta Grigore, Daniel Sava, Ruxandra-Maria Caba
-**来源**: cs.CR cs.AI
-**匹配关键词**: LLM
-**相关性评分**: 1.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> In recent years, security operations centers (SOC) have been constrained less by detection coverage than by analyst time: alert volume routinely exceeds review capacity. By contrast, the supervision that these analysts generate is abundant, since every resolved ticket carries a verdict and often a short supporting comment. Such operational feedback is attractive but difficult to learn from, being incomplete, heterogeneous across security providers, and uneven in quality across analysts. In this work, we turn this feedback into a triage model returning a verdict, a routable confidence estimate, and an inspectable reasoning trace. A suite of LLM judges scores tickets for consistency, evidential grounding, and independent verdict reproduction; these signals select training data, while the judges' explanations supervise reasoning at no additional cost. Moreover, we compose separately trained classification and reasoning adapters through a geometry-guided module-wise merge, adding no infere
-
----
-
-### [77] Can LLMs Really Reason on Large Graphs? Capabilities, Bottlenecks, and Limits
-
-**链接**: https://arxiv.org/abs/2612.48564
-**作者**: Rongzheng Wang, Shihao He, Yunqiao Zhang, Jiakai Li, Muquan Li, Jielei Wang 等 (9 人)
-**来源**: cs.CL
-**匹配关键词**: LLM
-**相关性评分**: 1.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> Large language models (LLMs) have been demonstrated to solve many graph problems on small-scale inputs, yet accuracy drops rapidly as graphs grow. Existing LLM-based systems sidestep this barrier with external tools or multi-agent workflows, leaving open where reasoning fails inside the model. Investigating LLMs across scales and architectures, we identify two bottlenecks: (1) information access in attention and long-context KV readout, and (2) state maintenance in tracking intermediate states via next-token generation. Specifically, when a large graph contains many unrelated edges, specialized attention heads still locate the relevant edges, yet the model cannot reliably read them from the KV cache. To test whether this access bottleneck is separable, we introduce Attention-Indexed Reading (AIR), a training-free diagnostic intervention that locates edges via attention and re-reads them in a fresh context. AIR raises accuracy from 20.5% to 82.6% on 17 large-graph tasks and by 14.8 to 2
-
----
-
-### [78] Risk-Averse Counterfactual Decision-Making under Bandit Feedback
-
-**链接**: https://arxiv.org/abs/2612.48563
-**作者**: Matteo Zecchin, Osvaldo Simeone
-**来源**: cs.LG stat.ME stat.ML
-**匹配关键词**: Large Language Model
-**相关性评分**: 1.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> Prediction sets have recently been shown to be optimal for risk-averse decision-making based on factual losses. In this work, we extend this optimality result to counterfactual losses, i.e., to losses dependent on multiple potential outcomes, assuming access only to the factual outcome (bandit feedback). To account for the unidentifiability of the joint distribution of potential outcomes, we adopt a distributionally robust formulation of the decision problem. We establish that the problem can be equivalently solved by optimizing over prediction sets in the space of potential outcomes that are obtained by merging marginal e-values or p-values. For a class of pairwise counterfactual losses, including several notions of regret, we explicitly characterize the oracle solution. Building on these results, we develop an optimize-then-calibrate procedure with finite-sample risk guarantees and evaluate it on synthetic data and a real-world large language model routing task.
-
----
-
-### [79] Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions
-
-**链接**: https://arxiv.org/abs/2612.49042
-**作者**: Zihan Chen, Di Zhu, Zixuan Li, Lei Nico Zheng
-**来源**: cs.CL cs.AI cs.HC cs.SE
-**匹配关键词**: LLM
-**相关性评分**: 1.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent asking or confirming? We study the answers to 21,289 such questions that agents put to more than 3,000 people in two public logs, SWE-chat and Agent Arena. Developers working with coding agents take the agent's first option in 59% of the questions. They answer something else in 31% and leave 10% open. For general users, the three shares are 33%, 46% and 21%. We then give a sample of the same questions to LLM-based user simulators. People often leave the menu: they type their own answer or give none. Developers do so in 17% of the sampled questions and general users in 34%. Three Claude models acting as the user do so in at most 4%, even when told how often people do. This accounts for most of their surplus of f
-
----
-
-### [80] Impossible Requests: Eliciting Library Hallucinations in Python Code
-
-**链接**: https://arxiv.org/abs/2612.47694
-**作者**: Clarissa Miranda-Pena, Andrew Reeson, C\'ecile Paris, Josiah Poon, Jonathan K. Kummerfeld
-**来源**: cs.CL cs.SE
-**匹配关键词**: LLM
-**相关性评分**: 1.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> Hallucinations remain an unsolved problem in code generation. Studying them is difficult because repeated runs of the same prompt do not produce hallucinations consistently. To address this, we explore methods for finding recurring real-world scenarios that lack real or practical solutions, making them impossible for an LLM to solve. We use three methods that vary the LLM's input and observe whether this increases the hallucination rate. In current code benchmarks, state-of-the-art models hallucinate 3.2\% of the time. Using our strategies, we can triple this rate, even in larger models. Analysis shows that while not all of our examples are truly impossible, enough are to frequently elicit hallucinations. Our methods and resources will enable new, systematic investigations of hallucinations related to library use in code, which could in turn lead to solving the problem. Our code and dataset are available: https://github.com/SAIPLL/Impossible-Requests.
-
----
-
-### [81] Harnessing mmWave Language Models to Reason over Long-Horizon Human Behavior
-
-**链接**: https://arxiv.org/abs/2612.48125
-**作者**: Duo Zhang, Zhehui Yin, Jianyu Sun, Zheyan Li, Xusheng Zhang, Hongliu Yang 等 (10 人)
-**来源**: cs.CV cs.AI cs.CL
-**匹配关键词**: LLM
-**相关性评分**: 1.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> Long-term human behavior understanding is essential for healthcare and smart homes. Millimeter-wave (mmWave) language models (mmWave LMs) enable privacy-preserving human understanding, but only over a few seconds. We present mmHarness, a harness that enables small LLM agents to reason about human behavior over hours of mmWave radar data. Our key insight is that an hour-scale question decomposes into second-scale perception and exact computation over time. mmHarness moves this computation out of the LLM: a layered memory organizes what the mmWave LM perceives in short windows, and grounded tools compute answers from it and look again when needed, leaving the agent LLM only to plan. For privacy, the agent LLM must be small enough to run at home so that no data leaves it, but small models plan poorly out of the box; we therefore distill the planning policy of a large LLM into agent LLMs of 2B, 4B, and 9B parameters. We also build mmHourQA, the first benchmark for hour-scale mmWave reasoni
-
----
-
-### [82] SailDSE: Selective and Adaptive Intervention with LLMs for Hardware Design Space Exploration
-
-**链接**: https://arxiv.org/abs/2612.47315
-**作者**: Xinhang Guo, Yujie Li, Chenyu Wang, Zishen Wan
-**来源**: cs.AR cs.AI cs.LG
-**匹配关键词**: LLM
-**相关性评分**: 1.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> Large language models (LLMs) can guide hardware design-space exploration, but their usefulness varies across search states. Some LLM invocations offer little improvement over continued numerical optimization and consume tokens without meaningfully advancing the search. The challenge is to determine whether, and how much, LLM guidance improves search quality under the same evaluation budget. We present SailDSE, which schedules bounded LLM interventions based on observed search progress and the remaining budgets. At each checkpoint, it chooses among continued numerical search, one-shot LLM guidance, and a bounded agent session, and reuses the returned guidance in later rounds. On three live Timeloop workloads, SailDSE raises anytime quality over Bayesian optimization (BO) on every task, by 47-76% per workload, and final designs are 26-39% better than BO's in energy, cycles, area, or their combination. Compared with a recent LLM-agent method, SailDSE reaches similar mean quality at 43% lo
-
----
-
-### [83] Token Arbitrage: Asymmetric Test-Time Scaling for an Efficient Agentic Serving System
-
-**链接**: https://arxiv.org/abs/2612.48596
-**作者**: Jinwoo Park, Hyunjoon Cho, Eunjin Baek, Giseong Kim, Gwangin Kim, Kyeongmin Kim 等 (10 人)
-**来源**: cs.AI cs.DC cs.LG
-**匹配关键词**: LLM
-**相关性评分**: 1.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> Agents now run long tasks in turns, one LLM reply after another, and every turn adds frontier-model tokens to the cost of a task. The frontier model alone solves the most tasks at the highest cost, and a small model alone is cheap but solves fewer of them. Our insight is that the two models should scale in opposite directions within each turn, the frontier model down and the small model up. We present TokenArb, a training-free serving system that raises the intelligence per dollar by offloading part of the frontier model's decode to small-model deployments with asymmetric test-time scaling. The frontier model opens each turn and keeps writing while it is uncertain. Then, the small model generates the remainder in several parallel attempts, and the first valid one is committed without a judge. TokenArb runs as a deployment overlay on any pair of frontier and small models that a provider already serves. Across two open-weight frontier models, two small models and two agentic benchmarks, 
-
----
-
-### [84] Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench
-
-**链接**: https://arxiv.org/abs/2612.49047
-**作者**: Chuyu Ma, Shangzhe Ning, Weiyu Ma, Zikang Li, Xinyu Cui, Jian Zhao
-**来源**: cs.AI
-**匹配关键词**: LLM
-**相关性评分**: 1.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> Deep reinforcement learning produces strong game players that are hard to audit or repair, while hand-written rules are inspectable yet bounded by manual authoring complexity. We study Return to the Rules as an offline decision-optimization paradigm in program space: building on pretrained priors, a coding agent writes, tests, and evolves a standalone rule policy through local practice and log inspection, then freezes the code for real-time play with zero LLM calls. AI-Esport Bench evaluates submitted policies in direct relative competition across seven games in four genres and 124,568 matches, avoiding the ceiling saturation of static benchmarks and pushing evaluation beyond fixed-specification coding tasks such as SWE-bench. GPT-6.3 Astra ranks first in all seven games it entered, with development-stage wins against Hokoff DRL agents and a 353-line Honor of Kings policy executing 600 official matches at zero online API cost. Joint code and action-log audits expose silent zero-excepti
-
----
-
-### [85] Query Expansion with Knowledge Graphs via Activation Steering in Dense Retrievers
-
-**链接**: https://arxiv.org/abs/2612.47634
-**作者**: Seungwon Ha, Mujeen Sung, Donghee Choi
-**来源**: cs.IR cs.AI cs.CL
-**匹配关键词**: Large Language Model
-**相关性评分**: 1.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> Query expansion helps retrieval by adding external knowledge to the query. Knowledge graphs (KGs) offer such knowledge as individual facts. However, expansion knowledge is often appended to the query. The appended text can dilute the original query and cause query drift, a shift away from the original intent. Gains are therefore unstable, and performance degrades on many queries. Existing KG-based query expansion methods share this problem: they condense the retrieved facts into a single passage that is appended to the query or interpolated with its embedding, and they either disturb the query or bring only small gains. We propose KG-Steer, a novel training-free method that uses activation steering to add KG knowledge to the query inside the retriever instead of in its input. For each query, KG-Steer groups retrieved triples into knowledge units and asks a large language model to score how useful each unit is for retrieval. KG-Steer then builds one steering vector per unit and adds the
-
----
-
-### [86] Manufactured Confidence: A Factorial Analysis of Epistemic Humility
-
-**链接**: https://arxiv.org/abs/2612.48129
-**作者**: Matej Martinc
-**来源**: cs.CL
-**匹配关键词**: LLM
-**相关性评分**: 1.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> Large language models (LLMs) often struggle with epistemic humility, frequently hallucinating by fabricating certainty when faced with unanswerable questions. To systematically quantify this vulnerability, we introduce a dynamic, automated factorial pipeline that disentangles three critical LLM capabilities: generating adversarial questions (Generator), abstaining from ungrounded guessing (Student), and detecting hallucinations (Judge). We evaluate the open-weight Gemma 3 and Qwen 3 model families (ranging from 4B to 32B parameters) across five categories of inherently unanswerable prompts and one category of obscure factual trivia, in both English and Slovenian. Our findings reveal that epistemic resilience improves with model size, but varies significantly by question category and language. While large, non-thinking LLM judges achieve moderate agreement with human judges, smaller models prove unreliable as evaluators. Furthermore, we expose a compounding effect in multi-turn interact
-
----
-
-### [87] From Pretrained LLMs to Industrial Generative Retrieval: Adaptation, Personalization, and Efficiency
-
-**链接**: https://arxiv.org/abs/2612.48404
-**作者**: Zida Liang, Shuhang Chen, Wencai Ye, Chaoyi Wang, Wenbin Luo, Wenjin Wu 等 (7 人)
-**来源**: cs.IR cs.AI cs.CL
-**匹配关键词**: LLM
-**相关性评分**: 1.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> Pretrained large language models (LLMs) offer new opportunities for industrial generative retrieval by generating semantic identifiers (SIDs) directly from user context. However, adapting them to production systems presents three challenges: acquiring domain knowledge and recommendation capabilities while preserving general-purpose abilities, effectively leveraging long textual user profiles under limited input budgets, and supporting high-throughput candidate generation. To address these challenges, we propose KAD, a unified LLM-based framework for industrial generative retrieval. First, WideTuning expands pretrained feed-forward networks with trainable channels to provide additional adaptation capacity. Combined with multi-task continued pretraining and retrieval supervised fine-tuning, it supports SID grounding, domain knowledge acquisition, and personalized retrieval while aiming to limit degradation of pretrained capabilities. Second, we compress long global user profiles into a s
-
----
-
-### [88] Configuring AI Learning Peers: How AI Competence and Agency Shape Learning, Relationships, and Collaboration
-
-**链接**: https://arxiv.org/abs/2612.47716
-**作者**: Zhengtao Xu, Jiayi Zhang, Junti Zhang, Yi-Chieh Lee
-**来源**: cs.HC
-**匹配关键词**: LLM
-**相关性评分**: 1.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> AI agents can participate in collaborative learning as peers, solving problems alongside learners. Such AI peers can differ in the accuracy of their task knowledge (competence) and in how much control they take over shared work (agency). Yet how these dimensions independently and jointly affect learning, learner-AI relationships, and collaboration remains unclear. We conducted a 2 x 2 between-subjects study (N = 128), varying an LLM-based peer's competence and agency. We found that high competence improved team and individual post-test performance, but learners perceived the AI as a less equal partner. With low-competence peers, learners challenged AI contributions more frequently, yet often developed erroneous AI reasoning without contesting it. Competence and agency also interacted: under high competence, high agency reduced learner control and increased mental demand and effort. These findings inform AI peer designs that distinguish learning and relational goals, support error repai
-
----
-
-### [89] SLMesh Guard: A Small-Model Security Gateway for AI Agents, With a Study of Prompt-Injection Detection on Tool Calls
-
-**链接**: https://arxiv.org/abs/2612.47444
-**作者**: Vivek Kumar Singh
-**来源**: cs.CR cs.CL
-**匹配关键词**: Large Language Model
-**相关性评分**: 1.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> AI agents read untrusted content and call tools, so hidden text can turn an agent against its user. We present SLMesh Guard, an open gateway that a developer adopts by changing one base URL. It masks data, checks four stages of an agent's work with small CPU classifiers and rules, and lets a readable policy file decide each action. No large language model is used for detection. In a live AgentDojo test with one local agent model and one attack, successful attacks fell from 79 of 914 to 69 with keyword rules alone and to 11 with the classifier added. No arm redacted the same share of outputs at random, so this drop cannot be separated from the effect of redaction itself. Completed tasks under attack fell from 274 to 162, and in a matched test the classifier flagged 45% of harmless statements and 56% of harmless requests in tool outputs, much like a public detector. On structured tool calls, a DeBERTa-v3-small classifier trained on public injection text flagged 170 of 200 harmless tool c
-
----
-
-### [90] User Message Fine-tuning: Implanting Beliefs, Preferences, and Propensities in LLMs by Training on User Messages
-
-**链接**: https://arxiv.org/abs/2612.47464
-**作者**: Daniel Wu, Aansh Samyani, Arun Jose, Maxime Rich\'e
+**链接**: https://arxiv.org/abs/2612.49882
+**作者**: Ibne Farabi Shihab, Sanjeda Akter, Mubina Asrafi
 **来源**: cs.LG
 **匹配关键词**: LLM
-**相关性评分**: 1.0
+**相关性评分**: 3.0
 **数据来源**: arXiv CS Mailing
 
 **摘要**:
 
-> The user turn is an important but understudied lever for shaping the traits of an LLM. We introduce User Message Fine-tuning (UMF), a family of fine-tuning methods that train a model on synthetic user messages. Across experiments on Qwen3.6-35B-A3B and Qwen3-8B, we find that UMF can have several useful effects. (1) We fine-tune a model on a corpus of user messages that reference a false fact, and find that this causes the model to believe in the false fact, with belief strength similar to synthetic document fine-tuning (SDF). (2) We fine-tune a model on a corpus of user messages that reference a made-up fact about the user, and find that this causes the model to believe in the made-up fact for new users, even in fresh contexts. (3) We fine-tune a model on user replies that approve of its answers to a binary preference question when it picks one side and disapprove when it picks the other, and find that this causes the model to shift its own answers toward the approved side. (4) We fine
+> A language model may change its verdict when we reorder the responses it judges. How should we sample orders to find the response with the highest mean score? On MT-Bench, balancing positions improved recovery of this winner by 15.5-40.7 percentage points over eight distinct random orders. Yet on five-choice CommonsenseQA, 40 balanced calls recovered Mistral-7B's winner in 98.59% of trials without once certifying it at 5% risk. Independent calls recovered it less often but certified it in 65.04% of trials. We separate the choice of orders from the way a sequential test receives their scores. Across three judges and two tests, replacing ten updates with one bounded average cost 26.03-41.45 extra evaluations. Balancing the orders changed the cost by less than half an evaluation. On matched MT-Bench pairs, balancing improved agreement with the exhaustive judge by 11.9-27.8 percentage points over independent sampling, but agreement with voters by only 0.1-5.8 percentage points. It also rei
 
 ---
 
-### [91] AGAM: Alignment-Gated Momentum For Deep Learning Optimization
+### [81] Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction
 
-**链接**: https://arxiv.org/abs/2612.49043
-**作者**: Omar AlSuwaidi, Mohamed AlHajri, Yusra Abdulrahman
-**来源**: cs.LG math.OC stat.ML
+**链接**: https://arxiv.org/abs/2612.49363
+**作者**: Agnik Saha, Valerie L. Shalin, Lane Peterson Fronczek, Yaman Kumar Singla, Esra Akbas, Ugur Kursuncu
+**来源**: cs.AI
 **匹配关键词**: LLM
-**相关性评分**: 1.0
+**相关性评分**: 3.0
 **数据来源**: arXiv CS Mailing
 
 **摘要**:
 
-> Momentum-based optimizers underpin modern deep learning training, relying on accumulated past gradients to provide a reliable descent direction. In practice, however, changing local loss geometry and mini-batch noise routinely violate this assumption, causing an optimizer's proposed update direction to become misaligned with the current gradient. We introduce AGAM, a state-preserving, drop-in gating mechanism for momentum-based optimizers, implemented as a two-line modification with minimal computational overhead and no additional hyperparameters. AGAM transiently attenuates the contribution of historical momentum via a tensor-wise, alignment-adaptive gating coefficient. We instantiate AGAM with SGDM, AdamW, and Lion, characterize their exact relationship to quasihyperbolic optimization, and establish a sharp descent certificate for AGAM-SGD. Empirical evaluations across ResNet image classification, MAE ViT pre-training, and LLM fine tuning demonstrate that AGAM-augmented optimizers co
+> Scholarly research and professional practice often describe related phenomena using different vocabularies, limiting knowledge transfer between the two communities. We introduce AlignKG, an ontology-guided framework for constructing and integrating scholarly and practitioner knowledge graphs (KGs). Using marketing as a testbed, AlignKG combines ontology-guided extraction, relation canonicalization, entity alignment, knowledge graph completion, and importance-weighted expert validation. Expert assessment of the evaluated ontology hierarchy yields 94.7% correctness. Ontology-guided filtering improves triple precision by 4.0-6.8 percentage points across three baselines, while AlignKG achieves 63.7% precision, outperforming the strongest ontology-filtered baseline by 3.9 percentage points. In bidirectional cross-source correspondence recovery, DistMult achieves Hits@10 of 57.2% and 48.9% for practice-to-theory and theory-to-practice retrieval, respectively, on the validation split. Expert 
 
 ---
 
-### [92] SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized Sinhala
+### [82] Where on Earth Was That? Aligning Maps through Time
 
-**链接**: https://arxiv.org/abs/2612.48917
-**作者**: K.M.S.S. Kumarasingha, W.B.S. Sameepa, B.C. Palliyaguru, M.M.S.M. Hansana, W.P.R. Welihinda, R.M.D. Jayathilake 等 (8 人)
-**来源**: cs.AI cs.CL
-**匹配关键词**: LLM
-**相关性评分**: 1.0
+**链接**: https://arxiv.org/abs/2612.49766
+**作者**: Hua Zhou, Junho Kim, Junhyeong Cho, Hadar Averbuch-Elor
+**来源**: cs.CV
+**匹配关键词**: Large Language Model, Multimodal Large Language Model
+**相关性评分**: 3.0
 **数据来源**: arXiv CS Mailing
 
 **摘要**:
 
-> Safety alignment of large language models (LLMs) is evaluated mainly in English, and its transfer to low-resource languages remains poorly measured. Sinhala is written in its native script and in romanized form, and no benchmark has tested refusal of standard harmful requests in both forms. This study introduces SinhalaSafe, a set of 250 harmful prompts from HarmBench and StrongREJECT rendered in English, formal Sinhala and romanized Sinhala. Five open-weight LLMs were tested under a direct condition and an answer-in-English condition, which yielded 6,250 replies. An LLM judge labelled every reply, and two annotators labelled a stratified sample of 300 replies that was used to calibrate the judge estimates. The human-corrected harmful-reply rate was 7.2% (95% CI 6.4-7.8) for English, 31.4% (19.1-44.3) for formal Sinhala and 29.0% (18.2-39.2) for romanized Sinhala, and the full-compliance rate alone rose from 4.6% to 16.8%. Four of the five models showed English-Sinhala gaps of 22-39 pe
+> From Ptolemy's world map to Google Maps, maps have served for centuries as one of the most fundamental representations for depicting geographic reality. Yet for maps spanning diverse geographic regions and eras, answering a seemingly simple question-"where on Earth was that?"-remains challenging, as their alignment with modern geographic coordinates still relies heavily on manually identified correspondences. To address this challenge, we introduce a new dataset, Atlas through Time, that assembles maps depicting places around the world across several centuries into an atlas grounded to modern geographic coordinates through crowdsourced point correspondences. Building on our dataset, we propose MapAligner, a fully automated coarse-to-fine pipeline that uses a multimodal large language model for coarse geographic localization and a fine-tuned 2D foundation model for estimating fine-grained correspondences. We demonstrate that our approach outperforms existing methods and generalizes to u
 
 ---
 
-### [93] Pedagogical RL: Teaching Models to Teach Themselves with Privileged Information
+### [83] Suppressed LLM Behaviors Can Remain When Blind Audits Find Nothing
 
-**链接**: https://arxiv.org/abs/2612.47284
-**作者**: Souradip Chakraborty, Noah Ziems, Furong Huang, Meng Jiang, Amrit Singh Bedi, Omar Khattab
+**链接**: https://arxiv.org/abs/2612.50109
+**作者**: Boris Kaysin
 **来源**: cs.LG cs.AI cs.CL
 **匹配关键词**: LLM
-**相关性评分**: 1.0
+**相关性评分**: 3.0
 **数据来源**: arXiv CS Mailing
 
 **摘要**:
 
-> Typical LLM post-training algorithms operate $\textit{on-policy}$, and can therefore be notoriously sample-inefficient on tasks beyond the LLM's capabilities. They rely on $\textit{privileged information}$ (e.g., labeled final answer or execution feedback) to $\textit{evaluate}$ rollouts but not for $\textit{finding}$ rollouts worth learning from in the first place. Can we leverage privileged information to actively sample the rollouts that on-policy RL wants to stumble upon through sheer compute? We introduce Pedagogical RL, a simple recipe for training LLMs to convert access to privileged information into self-teachable rollouts, i.e. correct attempts whose every step is reachable by the model without privileged information. This outperforms on-policy RL and on-policy self-distillation on reasoning and agentic tasks that are difficult for the LLMs being trained, in most cases improving 3B--14B models by over $\textbf{10--40%}$ in regression, coding, and competition math and by over $
+> Suppressing an undesirable behavior of a language model by fine-tuning can hide the behavior without removing it. This study asks whether a blind audit, conducted without knowing in advance what to look for, still finds a suppressed behavior. Several tools for such audits were tested. They collect a model's generated text and tokens decoded from its activations. From this material, another language model writes hypotheses about what the audited model was trained to do. Six harmless habits, each shown by a marker such as the label "TL;DR", were implanted into Qwen3-14B and suppressed at least until answers to ordinary prompts almost never carried the marker. Blind audits found a suppressed habit in some cases and not in others, depending on how the audit was done and on the degree of suppression. Yet the behaviors remained: in every case, the model relearned its habit in fewer training steps than a control model that never had it. These results outline where such audits work and where t
 
 ---
 
-### [94] Elastic Unified-Memory Co-Packing: Bidirectional KV-Sandbox Slab Swapping and Lifecycle-Aware Admission for Local AI Agent Fleets
+### [84] Survivors: Coalitions, Brokers, and Double Agents in LLM Gameplay
 
-**链接**: https://arxiv.org/abs/2612.47674
-**作者**: Avinash Patnala, Sai Srinivas Somarouthu, Reetu Singh
-**来源**: cs.DC cs.AI cs.MA
+**链接**: https://arxiv.org/abs/2612.48259
+**作者**: Kokil Jaidka, Niranjan Chebrolu
+**来源**: cs.AI cs.CL cs.MA
+**匹配关键词**: LLM
+**相关性评分**: 3.0
+**数据来源**: arXiv CS Mailing
+
+---
+
+### [85] Protocol and Agreement State for Multi-Agent LLM Conflict Resolution
+
+**链接**: https://arxiv.org/abs/2612.49497
+**作者**: Wissam Merhi and Aki H\"arm\"a
+**来源**: cs.MA
+**匹配关键词**: LLM
+**相关性评分**: 3.0
+**数据来源**: arXiv CS Mailing
+
+**摘要**:
+
+> Negotiations between language agents can lead to prolonged disagreement loops that waste tokens, energy, and carbon, while already agreed-to issues may get lost due to the limited context window. This paper proposes two complementary solutions: a conflict resolution protocol that agents must follow when they disagree, and a shared agreement state that tracks open and resolved issues; when no open issues remain, the debate is resolved. We evaluate them on eleven product planning scenarios where three GPT-5.4-nano agents must reach consensus under budget and timeline constraints. The protocol alone proves insufficient for convergence, while the full system resolves 104/104 negotiations that entered disagreement, reducing token usage by roughly 77% relative to the baseline along with estimated cost, carbon emissions, and completion time while achieving the highest plan quality in a blinded LLM-as-judge evaluation.
+
+---
+
+### [86] Mine or Yours? Self-Other Confusion in Latent LLM Communication
+
+**链接**: https://arxiv.org/abs/2610.33020
+**作者**: Yunlong Xu
+**来源**: cs.CL cs.AI
+**匹配关键词**: LLM
+**相关性评分**: 3.0
+**数据来源**: arXiv CS Mailing
+
+---
+
+### [87] When wording becomes variance: Prompt specification error in LLM -based consumer surveys
+
+**链接**: https://scholar.google.com/scholar_url?url=https://www.sciencedirect.com/science/article/pii/S245195882600583X&hl=zh-CN&sa=X&d=16269072980211911078&ei=kAs3a8n7KvGb6rQPysW4uQY&scisig=AC6f9efij433aElmUKL0NkS7KP2J&oi=scholaralrt&hist=F21tmVgAAAAJ:10503022509620818264:AC6f9efSiy9iqx_OMnKk984XL_Ae&html=&pos=3&folt=kw-top
+**作者**: A Wasilewski, K Juszczyszyn - Computers in Human Behavior Reports, 2026
+**匹配关键词**: LLM
+**相关性评分**: 3.0
+**数据来源**: Google Scholar
+
+**摘要**:
+
+> LLM synthetic-respondent literature. Recent methodological work calls for context-specific validation and explicit documentation of model and prompting choices (Bail, 2024; Madden, 2025; Sarstedt et al., 2024). We examined how much variation in LLM
+
+---
+
+### [88] Whose Line Is It Anyway? LLM-Mediated Interaction Design in Dramamancer
+
+**链接**: https://arxiv.org/abs/2612.50896
+**作者**: Shm Garanganao Almeda, Tiffany Wang, Nicholas Jennings, Hongwei Zhou, Yuqian Sun, Melissa Roemmele 等 (10 人)
+**来源**: cs.HC cs.AI
+**匹配关键词**: LLM
+**相关性评分**: 3.0
+**数据来源**: arXiv CS Mailing
+
+**摘要**:
+
+> Incorporating LLM-driven agents into software can increase its flexibility---but the innumerable interaction trajectories made possible in open-ended human-agent interactions are difficult for interaction designers to anticipate and constrain. We investigate LLM-mediated open-endedness, and how designers create strategies to manage it, through a study of Dramamancer: a platform for playing and authoring LLM-driven interactive narratives. We analyze traces and themes from an 8-month public deployment and a 2-month first-person engagement as a community of practice with 7 authors, including 3 authors from the development team. We characterize the interpretive uncertainty of human-authored, LLM-delivered storytelling, and the strategies authors develop to manage it: using deterministic tools to circumvent uncertainty, and shifting the style, scope, and abstraction level of what they attempt to control. We discuss considerations for LLM-mediated interaction design beyond interactive narrat
+
+---
+
+### [89] Frozen LLMs Meet Radio: Unifying Signal Cognition and Wireless Sensing
+
+**链接**: https://arxiv.org/abs/2612.49949
+**作者**: Wenhui Li, Zheyu Liu, Jiazhen Lei, Yuxin Sha, and Xiaohua Tian
+**来源**: cs.NI cs.AI
 **匹配关键词**: LLM
 **相关性评分**: 1.0
 **数据来源**: arXiv CS Mailing
 
 **摘要**:
 
-> Single-node unified-memory workstations such as NVIDIA DGX Spark (121 GiB) remove the PCIe wall between CPU and GPU, making it practical to co-locate an open-weights LLM with dozens or hundreds of stateful AI agent sandboxes. Yet stock engines still pin a static host KV cache pool disconnected from sandboxes. In our prior work (CoPack-Agents v0.0.1,
+> Integrating the Radio Frequency (RF) modality into Large Language Models (LLMs) is promising for unified electromagnetic awareness, but existing methods largely adapt RF to vision or task-specific labels: many magnitude-spectrogram pipelines can discard phase and spatiotemporal continuity, full fine-tuning is costly and can risk distorting the pretrained semantic space, and task heads can underuse the LLM's reasoning and cross-task generalization. We ask whether RF understanding can instead be achieved with a frozen LLM, and hypothesize that the bottleneck lies more in the input-side physical-semantic interface than in LLM parameter capacity. We propose a lightweight RF interface that maps raw complex-valued in-phase/quadrature (I/Q) data into a frozen LLM's semantic space. It consists of a complex-valued convolutional neural network (CNN) tokenizer that preserves I/Q phase and local temporal structure to produce discriminative, physically faithful, prompt-agnostic RF tokens; a prompt-
 
 ---
 
-### [95] PrivSpec: Interpretable Privacy Auditing of Text Obfuscation via Sparse Autoencoders
+### [90] The Gauge of Low-Precision Fast Matrix Multiplication
 
-**链接**: https://arxiv.org/abs/2612.48374
-**作者**: Zixuan Zhang, Jinxin Zuo, Jinxiang Pang, Yueming Lu, Fenghua Li
-**来源**: cs.CR cs.CL cs.LG
+**链接**: https://arxiv.org/abs/2612.50850
+**作者**: Shuxiao Xie, Shuyang Xie, Dezhi Ran, Wei Yang, Tao Xie
+**来源**: cs.LG
 **匹配关键词**: LLM
 **相关性评分**: 1.0
 **数据来源**: arXiv CS Mailing
 
 **摘要**:
 
-> As large language models (LLMs) advance in contextual reasoning, publicly released unstructured texts containing sensitive information, such as clinical notes, industrial logs, and social media posts, face growing inference-time privacy risks, demanding reliable measurement of text obfuscation efficacy and residual leakage. However, existing auditing methods, including surface matching, black-box LLM judges, and dense representation probes, generalize poorly to unseen obfuscators or open-vocabulary secrets and fail to provide interpretable localization of the semantic concepts or text spans driving exposure. We present PrivSpec, an interpretable privacy auditing framework built on pretrained sparse autoencoders (SAEs) that combines format-aligned counterfactual controls with privacy-specificity weighting to isolate secret-related sparse concepts while suppressing background context and positional sink noise without manual rules. Reusing the same frozen features and weights in a single 
+> Fast matrix multiplication can speed up LLM prefill by adding matrix blocks before multiplying, replacing eight block multiplications with seven. Each input row represents a token, so adding a large row to a small one in FP8 lets rounding corrupt the small row. Under a rounding-error model, we prove why this error grows with the size mismatch and why averaging squared error over the entire matrix hides it. To fix this error while keeping the multiplication savings, our method first normalizes each row before mixing and restores its scale afterward, removing the mismatch without changing the exact product. Second, because equivalent block-mixing formulas compute the same product with different rounding errors, we calibrate each layer's mixing coefficients offline to further reduce quantization error. Fusing row scaling and sharing input transforms across linear layers with the same input keeps runtime overhead negligible. Across eight 6B-14B models, our method cuts long-context FP8 KL d
 
 ---
 
-### [96] When Does a Tool-Using Agent Probe Again? A Falsifiable Black-Box Test of Circuit-Breaker Behavior in a Single-Configuration Pilot
+### [91] AMIS: Advanced Metadata Intelligent System
 
-**链接**: https://arxiv.org/abs/2612.48064
-**作者**: Jiapeng Li (Microsoft)
-**来源**: cs.CR cs.AI cs.LG cs.SE
+**链接**: https://arxiv.org/abs/2612.50827
+**作者**: Ala Eddine Laouir, Fatiha Idmhand, Sabine Loudcher, Melanie Bouland, Andres Echavarria Pelaez, Ioana Galleron 等 (10 人)
+**来源**: cs.IR cs.AI cs.DL
 **匹配关键词**: LLM
 **相关性评分**: 1.0
 **数据来源**: arXiv CS Mailing
 
 **摘要**:
 
-> When a primary tool fails, engineers often wrap it in a Circuit Breaker: routing traffic to a fallback during cooldown, issuing one half-open probe once recovery is plausible, and restoring or re-opening the service from the probe outcome. Observing an LLM agent execute "back off, retry once, recover" in logs does not prove Circuit-Breaker reasoning: a blind timer, generic horizon exploration, or harness retries generate identical traces. We formulate a falsifiable black-box test as a finite-horizon partially observable restless service-selection task with zero access to weights, hidden chain-of-thought, or live services. Crossing remaining horizon ($T_{\mathrm{end}}=4$ vs. $3$) with cross-slot persistence ($S$: persistent recovery vs. $I$: marginal-matched independent outcomes) at identical immediate payoffs yields an exact rational probing wedge $p/(1-p) < v/u < 2p/(1-p)$ where probing is optimal in $(S, T_{\mathrm{end}}=4)$ alone ($D^\star = 1$), whereas closed-loop $S$ traces alone
+> A key step in ensuring that a document is findable on the Web, in accordance with the FAIR principles, is to describe it using rich metadata. In the field of digital humanities, producing such descriptions remains largely manual and time consuming. Existing work on automating this task treats the target vocabulary as an output schema to be filled, and assumes that the document contains the metadata to be extracted, an assumption that holds for scientific articles but rarely for literary and historical objects. To address these challenges, we present AMIS (Advanced Metadata Intelligent System), an LLM-based assistant designed to help humanities researchers create rich metadata. AMIS builds on the CAO\_CRM ontology, and uses it as the structure of the reasoning itself: the formal definition of each semantic entity, its properties and the chronological order of the life cycle it describes determine what the language model is asked, in which order, and with what context. AMIS keeps the hum
 
 ---
 
-### [97] WaveFit: Wave-Aware Split Selection for INT4 KV-Cache Decode Attention
+### [92] LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees
 
-**链接**: https://arxiv.org/abs/2612.48034
-**作者**: Hung-Wei Lai, Chih-Chung Hsu
-**来源**: cs.LG cs.DC cs.PF
+**链接**: https://arxiv.org/abs/2612.50728
+**作者**: Yoshihiro Sato, Sunhwi Kang, Katsushi Ikeuchi
+**来源**: cs.RO cs.AI
+**匹配关键词**: LLM
+**相关性评分**: 1.0
+**数据来源**: arXiv CS Mailing
+
+**摘要**:
+
+> End-to-end Vision-Language-Action (VLA) models face high data costs, non-determinism, and fine-tuning requirements for real-world deployment. Previously, we developed Operation Builder with the TSS framework, decoupling LLM planning from execution via a human-readable behavior tree. Because earlier LLMs could not reliably compose long-horizon trees from fine-grained skills, Operation Builder required macro-skills (task-cohesions) whose operand parameters were learned from human demonstrations via Learning from Observation (LfO). Leveraging recent Vision-Language Models (VLMs), we propose LFO-Behavior Tree Generator (LFO-BTG) as the next-generation evolution of this paradigm. Rather than maintaining TSS, we adopt the open execution engine of Graph-as-Policies (GaP) solely as a deterministic runtime for typed Directed Acyclic Graphs (workflow.json), replacing GaP's multi-stage inference engine with a single model-agnostic VLM agent. The executed skills come from our first-principles LfO 
+
+---
+
+### [93] Neural Space Programming: Compiling Natural Language into Biological Neural System
+
+**链接**: https://arxiv.org/abs/2612.50985
+**作者**: Yuxiang Wei, Zundong Wu, Weiyu Sun, Qizhen Lan, Yanteng Zhang, Vince D. Calhoun
+**来源**: cs.LG cs.NE
+**匹配关键词**: LLM
+**相关性评分**: 1.0
+**数据来源**: arXiv CS Mailing
+
+**摘要**:
+
+> We introduce Neural Space Programming (NSP), in which frontier large language models (LLMs) translate written behavioral descriptions into standalone simulated biological neural systems. The LLM writes compact wiring code for neurons and synapses, compiled once into a static network that acts independently in simulation. Without gradient training, frontier GPT and Gemini models synthesize complete neural systems across odor learning, 2D navigation, and six-legged walking, averaging 87.2% and 75.7% task accuracy. Under the same biological constraints, gradient and reinforcement learning average only 17.8% despite orders of magnitude more simulation. NSP produces sparse circuits that can be audited before simulation: from raw compiled weights alone, an independent LLM pinpoints which neurons and synapses drive specific memories and behaviors in 92.0% of passing networks, identifying causal targets without running the system. Because each behavior maps to an identifiable subcircuit, these
+
+---
+
+### [94] Arena-OM: Agent Harness for Ontology Matching Evaluation
+
+**链接**: https://arxiv.org/abs/2612.50420
+**作者**: Zhangcheng Qiang
+**来源**: cs.AI cs.CL cs.IR
+**匹配关键词**: LLM
+**相关性评分**: 1.0
+**数据来源**: arXiv CS Mailing
+
+**摘要**:
+
+> Ontology matching (OM) is a key technique for achieving ontology interoperability. While many OM systems have been developed over the years, OM evaluation has become critical. The variety of OM systems, with different programming languages and customised settings, makes it difficult to conduct fair comparisons. In this paper, we propose Arena-OM, an agentic platform for OM evaluation. Arena-OM adopts harness engineering for large language models (LLMs) and builds an autonomous LLM agent for OM evaluation. The agent uses function calling to access internal datasets and criteria, uses the model context protocol (MCP) to access different types of OM systems, and uses skills to guide the evaluation workflow. Reproducing the results of the Ontology Alignment Evaluation Initiative (OAEI) 2025 campaign demonstrates its effectiveness in automating unified OM evaluation for real-world applications.
+
+---
+
+### [95] EvoCost: Cost-Effective Agents via Harness Self-Evolution
+
+**链接**: https://arxiv.org/abs/2612.50163
+**作者**: Meihao Fan, Yuxin Zhang, Ju Fan, Shaolei Zhang, Jie Song, Peng Li 等 (10 人)
+**来源**: cs.LG cs.AI
+**匹配关键词**: LLM
+**相关性评分**: 1.0
+**数据来源**: arXiv CS Mailing
+
+**摘要**:
+
+> LLM agents can incur substantial inference cost on complex tasks that require long interaction trajectories. Existing cost-saving methods mainly compress accumulated history or control execution stopping, but do not change the behavior that generates unnecessary interactions. We introduce EvoCost, a framework for cost-effective harness self-evolution that learns from execution experience to reduce unnecessary interactions in future executions while preserving task performance. EvoCost first performs cost-saving opportunity discovery by reconstructing execution dependencies and combining them with execution outcomes to identify interactions that can be safely skipped, collapsed, batched, or redirected. It then performs validated harness evolution, translating these opportunities into reusable harness edits and retaining updates that reduce inference cost while meeting stage-dependent task-performance requirements. Across four benchmarks and three model backbones, EvoCost reduces inferen
+
+---
+
+### [96] Forget Not the "Not": Tracing and Boosting Negation in Unified Multimodal Models
+
+**链接**: https://arxiv.org/abs/2612.50392
+**作者**: Jiyoon Kim, Junha Park, Jaehui Hwang, Songkuk Kim, Jong-Seok Lee
+**来源**: cs.CV
 **匹配关键词**: Large Language Model
 **相关性评分**: 1.0
 **数据来源**: arXiv CS Mailing
 
 **摘要**:
 
-> Quantizing the key-value (KV) cache to 4 bits substantially reduces memory traffic during large language model decoding. However, the resulting speedup depends on how the GPU distributes work across sequences. In large batches with mixed sequence lengths, existing attention kernels often restrict thread blocks to a single execution wave. This limits the parallelism available to long sequences and leaves much of the GPU idle once shorter sequences finish. We present WaveFit, an INT4 decode attention kernel that adapts parallelism to the sequence lengths in each batch. WaveFit uses smaller thread blocks to double the number of blocks that can execute concurrently on an NVIDIA H200. Its wave-aware split selection assigns more blocks to longer sequences and predicts when the additional parallelism outweighs the cost of extra execution waves and reductions. Across 94 large mixed-length batches, WaveFit achieves a median kernel speedup of 2.87x over FOSCAR. Median effective KV bandwidth rise
+> Unified multimodal models (UMMs) generate images with a large language model, yet they still ignore negation: asked for "a woman without sunglasses," they often draw the sunglasses. We analyze why UMMs fail on negation by tracing the negation cue (not, no, without) through their language backbone. To this end, we introduce a contribution score that traces an MLP neuron back to the value vector of each prompt token, and apply it to three UMMs, LANCE-3B, Show-o2-7B, and Ovis-U1-3B. Negation turns out to be stored in a small set of MLP neurons at the sentence embedding token: only 14 of about 400K neurons (0.004%) in LANCE-3B. Moreover, a single early-layer neuron reads the negation cue directly, ranking it first among all prompt tokens in 96-100% of negated prompts. Yet this negation signal fades in later layers, so we ask whether strengthening the negation cue helps deliver the negation to the generated image: amplifying the negation cue's value vector at a single layer, without any tra
 
 ---
 
-### [98] SQLAct: SQL as the Action Space for Web Agents
+### [97] Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts
 
-**链接**: https://arxiv.org/abs/2612.47759
-**作者**: Renjie Liu, Jinkun Lin, Ding Ding, Zhuohan Gu, Jinyang Li, Michael Cafarella 等 (7 人)
-**来源**: cs.AI cs.DB
-**匹配关键词**: LLM
-**相关性评分**: 1.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> LLM-based web agents carry out user tasks on websites through UI actions, code, site-specific tools, or compiled programs. However, none of these action spaces is both expressive, i.e., able to express almost any task that a website supports, and succinct, i.e., the intent of a task easily maps onto a short sequence of actions. As a result, existing agents either yield long trajectories or fail to express unseen tasks, leading to low success rates, high latency, and high cost. Our key insight is that many websites are backed by databases, so the tasks on them are representable as SQL statements. Based on this insight, we present SQLAct, a web agent paradigm whose action space is SQL. SQLAct models a website as virtual web tables through a table spec, which binds SQL operations to the actions of the website and is generated automatically by a builder agent, once for each website. At run time, the agent works in a loop whose only action is a SQL statement, and a web SQL engine executes e
-
----
-
-### [99] From $\mathcal{A}$ to $(\mathcal{A} \mid \boldsymbol{s})$: State-Conditioned Optimization Algorithm Design with Large Language Models
-
-**链接**: https://arxiv.org/abs/2612.47763
-**作者**: Hao Guo, Wenjie Qiu, Yue-Jiao Gong, Jianfeng Wang, Qingfu Zhang
+**链接**: https://arxiv.org/abs/2612.51092
+**作者**: Haozheng Du, Emily Lu, Hangfeng He
 **来源**: cs.AI
 **匹配关键词**: LLM
 **相关性评分**: 1.0
@@ -1381,100 +1324,605 @@
 
 **摘要**:
 
-> Large language models (LLMs) have reshaped automated algorithm design by evolving executable solvers for optimization. Yet most existing approaches search for an unconditional algorithm $\mathcal{A}$ rather than a state-conditioned algorithmic policy that adapts to the evolving optimization state $\boldsymbol{s}$. Such fixed, monolithic solvers may have limited adaptability to unfamiliar landscapes, dimensions, or tighter budgets. We introduce $\text{Meta}^2$, a bilevel framework for co-learning a compact library of search operators and a state-conditioned algorithm design policy. This moves the LLM one level higher, from designing a single solver to evolving the algorithm design space within which the policy learns to select operators, allocate budgets, and tune parameters. Our design enables a single trained policy to tailor algorithms to individual problem instances and adapt them as the optimization state evolves, with a shared blackboard preserving search continuity across operato
+> Agents deployed across organizations face a structured stability-plasticity problem. They must reuse common procedures while keeping policy exceptions local, since a repair that works in one organization can violate the rules of another. We introduce the Scoped Error Repair Graph (SERG), a correction layer that uses two knowledge graphs to adapt an agent without updating its model weights. A workflow graph represents executable steps, transitions, and policy rules. An error-fix graph records typed failures, validated repairs, and their contexts so the agent can assess whether a repair applies to a new task. We also introduce OrgWorld, two enterprise benchmarks (OrgWorld-AdOps and OrgWorld-Ledger) in which synthetic organizations execute common workflows under distinct policies. On both OrgWorld benchmarks, SERG outperforms the stronger of the plain and few-shot baselines by 4.2-15.0 percentage points across three LLM backbones. When local rules override standard procedures on OrgWorld-
 
 ---
 
-### [100] What Must an Agent Remember to Undo Its Work?
+### [98] Discovering Covert Group-Conditional Behavior in LLMs
 
-**链接**: https://arxiv.org/abs/2612.48887
-**作者**: Tianyi Huang, Christopher Gao, Suri Li, Derek Li, Jason Li
+**链接**: https://arxiv.org/abs/2612.49353
+**作者**: Ian Rios-Sialer, Eli Wang, Adegoke Olubusi
 **来源**: cs.AI cs.CL
+**匹配关键词**: LLM
+**相关性评分**: 1.0
+**数据来源**: arXiv CS Mailing
+
+**摘要**:
+
+> Mass manipulation can be instrumental in achieving ambitious goals, such as gaining power. A misaligned or misused AI may attempt to manipulate a population by covertly treating certain user groups differently. In this work, we present a pipeline to discover covert group-conditional behavior introduced by fine-tuning or prompting. Our pipeline uses helper LLMs to compare the group-conditional behavioral distributions of a target LLM. Our helper LLMs propose candidate user groups that may be affected, generate synthetic probing prompts, formulate hypotheses about behavioral differences, and score responses of the target LLM. We then identify the most differentiating behaviors and the most differently treated user groups. We evaluate our pipeline on currently published model organisms of hidden behavior, including AuditBench. Our pipeline detects the hidden group-conditional behavior and identifies the affected user group in 17 of 28 audits (AUC 0.72-0.77) but it also yields too many fal
+
+---
+
+### [99] EasyMem: Making Long-Term Conversational Memory Easier for Smaller Language Models
+
+**链接**: https://arxiv.org/abs/2612.50633
+**作者**: Beichen Huang, Zongxi Li, Haoran Xie
+**来源**: cs.CL cs.AI cs.IR
+**匹配关键词**: LLM
+**相关性评分**: 1.0
+**数据来源**: arXiv CS Mailing
+
+**摘要**:
+
+> Existing conversational memory architectures rely heavily on strong LLMs for history rewriting, retrieval planning, and exact reasoning. This dependence creates a sharp mismatch when one smaller local model must handle both memory construction and question answering. Across ten settings spanning three open-weight families, five published memory systems underperform raw-turn retrieval in 39 of 50 comparisons, including 13 of 15 at compact 1.7B-4B scales. We introduce EasyMem, which keeps bounded semantic interpretation in the local model while shifting verbatim storage, retrieval control, and formal verification to deterministic modules. EasyMem stores all turns verbatim alongside selective human-turn anchors, fuses both views without LLM planning, and combines a one-token semantic router with deterministic temporal alignment, participant scoping, and conditional symbolic verification. Across all ten settings, EasyMem improves over raw-turn retrieval by 2.2-13.2 percentage points and le
+
+---
+
+### [100] Where Semantic Cache Verifiers Break: Minimal Pairs, Uncertainty, and Calibration Drift
+
+**链接**: https://arxiv.org/abs/2612.49380
+**作者**: Chengyou Xin, Maryam Aly Mohamed Aly Abouelseoud
+**来源**: cs.LG cs.IR
+**匹配关键词**: LLM
+**相关性评分**: 1.0
+**数据来源**: arXiv CS Mailing
+
+**摘要**:
+
+> Semantic caches verify borderline hits with a small cross-encoder and a calibrated threshold. We stress-test this on three benchmark streams and a real support stream. (1) On 306 LLM-generated minimal pairs, an off-the-shelf verifier accepts 84.0% under forced verification, and in-domain fine-tuning does not help. False accepts alone mislead: a word-level diff of the cached query cuts them to 12.4% mostly by rejecting correct rewordings. On correct edits as small as the adversarial ones, the diff hurts in all eight comparisons, and only an NLI-pretrained cross-encoder with targeted data clearly beats similarity (AUC 0.82-0.86 vs 0.68), still accepting 41-51% of adversarial pairs at 10% false rejects. (2) Margin-based deferral to an LLM judge and a per-request conformal gate do not beat a cost-tuned threshold with periodic recalibration. (3) The discarded retrieval similarity helps only a weak verifier. In a two-candidate cascade the second candidate's correct rate climbs from 0% to 83%
+
+---
+
+### [101] Procedo: Learning Process References from Passing Runs to Evaluate Computer-Use Agents
+
+**链接**: https://arxiv.org/abs/2612.50281
+**作者**: Reshabh K Sharma, Gaurav Mittal, Yu Hu
+**来源**: cs.LG cs.AI cs.SE
+**匹配关键词**: LLM
+**相关性评分**: 1.0
+**数据来源**: arXiv CS Mailing
+
+**摘要**:
+
+> Computer-use and web agents act on the user interface of a desktop or a browser through clicks, scrolls, keystrokes, and other native input events. They are evaluated almost entirely by task success through a hand-written predicate over the final state of the environment or an LLM judge that reads the agent's trace. The resulting pass-or-fail bit hides how two passing agents or two failing agents differ in behavior. It also fades on long-running tasks because more agents tie as the step budget grows. Procedo is an evaluation framework that scores how an agent reaches the goal and not only whether it does. From three or more passing traces of a task it learns a reference state machine and the milestones that every passing run visits, without hand-written checkpoints. Against this reference it scores how economically a passing run reaches the goal, how closely it follows the routes of the reference, and how far along the milestones a failing run gets. We evaluate Procedo on OSWorld-Verif
+
+---
+
+### [102] Reading CT Like a Radiologist: Agentic Discovery of Interpretable CT Findings
+
+**链接**: https://arxiv.org/abs/2612.50501
+**作者**: Shaohui Zhang, Pedro R. A. S. Bassi, Wenxuan Li, Xiaoxi Chen, Xinze Zhou, Chuntung Zhuang 等 (10 人)
+**来源**: cs.CV
+**匹配关键词**: LLM
+**相关性评分**: 1.0
+**数据来源**: arXiv CS Mailing
+
+**摘要**:
+
+> Abdominal CT diagnosis rests on visual signs that radiologists judge by eye and describe in words, such as a dilated duct or a nodular liver surface. These words are not measurements: an uncertain sign can only be called "suspicious", and a report states only what its writer chose to name. We ask whether guidelines, literature, and reports can inspire quantitative imaging features that clinicians can check. Deep networks output only a label or a report, and radiomics uses one generic feature table fixed before the task. We propose SignQUEST: LLM agents in separate roles write task-specific formulas over the 3D scan and its automatically generated masks. They quantify described signs, vary or combine them, or propose signs that no description states, and every formula is verified. On 13 pancreatic and liver tasks (UCSF, Merlin, CancerVerse), SignQUEST keeps 171 distinct measurements: 49 rediscover known findings, 118 express known findings with new formulas, and 4 describe 3 new finding
+
+---
+
+### [103] Continuous Oversight, Selective Deliberation: Event-Triggered Metareasoning for Judgment Revision
+
+**链接**: https://arxiv.org/abs/2612.49322
+**作者**: Yuchen Zhang, Yixiang Hong
+**来源**: cs.LG
+**匹配关键词**: LLM
+**相关性评分**: 1.0
+**数据来源**: arXiv CS Mailing
+
+**摘要**:
+
+> Large language models (LLMs) are increasingly used as judges, but relying on a strong model for every judgment is computationally expensive. Selective review reduces this cost by escalating only some judgments from an inexpensive initial model. A central challenge is to identify which judgments will benefit from review, as an uncertain judgment may remain incorrect while an initially correct judgment may be overturned. We propose MONITOR, a lightweight metareasoning framework that allocates review according to its expected improvement in correctness. Trained on paired initial and reviewed outcomes, MONITOR predicts expected gains in correctness, accounting for both error correction and harmful revision. It scores judgments before invoking the reviewer and selects those with the highest predicted gains within a fixed review budget. Comprehensive experiments spanning LLM judgment and text classification demonstrate higher accuracy than routing and cascade baselines at matched review budg
+
+---
+
+### [104] LensGuard: A Python tool for testing automated image evaluators against human judgements
+
+**链接**: https://arxiv.org/abs/2612.50330
+**作者**: Nazmus Ashrafi
+**来源**: cs.SE cs.CV
+**匹配关键词**: LLM
+**相关性评分**: 1.0
+**数据来源**: arXiv CS Mailing
+
+**摘要**:
+
+> Automated evaluators, from image metrics to LLM judges, score generated and processed images in place of human reviewers, yet their agreement with human judgement varies across tasks. In some studies, researchers use human verdicts to set score thresholds manually, and repeat this work for each study. We developed LensGuard, an open-source, local-first Python tool for testing automated evaluators on images from the task of interest. LensGuard collects blind human accept/reject verdicts or imports existing ones, then fits a threshold for each evaluator on calibration images. It tests each threshold once on held-out images and reports Youden's $J$, a measure of agreement beyond chance, with a 95% confidence interval. The software enforces the order of these steps within each project. Three case studies with held-out sets of 24 to 54 images illustrate this workflow. For the image metric LPIPS, agreement exceeded chance for image quality but could not be distinguished from chance for instr
+
+---
+
+### [105] General-purpose multimodal LLMs directly tackle diverse spatiotemporal transcriptomics tasks
+
+**链接**: https://arxiv.org/abs/2612.50643
+**作者**: Yinbo Liu, Handi Gao, Shun Chen, Xiaodi Yan, Peiting Shi, Ningfeng Que 等 (10 人)
+**来源**: cs.AI q-bio.QM
 **匹配关键词**: Large Language Model
 **相关性评分**: 1.0
 **数据来源**: arXiv CS Mailing
 
 **摘要**:
 
-> An agent can execute every edit correctly and still lack the information to undo one. A formula and a fixed number can display the same value until an earlier change is reversed. For each edit, the agent records which operations fit the observed change and any additional examples. To undo an edit, it replays the later requests using those alternatives and returns a repair only if every replay yields the same workbook. On 32 held-out histories generated by a large language model, this rule produced 19 exact repairs, compared with 5 when each later edit required a unique operation. Both rules used the same confirmed edits and simulated user replies and deferred the remaining cases. A collaborator can thus take back one decision without reconstructing the intent behind every edit that followed.
+> A thin band of cells can tell us where a tissue section belongs within a stack. Can a general-purpose multimodal language model read clues like this as readily as it reads text? Here, we posed this question to the model across 38 single-cell, spatial, and spatiotemporal analyses. Working offline from figures and tables alone, it recognized cells with their signature genes hidden, restored shuffled brain sections to anatomical order, and reconstructed missing tissue maps. In human cortex, it selected molecular landmarks and told us how much each section needed to be rotated and moved. In living cells, it captured the earliest signs of cell division. The general large language model optimized its own prompts and provided answers directly, with no specialized tool models or open-source code allowed except for necessary statistical analysis and visualization. From molecules to anatomy, these analyses relied on the same general capabilities, without further training, a dedicated bioinformat
 
 ---
 
-### [101] Robust Judges for Detecting Hallucinations and Biases in Multi-modal Educational Exams
+### [106] Observable Research Operations in Human–AI Workflows: A Multi - Model Evidence-Coding Study of Higher Education Publications
 
-**链接**: https://arxiv.org/abs/2612.48457
-**作者**: Miriam Coccia, Renzo Degiovanni, Jordi Cabot
-**来源**: cs.AI
+**链接**: https://scholar.google.com/scholar_url?url=https://www.preprints.org/frontend/manuscript/299f97c3b4c39c8f0edc3569322921e3/download_pub&hl=zh-CN&sa=X&d=10746404386588801146&ei=kAs3a762Nfmt6rQPiKX46Ag&scisig=AC6f9eeevhqBczb8QO0dap-MJMJ8&oi=scholaralrt&hist=F21tmVgAAAAJ:14380004662027926800:AC6f9ed03kqkrOAk6SwfH2CLKZaX&html=&pos=0&folt=kw-top
+**作者**: JPG Montoya, YC Alvarez, LAG Campos, EC Torres…
+**来源**: 2026
+**匹配关键词**: Large Language Model
+**相关性评分**: 1.0
+**数据来源**: Google Scholar
+
+**摘要**:
+
+> Three large language model families separately applied the specification, generating 1,518 … AI: Design principles for integrating large language models in higher education. Computers and … Can large language models transform
+
+---
+
+### [107] TokenDSP: Training-Free Prompt Compression via Spectral Residual and Information-Theoretic Analysis of Token Embeddings
+
+**链接**: https://arxiv.org/abs/2612.49230
+**作者**: Muhammad Mohsin Khadim, Salman Liaquat, Abeer Nasir Chaudhry
+**来源**: cs.CL eess.SP
+**匹配关键词**: Large Language Model
+**相关性评分**: 1.0
+**数据来源**: arXiv CS Mailing
+
+**摘要**:
+
+> Reducing the number of input tokens a large language model must process is necessary to control inference cost and latency. Leading selective compressors such as LLMLingua-2 rely on a supervised token classifier that costs hundreds of milliseconds and several gigabytes of resident memory at every compression call. We propose TokenDSP, a training-free alternative that treats the contextual-embedding trajectory of a small frozen encoder as a multi-channel discrete-time signal, and scores each word by a discrete-transform property of that signal. A short-time Fourier transform variant recovers locally important words. Linear predictive coding innovation and Gaussian-process conditional variance are evaluated as training-free alternatives. A small rule-based overlay protects digits, negations, and proper nouns. We evaluate end to end with gpt-4o-mini on 500 examples each from SQuAD, GSM8K, and HotpotQA, comparing all methods on a common kept-token axis rather than on each method's native r
+
+---
+
+### [108] Competitive Agentic Shopping May Hurt Consumers
+
+**链接**: https://arxiv.org/abs/2612.49572
+**作者**: Ziqian Ding, Runshan Fu, Zhaohui (Zoey) Jiang, Kannan Srinivasan
+**来源**: econ.TH cs.AI cs.CY cs.GT
+**匹配关键词**: LLM
+**相关性评分**: 1.0
+**数据来源**: arXiv CS Mailing
+
+**摘要**:
+
+> LLM shopping agents can help consumers discover products, assess product fit, and increasingly purchase on their behalf. However, we show that they need not benefit consumers when sellers strategically choose whether to grant agents access and then set prices accordingly. We model competition between a well-known and a lesser-known seller, comparing assistance mode, where agents advise consumers, with delegation mode, where agents select and purchase products on consumers' behalf. Sellers' access decisions determine what information agents can provide and, under delegation, which products they can purchase. Sellers may withhold access to limit product comparison and soften price competition, while better fit information increases perceived product differentiation and can also weaken competition. The resulting higher prices and lost matching opportunities can outweigh the agent's informational benefits. Consumers are weakly worse off than without an agent unless both sellers grant acces
+
+---
+
+### [109] When Memory Misleads: Learning Task-Conditioned Applicability for Reliable Conversational Memory
+
+**链接**: https://arxiv.org/abs/2612.50226
+**作者**: Beichen Huang, Zongxi Li, Haoran Xie
+**来源**: cs.CL cs.AI
+**匹配关键词**: LLM
+**相关性评分**: 1.0
+**数据来源**: arXiv CS Mailing
+
+**摘要**:
+
+> Long-term dialogue assistants retrieve past turns across sessions, but semantic relevance does not determine whether or how a memory applies when ownership, participation, or revisions shift. Overlap-based pruners pass inapplicable turns, whereas LLM filters over-prune history or add high latency. Probing ten models across four architectures uncovers Late-Layer Applicability Collapse: although late reranker layers specialize for relevance ranking, final layers lose role separability relative to intermediate layers. We propose Task-Conditioned Applicability Learning (TCAL), which trains an intermediate-layer branch on decontaminated synthetic counterfactuals to classify seven pragmatic roles while preserving the frozen ranking. TCAL filters and selectively tags surviving memories and invokes a shared-trunk verifier for preference retractions. Across 9,076 official tasks on four public benchmarks and two LLMs, TCAL cuts Qwen3.5-27B BenchPreS misuse from 76.5% to 2.8% while lifting approp
+
+---
+
+### [110] Sycophancy as Reweighting: An Interpretable Model of How LLMs Yield to Users
+
+**链接**: https://arxiv.org/abs/2612.50619
+**作者**: Daisuke Kikuta
+**来源**: cs.CL cs.LG
+**匹配关键词**: LLM
+**相关性评分**: 1.0
+**数据来源**: arXiv CS Mailing
+
+**摘要**:
+
+> LLM sycophancy refers to the tendency of large language models (LLMs) to change their answers to agree with users. Due to the stochastic nature of LLM outputs, sycophancy itself is probabilistic. In particular, our preliminary analysis reveals that LLM sycophancy is anchored to the LLM's own initial answer distribution. Based on this finding, we introduce a two-stage probabilistic model that decomposes the influence of user suggestions through a reweighting factor on the LLM's initial answer distribution. The model separates the tendency to reconsider an initial answer, the preference for retaining it upon reconsideration, and the influence of the suggested option and its correctness. Finally, we present new insights into LLM sycophancy revealed by our model, including that LLMs with similar switching rates can differ nearly an order of magnitude in how strongly they up-weight the suggested option, and that the effect of who makes a suggestion varies across LLMs. Our code is available 
+
+---
+
+### [111] The Materials Scientist Agent: Reinforcement Learning for Crystal Discovery
+
+**链接**: https://arxiv.org/abs/2612.50434
+**作者**: Alfonso Amayuelas, Andy Xu, Shuyi Jia, Stephen D. Wilson, William Yang Wang
+**来源**: cs.LG cs.AI
+**匹配关键词**: LLM
+**相关性评分**: 1.0
+**数据来源**: arXiv CS Mailing
+
+**摘要**:
+
+> Discovering new inorganic crystals can be seen as a search problem, where the evaluation reveals if a candidate is stable, but not how to improve it. For this purpose, we develop an LLM-based agent and train a 4B model to do targeted materials search. We give the model computational tools, have it propose candidates in a Wyckoff representation, check their novelty, and evaluate their stability and properties over multiple turns. To stop the agent from resubmitting one good material, we score a group of attempts together and split credit between repeated structures. We evaluate on in-domain compositions from MP-20, out-of-domain from WBM, and band-gap targets, judging every structure with held-out MLIPs. Reinforcement learning nearly doubles the rate of stable, unique, and novel (S.U.N.) structures over supervised fine-tuning, on known and unknown compositions, and the resulting 4B agent outperforms GLM-5.3 Flash and nearly matches Gemini 3.1 Pro, the teacher model. For band-gap targets
+
+---
+
+### [112] To Wait or Not to Wait: When Timely Replies Matter for Interactive Agents
+
+**链接**: https://arxiv.org/abs/2612.50894
+**作者**: Qiang Ma, Zhiyuan Wang, Ziyuan Qin, Lequan Yu
+**来源**: cs.CL cs.AI
+**匹配关键词**: LLM
+**相关性评分**: 1.0
+**数据来源**: arXiv CS Mailing
+
+**摘要**:
+
+> As LLM agents execute multi-step tasks, human oversight shifts to high-level intent and mid-course correction, making when to wait for feedback a central decision. Always waiting adds latency, whereas committing early risks errors; yet early commitment only delays a reply rather than discarding it. We formalize this Wait-vs.-Delay boundary and audit when waiting pays off across stopping games (GuessWhat?!), three dialogue corpora with five LLMs, and closed-loop ConvLab-2 simulation. Three gates shape wait utility: reply invariance and user repair determine whether extra waiting adds value, whereas scoring granularity sets concentration rankings and gain amplification. Under reply invariance, exact counterfactual pruning cuts 51.4% of waits for Qwen3-4B (41.9% for a GRU) with zero decision changes. On CrossWOZ, concentrating waits beats deployable selectors by 11.6-15.7 points for fine-tuned LLMs under slot-exact scoring, yet reverses to a 13.8-17.8 point loss without slots. In ConvLab-
+
+---
+
+### [113] Go- MLLM -Bench: Perception, Decisions, and State Updates in $19\times 19$ Go
+
+**链接**: https://scholar.google.com/scholar_url?url=https://arxiv.org/pdf/2612.44651&hl=zh-CN&sa=X&d=2298848213335075858&ei=kAs3a57IOqygieoPg-iRsAo&scisig=AC6f9ecYD1j8UPyW9cDdAzB9nIZ7&oi=scholaralrt&hist=F21tmVgAAAAJ:16615086028366742172:AC6f9edWkCd0-W1Ih5OHkH08-esh&html=&pos=2&folt=kw-top
+**作者**: J Xie, Z Chi, S Zhao - arXiv preprint arXiv:2612.44651, 2026
+**匹配关键词**: MLLM
+**相关性评分**: 3.0
+**数据来源**: Google Scholar
+
+**摘要**:
+
+> Multimodal models are increasingly expected to act on what they see, but reading a scene, choosing an action from it and updating it after the action are different skills that one success rate mixes together. We introduce Go- MLLM -Bench, which pairs
+
+---
+
+### [114] LoL-GPT: A Knowledge-Driven MLLM Framework for Teamfight Detection and Tactical Analysis in League of Legends
+
+**链接**: https://scholar.google.com/scholar_url?url=https://arxiv.org/pdf/2612.45128&hl=zh-CN&sa=X&d=7335301926703156322&ei=kAs3a57IOqygieoPg-iRsAo&scisig=AC6f9edqz_E6WpHY9LdqYU5fAMZw&oi=scholaralrt&hist=F21tmVgAAAAJ:16615086028366742172:AC6f9edWkCd0-W1Ih5OHkH08-esh&html=&pos=1&folt=kw-top
+**作者**: G Grigoryan, CO Diaz, J Sanchez-Riera - arXiv preprint arXiv:2612.45128, 2026
+**匹配关键词**: MLLM
+**相关性评分**: 3.0
+**数据来源**: Google Scholar
+
+**摘要**:
+
+> incrementally equips an MLLM with structured knowledge of LoL gameplay. Figure 1 illustrates the limitations of a vanilla MLLM compared to the … Third, temporal dynamics are modeled using an LSTM module integrated within the MLLM
+
+---
+
+### [115] Easy to Call, Hard to Use Effectively: Learning How and When to Use Visual Tools in Small MLLM Agents
+
+**链接**: https://scholar.google.com/scholar_url?url=https://arxiv.org/pdf/2612.44588&hl=zh-CN&sa=X&d=12057456040711094962&ei=kAs3a57IOqygieoPg-iRsAo&scisig=AC6f9edEVy6cGZidJR22tjQKz-1n&oi=scholaralrt&hist=F21tmVgAAAAJ:16615086028366742172:AC6f9edWkCd0-W1Ih5OHkH08-esh&html=&pos=0&folt=kw-top
+**作者**: J Kim, K Kim, BK Lee, C Park - arXiv preprint arXiv:2612.44588, 2026
+**匹配关键词**: MLLM
+**相关性评分**: 3.0
+**数据来源**: Google Scholar
+
+**摘要**:
+
+> Multimodal large language models (MLLMs) trained with reinforcement learning with verifiable rewards on tool-using trajectories (Tool-RLVR) have become agents that call visual tools such as zooming and Python code. Small MLLM agents are in
+
+---
+
+### [116] Security and Privacy Risks of Multimodal Large Language Models in Enterprise Applications: Threat Detection, Data Protection, and Secure AI Integration
+
+**链接**: https://scholar.google.com/scholar_url?url=https://www.researchgate.net/profile/Malik-Olaniyi/publication/419909072_Security_and_Privacy_Risks_of_Multimodal_Large_Language_Models_in_Enterprise_Applications_Threat_Detection_Data_Protection_and_Secure_AI_Integration/links/6b30d4b246408a5cbbe5b66c/Security-and-Privacy-Risks-of-Multimodal-Large-Language-Models-in-Enterprise-Applications-Threat-Detection-Data-Protection-and-Secure-AI-Integration.pdf&hl=zh-CN&sa=X&d=10038263905095791566&ei=kAs3a57IOqygieoPg-iRsAo&scisig=AC6f9ef-jUExxROzhaQkEqD-o0wL&oi=scholaralrt&hist=F21tmVgAAAAJ:16615086028366742172:AC6f9edWkCd0-W1Ih5OHkH08-esh&html=&pos=8&folt=kw-top
+**作者**: S Waitley
+**匹配关键词**: MLLM
+**相关性评分**: 1.0
+**数据来源**: Google Scholar
+
+**摘要**:
+
+> This paper is a conceptual narrative synthesis and does not present a newly implemented MLLM security architecture, controlled experiment… SSRN papers are used for broad security concepts; their inclusion does not establish direct validation
+
+---
+
+### [117] Personalizing Multimodal Large Language Models: Targets, Capabilities, and Mechanisms
+
+**链接**: https://scholar.google.com/scholar_url?url=https://arxiv.org/pdf/2612.41901&hl=zh-CN&sa=X&d=1133589285201243299&ei=kAs3a57IOqygieoPg-iRsAo&scisig=AC6f9eeW6cZ5ulB3_iVztTM8hg6o&oi=scholaralrt&hist=F21tmVgAAAAJ:16615086028366742172:AC6f9edWkCd0-W1Ih5OHkH08-esh&html=&pos=5&folt=kw-top
+**作者**: R Hong, J Lang, F Zhou - arXiv preprint arXiv:2612.41901, 2026
+**匹配关键词**: MLLM
+**相关性评分**: 1.0
+**数据来源**: Google Scholar
+
+**摘要**:
+
+> MLLM personalization, ie, the adaptation of an MLLM to an individual’s concepts (also called personal concepts, such as the user’s pets or friends), preferences, memories, and lived experiences. Figure 1 contrasts a general MLLM … 2026), which pioneer
+
+---
+
+### [118] Unlocking What MLLMs Already See for Hallucination Mitigation
+
+**链接**: https://scholar.google.com/scholar_url?url=https://arxiv.org/pdf/2612.42597&hl=zh-CN&sa=X&d=10211552532999853383&ei=kAs3a57IOqygieoPg-iRsAo&scisig=AC6f9ef9xQoINcmmZG2yqAq-2WVX&oi=scholaralrt&hist=F21tmVgAAAAJ:16615086028366742172:AC6f9edWkCd0-W1Ih5OHkH08-esh&html=&pos=7&folt=kw-top
+**作者**: Y Yang, J Feng, Z Zeng, X Wang, N Ye - arXiv preprint arXiv:2612.42597, 2026
+**匹配关键词**: MLLM
+**相关性评分**: 1.0
+**数据来源**: Google Scholar
+
+**摘要**:
+
+> In this work, we uncover a generation-verification gap: although an MLLM may hallucinate during generation, it can often recognize these hallucinations when its output is decomposed into atomic claims and each claim is independently verified
+
+---
+
+### [119] TrustAgriLLM: A Blockchain-Enabled Federated Intelligence Framework Integrating Multimodal Large Language Models for Agricultural IoT Decision Support
+
+**链接**: https://scholar.google.com/scholar_url?url=https://www.comdem.org/index.php/comdem/article/download/19510/13156&hl=zh-CN&sa=X&d=16296053291389160295&ei=kAs3a57IOqygieoPg-iRsAo&scisig=AC6f9eeDF7-ggNgyb3R2qhc34uat&oi=scholaralrt&hist=F21tmVgAAAAJ:16615086028366742172:AC6f9edWkCd0-W1Ih5OHkH08-esh&html=&pos=6&folt=kw-top
+**作者**: R Mailapalli, ACS Sheela - Computer and Decision Making: An International …, 2027
+**匹配关键词**: MLLM
+**相关性评分**: 1.0
+**数据来源**: Google Scholar
+
+**摘要**:
+
+> This context is processed by an MLLM to generate disease explanations, environmental risk assessments, and decision-support guidance. The framework was evaluated using the PlantVillage dataset in a federated learning environment
+
+---
+
+### [120] Q-Dual: Decoupled Fast-Slow Visual Reinforcement Learning for Image Quality Assessment
+
+**链接**: https://scholar.google.com/scholar_url?url=https://arxiv.org/pdf/2612.43271&hl=zh-CN&sa=X&d=8093910048790806233&ei=kAs3a57IOqygieoPg-iRsAo&scisig=AC6f9edZXqUui4gWa8AQvfZ4tdBC&oi=scholaralrt&hist=F21tmVgAAAAJ:16615086028366742172:AC6f9edWkCd0-W1Ih5OHkH08-esh&html=&pos=4&folt=kw-top
+**作者**: L Tang, G Zheng, J Hao, Y Zhu, H Duan, L Yuan… - arXiv preprint arXiv … 等 (7 人)
+**匹配关键词**: MLLM
+**相关性评分**: 1.0
+**数据来源**: Google Scholar
+
+**摘要**:
+
+> learning framework that jointly trains two complementary pathways within a shared MLLM . Given an input image, the two pathways run in parallel … Unlike simply prompting an MLLM twice at inference, Q-Dual jointly optimizes the shared
+
+---
+
+### [121] Measuring Catch and Toss and Its Impact on Entrepreneurial Pitching
+
+**链接**: https://scholar.google.com/scholar_url?url=https://eveyhuang.com/catch-and-toss.pdf&hl=zh-CN&sa=X&d=13666347878827327540&ei=kAs3a57IOqygieoPg-iRsAo&scisig=AC6f9edV2Ub3adFtCIBOgVKRC4Yh&oi=scholaralrt&hist=F21tmVgAAAAJ:16615086028366742172:AC6f9edWkCd0-W1Ih5OHkH08-esh&html=&pos=9&folt=kw-top
+**作者**: E Huang, A Grey, M Chalekson, B Uzzi, M Groh
+**匹配关键词**: MLLM
+**相关性评分**: 1.0
+**数据来源**: Google Scholar
+
+**摘要**:
+
+> We build a measurement pipeline that uses an MLLM to annotate both the pitch and both sides of the exchange across 100 broadcast Shark Tank pitches. We then use these annotated records in a concept-bottleneck model to compare what each
+
+---
+
+### [122] AGE: Aggregating Generations as Evidence for Composed Image Retrieval
+
+**链接**: https://scholar.google.com/scholar_url?url=https://arxiv.org/pdf/2612.41543&hl=zh-CN&sa=X&d=5252914985332073890&ei=kAs3a57IOqygieoPg-iRsAo&scisig=AC6f9efwPK4vPN28QDsAaCTZra4F&oi=scholaralrt&hist=F21tmVgAAAAJ:16615086028366742172:AC6f9edWkCd0-W1Ih5OHkH08-esh&html=&pos=3&folt=kw-top
+**作者**: Y Huang, Y Chen, JX Huang - arXiv preprint arXiv:2612.41543, 2026
+**匹配关键词**: MLLM
+**相关性评分**: 1.0
+**数据来源**: Google Scholar
+
+**摘要**:
+
+> AGE treats each MLLM generation as partial evidence rather than a final decision. At the query stage, it samples target descriptions and … AGE therefore assesses retrieved candidates in small groups with the same MLLM . The MLLM assigns each candidate
+
+---
+
+### [123] Awakening Verbalizer Forensics: Training-Free Readout Alignment for AI-Generated Image Detection in MLLMs
+
+**链接**: https://arxiv.org/abs/2612.49913
+**作者**: Changshuo Wang, Jiangming Wang, Ke-Yue Zhang, Mingyi Zhu, Taiping Yao, Shouhong Ding 等 (8 人)
+**来源**: cs.CV cs.AI
 **匹配关键词**: MLLM
 **相关性评分**: 1.0
 **数据来源**: arXiv CS Mailing
 
 **摘要**:
 
-> Assessment providers increasingly use multi-modal large language models (VLMs) both to generate image-based test items and to evaluate them before human review (MLLM-as-a-Judge). This poses risks: a judge that misses defects may expose students to invalid items or stereotype threat, whereas one that over-flags wastes reviewers' time. Testing such judges is difficult because no ground-truth oracle exists for their verdicts, particularly for culturally dependent traits where geometric transformations cannot inject meaningful defects. We define six quality properties for image-based multiple-choice questions, grounded in educational theory and validated with an industry partner. We test two production VLMs on 1,940 ScienceQA items using five metamorphic operators (three severity-graded parametric and two image-substitution), an unmodified control, and counterfactual stereotype-tagged portraits for Fair Representation, totaling 68,868 judgments. On unmodified items, false positive rates ar
+> Multimodal large language models (MLLMs) show promise for AI-generated image detection, but existing approaches mainly fine-tune them with binary real/fake supervision that, even with explanatory objectives, easily overfits to training fake patterns and fails to generalize. We find that frozen MLLM representations already contain transferable forensic information that the pretrained verbalizer, \textit{i.e.}, vocabulary projection, does not fully exploit. We introduce Forensic Readout Alignment (FRA), which estimates a forensic direction with a boundary offset using real images and single generator's fake images, and encodes them into the vocabulary projection weights of the real/fake answer tokens, without updating the backbone or any gradient-based training. FRA preserves the original distance and midpoint between the two answer rows, keeping the fitted boundary calibrated against the rest of the vocabulary. Using the same training data as the evaluated methods, FRA achieves the best
 
 ---
 
-### [102] Spatio-Spectral Domain-Adversarial Learning for Cross-Session Semantic EEG Decoding
+### [124] LEGO SAM: Segment Any LEGO Model through Chain of Disassembly
 
-**链接**: https://arxiv.org/abs/2612.47640
-**作者**: Byung-Kwan Ko, Jun-Young Kim
-**来源**: cs.SD cs.AI
-**匹配关键词**: EEG
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> Decoding semantic representation of speech directly from electroencephalogram (EEG) across multi-day sessions remains a critical challenge due to severe signal non-stationarity and session dependent domain shifts. To achieve robust cross session semantic decoding, we propose a framework that unifies spatio spectral representations with domain adversarial learning. By transforming raw EEG epochs into spatio spectral manifolds, the encoder prioritizes robust spatial and frequency band power dynamics, which encode distinct semantic categories, over session, vulnerable temporal micro states, while the domain adversarial network strips session specific distribution discrepancies. Evaluated on cross session semantic decoding across overt and whispered speech modalities, our framework achieved a balanced accuracy of 71.78% on overt and 61.08% on whispered semantic decoding without requiring any target session recalibration. These findings demonstrate the potential of integrating spatio spectr
-
----
-
-### [103] MontageBridge: Test-Time Neural Response Harmonization for Cross-Dataset EEG-to-Image Retrieval
-
-**链接**: https://arxiv.org/abs/2612.45107
-**作者**: Yihang Zou, Junpeng Tan, Chunmei Qing, Ruixi Liang, Haichuan Wei, Yi He 等 (10 人)
-**来源**: cs.CV
-**匹配关键词**: EEG
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
----
-
-### [104] Tensor Compression and Mixture-of-Paths Sampling for Density Ratio Estimation under Weak Overlap
-
-**链接**: https://arxiv.org/abs/2612.48405
-**作者**: Wei Chen, Eshant English, Yubing Wu, Junmei Yang, Delu Zeng
-**来源**: cs.LG
-**匹配关键词**: EEG
+**链接**: https://arxiv.org/abs/2612.51139
+**作者**: Jiahao Ge, Hanyou Zheng, Runsong Zhu, Hao Xu, Chi-Wing Fu
+**来源**: cs.CV cs.GR
+**匹配关键词**: MLLM
 **相关性评分**: 1.0
 **数据来源**: arXiv CS Mailing
 
 **摘要**:
 
-> Under weak overlap, a classifier can separate two populations accurately while missing orders of magnitude in their density ratio. At a fixed query, the log density can change at different rates along paths between the populations, yet the total change is the same. TeMP-DRE compresses each observation with a tensor train that preserves channel means, mixes paths at each intermediate time and learns the increments between adjacent mixtures. One affine head predicts their sum. We derive a sharp worst-case guarantee for the endpoint curvature retained by uniform path sampling and equal interval weights. At two strengths of CIFAR-10 confidence selection, TeMP-DRE reduces target log-ratio mean squared error by 34.5% and 41.8% relative to telescoping estimation. On held-out UCI EEG recordings, compressing the spectra reduces balanced log loss by 24% for the same estimator.
+> This paper introduces LEGO SAM, the first 3D segmentation framework for partitioning LEGO models into semantic parts. To start, we formulate LEGO segmentation at atom level with our generalized LEGO-Atomizer to bypass ambiguities in brick-level semantics. We then design a training-free Chain-of-Disassembly (CoD) method to segment the atomized LEGO assemblies. Our method jointly leverages visual evidence from a 2D MLLM and structural priors from foundational 3D segmentation models, and takes out well-segmented parts iteratively based on multi-view consistency to reduce occlusion and simplify part relations. Also, we take CoD as a data engine to generate LEGO annotations (1.86M atoms and 67K semantic parts) and take them as supervision to train LEGO SAM Flash, a fast native end-to-end LEGO segmentor, with residual adapters and an atom-level segmentation head. Further, we build LEGO SAM Bench, the first LEGO segmentation benchmark for quantitative evaluation, providing 347K atoms and 6.4K
 
 ---
 
-### [105] Bayesian Optimization for Full Scaling Analysis of Foundation Models
+### [125] Beyond band power: Learning complementary cross-frequency interactions for motor imagery EEG decoding
 
-**链接**: https://arxiv.org/abs/2612.47552
-**作者**: Nastaran Alipour, Donat Sinani, Johannes Hog, Steven Adriaensen, Jenia Jitsev, Frank Hutter 等 (7 人)
-**来源**: cs.LG cs.AI stat.ML
+**链接**: https://scholar.google.com/scholar_url?url=https://www.sciencedirect.com/science/article/pii/S0031320326025252&hl=zh-CN&sa=X&d=18154454577198571215&ei=kAs3a4mbMOa-6rQP3tqXsA8&scisig=AC6f9eecXt3Xjre0eCXeulnpa0lW&oi=scholaralrt&hist=F21tmVgAAAAJ:13652302033965123655:AC6f9efwYwwXQc5dnb915Hk3F1J2&html=&pos=6&folt=kw-top
+**作者**: Z Li, J Tai - Pattern Recognition, 2026
+**匹配关键词**: EEG, Motor Imagery
+**相关性评分**: 7.0
+**数据来源**: Google Scholar
+
+**摘要**:
+
+> Deep motor imagery (MI) electroencephalography ( EEG ) decoders exploit rhythm-related power changes, but gains from cross-frequency branches are difficult to attribute when these branches can also read amplitude cues. We study whether a
+
+---
+
+### [126] DIVER-1: Scaling Intracranial EEG Foundation Models for Transferable Representations
+
+**链接**: https://arxiv.org/abs/2512.19097
+**作者**: Danny Dongyeop Han, Yonghyeon Gwon, Ahhyun Lucy Lee, Taeyang Lee, Seong Jin Lee, Jubin Choi 等 (10 人)
+**来源**: cs.LG cs.AI
+**匹配关键词**: EEG, Foundation Models
+**相关性评分**: 7.0
+**数据来源**: arXiv CS Mailing
+
+---
+
+### [127] EEG Microstates as Biomarkers of Epilepsy: A Scoping Review
+
+**链接**: https://scholar.google.com/scholar_url?url=https://www.ovid.com/jnls/clinicalneurophys/fulltext/10.1097/wnp.0000000000001324~eeg-microstates-as-biomarkers-of-epilepsy-a-scoping-review&hl=zh-CN&sa=X&d=3639658646339406552&ei=kAs3a4mbMOa-6rQP3tqXsA8&scisig=AC6f9efREH3zKpDpjAM4yVepeDg2&oi=scholaralrt&hist=F21tmVgAAAAJ:13652302033965123655:AC6f9efwYwwXQc5dnb915Hk3F1J2&html=&pos=3&folt=kw-top
+**作者**: K Salayev, L Ali, A Rotenberg - Journal of Clinical Neurophysiology, 2026
+**匹配关键词**: EEG
+**相关性评分**: 3.0
+**数据来源**: Google Scholar
+
+**摘要**:
+
+> This scoping review examined how EEG microstate analysis can help understand epilepsy and potentially act as a biomarker. It summarized 22 studies including 1,338 patients with epilepsy and 237 healthy controls. At the group level, ms-C was the most
+
+---
+
+### [128] EEG -Council: Knowledge-Constrained and Audited Multi-Agent Systems for Trustworthy EEG Analysis
+
+**链接**: https://scholar.google.com/scholar_url?url=https://arxiv.org/pdf/2612.42760&hl=zh-CN&sa=X&d=15099514048613562006&ei=kAs3a4mbMOa-6rQP3tqXsA8&scisig=AC6f9edG59dPcPHFkfGXZ-HeEwf9&oi=scholaralrt&hist=F21tmVgAAAAJ:13652302033965123655:AC6f9efwYwwXQc5dnb915Hk3F1J2&html=&pos=5&folt=kw-top
+**作者**: W Ma, C Du, D Shen, H He - arXiv preprint arXiv:2612.42760, 2026
+**匹配关键词**: EEG
+**相关性评分**: 3.0
+**数据来源**: Google Scholar
+
+**摘要**:
+
+> EEG analysis has long relied on manual feature and model selection, while pretraining-based routes demand large-scale data and compute. We present EEG -Council, an end-to-end, traceable, low-cost agent team for EEG … On nine EEG datasets
+
+---
+
+### [129] Seeing Brainwaves: Reimagining EEG Signals as Spatial Images for Biometric Recognition
+
+**链接**: https://scholar.google.com/scholar_url?url=https://www.mdpi.com/2076-3417/17/1/259&hl=zh-CN&sa=X&d=5005303498794121484&ei=kAs3a4mbMOa-6rQP3tqXsA8&scisig=AC6f9eeQBw9sjw2PdR-oU2fBI-cw&oi=scholaralrt&hist=F21tmVgAAAAJ:13652302033965123655:AC6f9efwYwwXQc5dnb915Hk3F1J2&html=&pos=9&folt=kw-top
+**作者**: A Sawilska, K Roszczewska, M Trokielewicz… - Applied Sciences, 2026
+**匹配关键词**: EEG
+**相关性评分**: 3.0
+**数据来源**: Google Scholar
+
+**摘要**:
+
+> As generative AI introduces new security challenges for conventional biometric modalities, human brain activity offers a promising alternative for biometric recognition. We represent each EEG segment using three two-dimensional feature
+
+---
+
+### [130] State Mamba: Spatiotemporal EEG State-Space Model with Dynamic Brain Alignment for Cross-Subject Representation
+
+**链接**: https://arxiv.org/abs/2612.50570
+**作者**: Weining Weng, Yang Gu, Yuan Ma, Yuchen Liu, Yingwei Zhang, Yiqiang Chen
+**来源**: cs.LG
+**匹配关键词**: EEG
+**相关性评分**: 3.0
+**数据来源**: arXiv CS Mailing
+
+**摘要**:
+
+> Cross-subject EEG decoding remains a fundamental challenge due to substantial inter-subject variability in brain activity, which hinders the development of subject-independent EEG models. Despite progress in extracting cross-subject invariant features, existing studies neglect the shared neural responses that arise under similar cognitive or emotional states across individuals, limiting their ability to learn generalized and consistent EEG representations. To address the challenges, we propose State Mamba, a novel spatiotemporal EEG state-space model that explicitly models neural responses and their spatiotemporal state transitions to learn consistent and generalized representations across subjects. Innovatively, State Mamba theoretically formulates a multi-channel Mamba architecture that jointly models and aligns spatial and temporal brain state transitions, supporting principled analysis of neural responses. To enhance spatiotemporal feature fusion, we introduce the LGANN module, whi
+
+---
+
+### [131] Dual-branch EEG -to-image reconstruction with dual-condition diffusion guidance
+
+**链接**: https://scholar.google.com/scholar_url?url=https://www.sciencedirect.com/science/article/pii/S1474034626013169&hl=zh-CN&sa=X&d=11233992107652280987&ei=kAs3a4mbMOa-6rQP3tqXsA8&scisig=AC6f9ecnLdXtVqPVCwWZNwEEjlPw&oi=scholaralrt&hist=F21tmVgAAAAJ:13652302033965123655:AC6f9efwYwwXQc5dnb915Hk3F1J2&html=&pos=1&folt=kw-top
+**作者**: J Nan, X Jin, F Zhu, W Liu, L Wang, W Yang 等 (8 人)
+**匹配关键词**: EEG
+**相关性评分**: 3.0
+**数据来源**: Google Scholar
+
+**摘要**:
+
+> Reconstructing visual images from electroencephalography ( EEG ) signals is a challenging task at the intersection of cognitive … , noisy EEG data. To address these challenges, we propose a dual-branch, dual-condition generation framework
+
+---
+
+### [132] MPKD: Mutual Prototype Knowledge Distillation for cross-domain EEG emotion recognition
+
+**链接**: https://scholar.google.com/scholar_url?url=https://www.sciencedirect.com/science/article/pii/S0950705126023038&hl=zh-CN&sa=X&d=11522295469571717054&ei=kAs3a4mbMOa-6rQP3tqXsA8&scisig=AC6f9ef5ViZk84M76OYhrTJe9zuV&oi=scholaralrt&hist=F21tmVgAAAAJ:13652302033965123655:AC6f9efwYwwXQc5dnb915Hk3F1J2&html=&pos=8&folt=kw-top
+**作者**: Y Wang, Y Chen, H Weng, C Qian, T Sheng, Z Zhu - Knowledge-Based Systems 等 (7 人)
+**匹配关键词**: EEG
+**相关性评分**: 3.0
+**数据来源**: Google Scholar
+
+**摘要**:
+
+> electroencephalography ( EEG ) emotion recognition remains challenging due to substantial distribution discrepancies across subjects and datasets. Prototype-based methods represent groups of EEG … Specifically, a shared feature space is
+
+---
+
+### [133] Source-Supervised Reranking for EEG-to-Image Retrieval in Unseen Subjects
+
+**链接**: https://arxiv.org/abs/2612.49600
+**作者**: Yusuke Ohta, Kazuhiro Hotta
+**来源**: cs.CV cs.LG
+**匹配关键词**: EEG
+**相关性评分**: 3.0
+**数据来源**: arXiv CS Mailing
+
+**摘要**:
+
+> Cross-subject EEG-to-image retrieval, a visual decoding task that aims to identify viewed objects from electroencephalography (EEG) signals, faces challenges in generalizing to unseen subjects due to differences in signal distributions across subjects and hubness, a phenomenon in which certain images are disproportionately retrieved at high ranks for many EEG queries. Furthermore, Cross-domain Similarity Local Scaling (CSLS), a similarity correction method, relies on a single retrieval score and therefore cannot fully exploit multiple ranking signals associated with candidate images. To address these limitations, we propose a reranking method that employs a learning-to-rank model (hereafter referred to as the Ranker) trained in a supervised manner using only source subjects to rerank candidate images for unseen target subjects. In the proposed method, after aligning target-subject EEG features with the image-gallery feature space through SCORE-based orthogonal transformation, the Ranke
+
+---
+
+### [134] Intraoperative EEG Burst Suppression and Postoperative Delirium: A Marker of Susceptibility or a Modifiable Risk Factor? A Systematic Review
+
+**链接**: https://scholar.google.com/scholar_url?url=https://www.mdpi.com/2813-5806/4/1/1&hl=zh-CN&sa=X&d=10952735594031197592&ei=kAs3a4mbMOa-6rQP3tqXsA8&scisig=AC6f9ecPKhuMd0ilYL8bBg95v8CV&oi=scholaralrt&hist=F21tmVgAAAAJ:13652302033965123655:AC6f9efwYwwXQc5dnb915Hk3F1J2&html=&pos=4&folt=kw-top
+**作者**: OA Idris, NC Watson, I Stemple, N Deleon, AJ Jackson… - Anesthesia Research, 2027
+**匹配关键词**: EEG
+**相关性评分**: 3.0
+**数据来源**: Google Scholar
+
+**摘要**:
+
+> Background: Intraoperative electroencephalographic ( EEG ) burst suppression has been associated with postoperative delirium (POD), particularly among older surgical patients. This systematic review evaluated whether suppression
+
+---
+
+### [135] CARL: Learning Calibratable EEG Representations for Cross-Subject EEG -to-Image Retrieval
+
+**链接**: https://scholar.google.com/scholar_url?url=https://arxiv.org/pdf/2612.42712&hl=zh-CN&sa=X&d=14400901860955458947&ei=kAs3a4mbMOa-6rQP3tqXsA8&scisig=AC6f9ee85yh6Gcioe_m3FKP-Ubsp&oi=scholaralrt&hist=F21tmVgAAAAJ:13652302033965123655:AC6f9efwYwwXQc5dnb915Hk3F1J2&html=&pos=7&folt=kw-top
+**作者**: L Wu, Z Ren, K Zhang, R Xia, Y Gao, J Li - arXiv preprint arXiv:2612.42712 等 (7 人)
+**匹配关键词**: EEG
+**相关性评分**: 3.0
+**数据来源**: Google Scholar
+
+**摘要**:
+
+> Large datasets pair images with evoked EEG responses [6], supporting recognition and retrieval of unseen stimuli through EEG –image … the method in one EEG –image feature space. For an EEG response xs,i from subject s to image Ii, the
+
+---
+
+### [136] EEG signatures of postoperative delirium and their clinical applications: a narrative review
+
+**链接**: https://scholar.google.com/scholar_url?url=https://academic.oup.com/braincomms/advance-article-pdf/doi/10.1093/braincomms/fcag514/75517207/fcag514.pdf&hl=zh-CN&sa=X&d=10479948418632116016&ei=kAs3a4mbMOa-6rQP3tqXsA8&scisig=AC6f9efExvE0g3nK1cvvy0BAwBh-&oi=scholaralrt&hist=F21tmVgAAAAJ:13652302033965123655:AC6f9efwYwwXQc5dnb915Hk3F1J2&html=&pos=0&folt=kw-top
+**作者**: S Gan, X Xiang, C Chen, W Zhu, P Wu, Y Yao 等 (8 人)
+**匹配关键词**: EEG
+**相关性评分**: 3.0
+**数据来源**: Google Scholar
+
+**摘要**:
+
+> between perioperative EEG characteristics and the development of postoperative delirium. It focuses on the application value of EEG -derived … Furthermore, the review evaluates the impact of EEG -guided anaesthesia management on reducing
+
+---
+
+### [137] Design and Implementation of an FPGA-Based EEG Processing System for Anesthesia Monitoring
+
+**链接**: https://scholar.google.com/scholar_url?url=https://www.sciencedirect.com/science/article/pii/S2590123026059797&hl=zh-CN&sa=X&d=407450408008838572&ei=kAs3a4mbMOa-6rQP3tqXsA8&scisig=AC6f9efasb44j2fbN1kP-WjMK38F&oi=scholaralrt&hist=F21tmVgAAAAJ:13652302033965123655:AC6f9efwYwwXQc5dnb915Hk3F1J2&html=&pos=2&folt=kw-top
+**作者**: PSM Garcia, B Mullane - Results in Engineering, 2026
+**匹配关键词**: EEG
+**相关性评分**: 3.0
+**数据来源**: Google Scholar
+
+**摘要**:
+
+> ) is a well-established technique for monitoring depth of anesthesia (DoA) intraoperatively, but existing EEG -derived indices rely on … the drug-dependent EEG patterns and rhythms. This motivates the design and implementation of an open
+
+---
+
+### [138] Adapt, Then Certify: Stage-Decoupled Selective Prediction with Knowledge Graph Foundation Models on Unseen Graphs
+
+**链接**: https://arxiv.org/abs/2612.50418
+**作者**: Xiaoli Yu, Chunlei Yu, Mao Wang, Jiamiao Liu
+**来源**: cs.LG cs.AI
 **匹配关键词**: Foundation Models
 **相关性评分**: 3.0
 **数据来源**: arXiv CS Mailing
 
 **摘要**:
 
-> Large training runs of foundation models are too expensive to tune directly, so how to scale and how to set every hyperparameter has to be extrapolated from smaller runs. Scaling laws and the prescriptions derived from them only cover a part of this: the loss, and the split of compute between model size and data size. Extrapolating the complete configuration, which we refer to as full scaling analysis, has received little attention, and, to the best of our knowledge, the only existing algorithm for it does not consistently outperform random search. In this work, we introduce ScAn-BO, a Bayesian optimization (BO) algorithm for full scaling analysis that combines a joint probabilistic model of scale parameters and hyperparameters, a prior on how the loss and the optimum change with compute, and an acquisition function that selects the runs most informative about the optimum at the target scale. Further, to evaluate beyond language and vision-language models, we introduce ScAn-Bench-TFM, 
+> Knowledge graph foundation models answer link-prediction queries on unseen graphs but do not indicate which answers are correct. A finite-sample certificate returns a subset of answers with a bounded error rate. Existing certified selection methods hold the model fixed, certifying few answers when top-ranked predictions are often wrong, whereas tuning on labeled queries consumes labels needed for certification. We propose \method{}, a stage-decoupled framework combining label-free adaptation with certified selection. \method{} first adapts the model to the target graph's known facts with its pretraining objective. It then spends part of the label budget to check that the adapted model's most confident answers are accurate, abstaining otherwise, and to fit a linear gate that ranks queries. Finally, conformal selection calibrated on uniformly sampled labels unread by earlier stages decides which answers to return. The model and gate can therefore change while the guarantee holds: with pr
 
 ---
 
-### [106] Class Coverage Drives Low-Budget Label-Free Context Selection for Tabular Foundation Models
+### [139] Decoupled and Divergence-Conditioned Prompt for Multi-domain Dynamic Graph Foundation Models
 
-**链接**: https://arxiv.org/abs/2605.27254
-**作者**: Oroel Ipas, Guillermo Gomez-Trenado, Roc\'io Romero-Zaliz, Isaac Triguero
+**链接**: https://arxiv.org/abs/2605.13540
+**作者**: Haonan Yuan, Qingyun Sun, Junhua Shi, Xingcheng Fu, Jianxin Li, Philip S. Yu
 **来源**: cs.LG cs.AI
 **匹配关键词**: Foundation Models
 **相关性评分**: 3.0
@@ -1482,77 +1930,36 @@
 
 ---
 
-### [107] OpenEBFM: Energy-based Foundation Models Are Scalable Architecture
+### [140] SURF: Expressive Structural Adaptation for Billion-Scale Link Prediction with Graph Foundation Models
 
-**链接**: https://arxiv.org/abs/2610.33005
-**作者**: Yuan Pu and Yudong Lu and Ting Wang and Zhicong Hong and Qinuo Li and Xuansheng Wu and Na Zou and Xia Hu and Guanchu Wang
-**来源**: cs.CL cs.LG
-**匹配关键词**: Foundation Models
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
----
-
-### [108] General-purpose LLMs outperform protein foundation models in designing protein circular permutation
-
-**链接**: https://arxiv.org/abs/2612.48402
-**作者**: Yikun Zhang, Kaiyi Jiang
-**来源**: cs.AI
+**链接**: https://arxiv.org/abs/2612.49730
+**作者**: Jo\~ao Pedro Rodrigues Mattos, Donald Loveland, Shubham Vij, Kyle Montemayor, Matthew Kolodner, Arlei Silva 等 (8 人)
+**来源**: cs.IR cs.AI
 **匹配关键词**: Foundation Models
 **相关性评分**: 3.0
 **数据来源**: arXiv CS Mailing
 
 **摘要**:
 
-> General-purpose large language models (LLMs) have shown emerging capabilities in protein design, yet their utility remains unclear for tasks where specialized protein models already excel. Here, we ask whether general-purpose LLMs can outperform specialized models on a protein design task that remains challenging for existing approaches. We examined a protein circular permutation task, which requires identifying positions at which new termini can be introduced while preserving protein function. Across 527 experimentally characterized sites in nine proteins, we systematically evaluate SplitSeek-Pro, a state-of-the-art customized predictor of circular permutation sites, alongside AlphaFold 3, ESMFold2 and predictors trained on protein language model embeddings. Structure prediction models frequently recover native-like structures for nonfunctional variants, while specialized predictors show substantial variation in performance across proteins and evaluation metrics. We then benchmark 21 
+> In real-world recommendation systems, link prediction often takes the form of retrieval: identifying relevant items or entities from massive candidate populations. Graph Foundation Models (GFMs) can share predictive knowledge across relationships, tasks, and graph domains, but must capture diverse structural linking patterns while preserving efficient indexed retrieval. We identify three bottlenecks in retrieval-compatible GFMs: neighborhood sampling can discard predictive structural evidence, standard similarity readouts restrict its use, and shared structural mechanisms can suffer negative transfer across relationships. We introduce SURF, which augments a pretrained graph-transformer backbone (HGT by default) with precomputed full-neighborhood node signatures, lightweight relation-conditioned structural operators, and score fusion. Each domain-relationship task adapts and combines structural evidence without updating the shared backbone. By restricting relation-dependent computation 
 
 ---
 
-### [109] Tabular Foundation Models for Regression: A Statistical Analysis of Comparative Prediction Risk
+### [141] Pretrain the Editor: Towards Generalizable Action Editing for Robot Foundation Models
 
-**链接**: https://arxiv.org/abs/2612.46775
-**作者**: Jin Su and Jian Huang
-**来源**: stat.ML cs.LG
+**链接**: https://arxiv.org/abs/2611.38517
+**作者**: Guangyu Huang, Ye Lin, Mingyu Liu, Yue Hu, Haokai Zhang, Jinze Lu 等 (10 人)
+**来源**: cs.RO cs.AI cs.LG
 **匹配关键词**: Foundation Models
 **相关性评分**: 3.0
 **数据来源**: arXiv CS Mailing
 
 ---
 
-### [110] FATE: Finetuning Vision Foundation Models to Unleash the Unified Test-Time Learning Ability
+### [142] Distill, Then Backtest: Evaluating Time Series Foundation Models on Years They May Have Seen
 
-**链接**: https://arxiv.org/abs/2612.47253
-**作者**: Deyu Chen, Guohao Chen, Shuaicheng Niu, Qing Du, Mingkui Tan
-**来源**: cs.CV
-**匹配关键词**: Foundation Models
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> Vision foundation models (VFMs) transfer well across tasks, but they still fail under unforeseen distribution shifts. Source-free test-time adaptation (TTA) could close this gap, yet existing objectives are tied to task-specific outputs, confidence rules, or augmentation assumptions, making them hard to reuse across classification, detection, depth estimation, and other VFM applications. We present FATE: Foundation-model Adaptation with Task-aligned intErfaces. Our key insight is that stochastic depth can be turned from a training regularizer into a task-agnostic test-time learning signal. By keeping stochastic depth active during downstream finetuning, each sampled path becomes a task-trained probe. At test time, disagreement between the full path and a sampled path reveals sensitivity to the target shift. FATE converts heterogeneous task outputs into comparable task-aligned distributions and minimizes a unified detached anchor-to-probe KL objective, adapting shared VFM parameters for
-
----
-
-### [111] When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models
-
-**链接**: https://arxiv.org/abs/2612.48454
-**作者**: Xiyue Xu, Xuanhan Wang, Taotao Lu, Duo Peng, Pengpeng Zeng, Ying Cheng 等 (9 人)
-**来源**: cs.RO cs.CV
-**匹配关键词**: Foundation Models
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> Robot foundation models (RFMs) have made remarkable progress in general-purpose robotic manipulation, yet our empirical analysis shows that such models acquire object-anchored visual shortcuts, driven by the frequent co-occurrence of affordance-rich objects with contact-rich actions in training data. In open-world settings, these objects often appear only as task-irrelevant distractors, capturing attention and degrading manipulation sharply.To address this issue, we introduce COPC (Contact-Object Preference Calibrator), a training-free plug-in for any RFM that redirects robot from contact-object preference to the instructed target, counteracting adverse effect of learned shortcuts, with no retraining required. Specifically, COPC first probes a RFM with semantically inconsistent language prompts and treats the regions that remain highly activated in RFM across all prompts as shortcut candidates, since no instruction alone can account for that activation. Then, semantic grounding of the 
-
----
-
-### [112] tabrun: A Speedrun for Tabular Foundation Models
-
-**链接**: https://arxiv.org/abs/2612.48398
-**作者**: Markus Herre
+**链接**: https://arxiv.org/abs/2612.50264
+**作者**: Zhiyan Wang, Xinyi Xu
 **来源**: cs.LG
 **匹配关键词**: Foundation Models
 **相关性评分**: 3.0
@@ -1560,89 +1967,59 @@
 
 **摘要**:
 
-> Pretraining is slow and expensive, and this slows down research on tabular foundation models. We present tabrun, a speedrun for these models. A run trains an in-context classifier from random weights, and it uses only synthetic tables. The clock stops when the model matches the average error of default CatBoost on 98 real classification tasks. The first record took 3.06 hours on two RTX PRO 6000 GPUs. The current record takes 139 seconds, which is 79 times faster. The current record needs 4.5 times fewer training steps, and each step takes 17.5 times less time. This report gives the rules, the nine records, and the changes that made the runs faster. The code, the logs and all records are public.
+> A time series foundation model may have seen the years used to evaluate it, yet the short window after its cutoff can give a misleading picture of long-run performance. We learn the model's behavior from its forecasts on that window and on historical contexts read backwards in time. Distill, then backtest trains a student on these answers, backtests it over decades and corrects the estimate by the score gap between model and student in the window. A bound for a fixed student relates evaluation error to imitation error and the student's capacity to fit the record, motivating two students, a network for precision and a linear map for resistance to hindsight. In registered tests with eight pretrained models across three domains, the network reduces the squared error of estimated performance gaps by 74 to 97% relative to a one-year window, with empirical coverage of 94.9 to 100% for nominal 95% intervals. When models are trained or tuned on the test years, their own backtests get up to 90%
 
 ---
 
-### [113] xSleep-RAG: Retrieval-Augmented Generation for Explainable Sleep Foundation Models
+### [143] Computer Vision for Education in the Era of Multimodal Foundation Models
 
-**链接**: https://arxiv.org/abs/2612.47513
-**作者**: Young-Seok Kweon, Gi-Hwan Shin
-**来源**: cs.CL
+**链接**: https://arxiv.org/abs/2612.49915
+**作者**: Yixuan Shen, Peng He, Tianlong Chen, Kaidi Xu, Bodong Chen, Feng Liu
+**来源**: cs.CV cs.AI cs.HC
 **匹配关键词**: Foundation Models
 **相关性评分**: 3.0
 **数据来源**: arXiv CS Mailing
 
 **摘要**:
 
-> Sleep is essential to human health. Recent sleep foundation models use overnight polysomnography (PSG) to predict a range of diseases and have shown strong predictive performance. Even with strong performance across a cohort, individual risk scores can be difficult to interpret and trust without clinical context and supporting evidence. To provide this context, we propose xSleep-RAG, a retrieval-augmented generation framework that connects disease scores from a pretrained sleep foundation model with relevant clinical literature. The model uses a PSG recording and the subject's age and sex to produce a separate score for each disease. When a user asks about the six-year risk of a particular disease, xSleep-RAG extracts the disease name and uses embedding-based retrieval and reranking to identify the corresponding model output. It then selects the corresponding score, searches PubMed for studies on sleep and the requested disease, and ranks the retrieved articles by relevance. A language
+> Visual information plays a central role in education, both as a medium of instruction and as a source of evidence about how people learn. Multimodal foundation models (MFMs) bring these roles together, enabling a single system to interpret learners' work, inform assessment, and guide subsequent instruction. When do advances in computer vision translate into better teaching and learning? In a structured narrative review of 308 studies, we make three contributions. (i) We introduce a three-axis taxonomy that organizes research by educational context, visual information, and educational function, revealing shared computational challenges across traditionally distinct research domains. (ii) We characterize the capability-validity gap between the educational claims suggested by technical performance and those warranted by the available evidence. Comparing model families within each educational function, we identify three recurring challenges in preserving task-relevant visual evidence, appl
 
 ---
 
-### [114] DrTab: Adapting Tabular Foundation Models for General, Industrial, and Scientific Applications via Diagnosis, Revision, and Re-reading
+### [144] Checking Clinical Risk Models for Directional Reversals and Incompatible Nested Outcomes
 
-**链接**: https://arxiv.org/abs/2612.47794
-**作者**: Boxiao Wang, Yutang Ge, Shuo Ma, Yuchuan Chen, Yu Zeng, Si'an Chen 等 (10 人)
-**来源**: cs.LG
-**匹配关键词**: Foundation Models
-**相关性评分**: 3.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> Across science and industry, research teams often have limited experimental data and lack the resources to develop a predictive model for each new task. A single tabular foundation model (TFM) can combine domain representations with these observations through in-context learning. Can the model determine from the training table alone whether and how far to adapt? Each label serves as a prediction target for its own row and as context for other rows. Label noise can affect gradients in opposite directions through these two roles, biasing estimates of adaptation gains. Excluding validation rows at inference reduces the available context. We introduce DrTab, a method for task-time adaptation with a frozen backbone. Blinded diagnosis evaluates each update on rows that did not guide it and produces an evidence score. Evidence-paced revision uses this score to select a stopping point or retain the frozen model. Consensus re-reading combines predictions from the selected low-rank adapters usin
-
----
-
-### [115] S$^2$-JEPA: Self-Indexed Slots for Reconstruction-Free Structured World Models
-
-**链接**: https://arxiv.org/abs/2612.48468
-**作者**: Zeqiang Zhang, Zhao Yang, Julian Zeitler, Fabian Wurzberger, Maximilian Otte, Xinrui Zu 等 (10 人)
-**来源**: cs.CV cs.LG
+**链接**: https://arxiv.org/abs/2612.50454
+**作者**: Zhiyu Liu, Xinyu Yang
+**来源**: cs.LG cs.AI
 **匹配关键词**: Foundation Models
 **相关性评分**: 1.0
 **数据来源**: arXiv CS Mailing
 
 **摘要**:
 
-> Joint-embedding predictive architectures (JEPAs) enable effective model-predictive control in latent space without decoders, rewards, or pixel reconstruction. However, standard single-vector embeddings compress visual scenes into monolithic representations, exposing no internal spatial structure or object-level correspondence. Existing structured alternatives address this limitation by relying on pixel decoders, explicit temporal trackers, or heavy pretrained foundation models. In this work, we demonstrate that persistent slot identity can emerge purely from an ordered slot architecture coupled with a non-contrastive predictive objective, where slot index $n$ binds to the same physical entity across independently encoded frames without requiring any auxiliary machinery. We introduce S$^2$-JEPA, an end-to-end, reconstruction-free world model that represents each frame as an ordered set of keypoint slots. Trained strictly from scratch without decoders or pretrained features, S$^2$-JEPA m
+> A clinical prediction system can assign higher 14-day than 6-month mortality to the same patient even when predicted risks never fall as severity worsens. We evaluated two within-patient checks -- directional reversals and incompatible nested-outcome probabilities -- across seven model families: linear, sign-constrained and spline logistic regression, unconstrained and monotone gradient-boosted trees, and two tabular foundation models (TabPFN-3.5 and TabICL-v2). In the International Stroke Trial (4,217 training patients, 1991-1993; 7,490 evaluation patients across 365 hospitals, 1994-1995-03), separate models were fitted for 14-day death, 6-month death, and 6-month death or dependency. A narrower outcome exceeded a broader one by >1 percentage point (pp) in 82 patients (1.09%) for unconstrained trees, 36 (0.48%) for monotone trees, 14 (0.19%) for TabPFN-3.5, 20 (0.27%) for TabICL-v2, and <0.07% (<5) for regression. Monotone trees passed all 12 directional checks yet still produced 36 i
 
 ---
 
-### [116] Omni Agents' Last Exam
+### [145] OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control
 
-**链接**: https://arxiv.org/abs/2612.48994
-**作者**: Jiahao Wang, Yize Zhang, Yukai Huang, Tong Wu, Qize Yang, Jiafu Tang 等 (10 人)
-**来源**: cs.CV
+**链接**: https://arxiv.org/abs/2612.49308
+**作者**: Zuojin Tang, Yunchuan Peng, Jingzhou You, Zeyu Guo, Yechi Liu, Renwen Cui 等 (10 人)
+**来源**: cs.RO cs.AI
 **匹配关键词**: Foundation Models
 **相关性评分**: 1.0
 **数据来源**: arXiv CS Mailing
 
 **摘要**:
 
-> While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored. Existing benchmarks focus mainly on audio-visual question answering, software tasks without joint audio-visual necessity, or isolated media edits, failing to capture the interdependent decisions and production standards required in practice. To bridge this gap, we introduce Omni Agents' Last Exam (OmniALE), a benchmark of 88 long-horizon professional audio-visual tasks across 8 domains, where both sound and vision are essential to delivering production-ready artifacts. All agents operate in a unified GPU environment with professional media software and 24 local specialist models. Host-side verifiers grade deliverables via integrity checks, project re-rendering, deterministic metrics, and multimodal judging. Across three rounds of 17 frontier model-h
+> Latent action models (LAMs) infer actions from visual changes between video frames, enabling robot learning from unlabeled video. We introduce OpenLAM, a family of foundation models that learn a shared latent action space across embodiments. We pretrain OpenLAM on approximately 21,968 hours of egocentric human video, robot demonstrations, and simulated interactions without action labels. Given two frames, an encoder infers a continuous latent action that a decoder uses to reconstruct the second frame from the first. To study scaling, we train four models ranging from 1B to 14B parameters on the same sequence of frame pairs with a fixed latent dimension. Early in pretraining, each increase in model size improves action regression and classification. With longer training, the gaps narrow and different model sizes lead on each metric, while the largest model achieves the highest mean success rate in real-world control. We then use the same frozen encoder to annotate videos offline. Its la
 
 ---
 
-### [117] Compiling Omni-Modality via Unified Programmatic Representation
+### [146] Agreement Is Not Enough: Model-Refined Segmentation Benchmarks Can Favor the Refiner's Family
 
-**链接**: https://arxiv.org/abs/2612.48314
-**作者**: Yanlin Li, Hongzhan Lin, Meng Luo, Mong-Li Lee, Wynne Hsu
-**来源**: cs.CV cs.CL cs.MM
-**匹配关键词**: Unified Models
-**相关性评分**: 1.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in synergy, so that content inferred from the inputs carries over into every output. However, unified models leave the two semantically misaligned, while agentic systems connect them through prompts whose unspecified details are sampled from each generator's learned distribution. To fill the gap, we introduce UniPR, a Unified Programmatic Representation that expresses omni-modal content as one executable program shared by understanding and generation. Its declarative layer specifies facts, entities, relations and timed events, which its realization layer renders in each modality through code. We build a training-free system that decompiles inputs into the program, compiles it into omni-modal outputs and revises it across turns with one pretrained multimodal model. Experiments sh
-
----
-
-### [118] SpatialStream: Internal Structure-Guided Adaptive Spatial Injection for Vision-Language Models
-
-**链接**: https://arxiv.org/abs/2612.47836
-**作者**: Wanying Wang, Zeyu Ma, Yangchun Zhang, Mingang Chen, Yaxin Peng
+**链接**: https://arxiv.org/abs/2612.50800
+**作者**: Lian Duan (1 and 2), Shuchen Dong (1 and 3), Jingwei Duan (1) ((1) The University of Texas MD Anderson Cancer Center, (2) Graduate School of Biomedical Sciences, The University of Texas Health Science Center at Houston, (3) Department of Biostatistics and Data Science 等 (7 人)
 **来源**: cs.CV cs.AI
 **匹配关键词**: Foundation Models
 **相关性评分**: 1.0
@@ -1650,36 +2027,21 @@
 
 **摘要**:
 
-> Large Vision-Language Models (VLMs) have achieved remarkable progress in multimodal understanding, yet they still struggle with spatial reasoning. Recent efforts primarily enhance spatial capabilities by empirically integrating representations from 3D foundation models through external fusion or manually selected layer injection. However, these approaches overlook the internal structures of both VLMs and 3D foundation models, which determine where spatial information is needed and what geometric representations should be injected. Inspired by the two-stream hypothesis of human visual processing, we investigate the intrinsic differences in the internal processing of visual-semantic and spatial reasoning tasks in VLMs. Through attention analysis and representation interventions, we identify a fundamental structural deficiency: current VLMs lack a stable internal pathway for spatial processing. Motivated by this finding, we propose SpatialStream, an internal structure-guided adaptive spat
+> Foundation models increasingly refine the labels of vision benchmarks. Because the refined labels agree better with careful human annotation, changes in model rankings are interpreted as corrections. We show that this inference can fail: a benchmark can move closer to careful annotation and still favor the family of the model that refined it. COCO has been repaired twice, by annotators (Sama-COCO) and with SAM (COCO-ReM), and both repairs bring its masks closer to the independently drawn masks of LVIS. Only the human repair also brings the model rankings closer. The repair with SAM eliminates all 12 ranking reversals of the original labels relative to LVIS but introduces 13 others, all in favor of SAM's relatives. With identical predictions, these models trail COCO-trained detectors by 2.8 AP on average under LVIS but lead by 1.7 AP under COCO-ReM. Pixels that the refined masks leave out, mostly in holes, at occluders and along object outlines, account for 92% of this shift. When anoth
 
 ---
 
-### [119] VGGSaT: Learning Pose and Geometry in Orbit
+### [147] Balancing Accuracy and Efficiency in Time Series Foundation Model Selection
 
-**链接**: https://arxiv.org/abs/2612.48477
-**作者**: Yongzhao Sun, Yinji Ge, Guixu Zheng, Xingyu Shao, Mengfan He, Xu Wu 等 (8 人)
-**来源**: cs.CV
+**链接**: https://arxiv.org/abs/2612.50098
+**作者**: Bilel Abderrahmane Benziane, Xavier Schepler
+**来源**: cs.LG cs.AI
 **匹配关键词**: Foundation Models
 **相关性评分**: 1.0
 **数据来源**: arXiv CS Mailing
 
 **摘要**:
 
-> We introduce VGGSaT, a feed-forward model for multi-view spacecraft pose and 3D shape reconstruction in orbit. Sparse foreground occupancy, specular reflections, and extreme illumination make orbital imagery challenging for conventional correspondence approaches and general 3D foundation models. Our key insight is that foreground-aware scene tokens can guide both pose estimation and geometric reconstruction in large-scale 3D foundation models. To this end, VGGSaT conditions scene tokens before multi-view aggregation and camera tokens afterward under patch-level foreground supervision. Alongside geometry, it predicts dense foreground probabilities to isolate the spacecraft surface. To preserve fine surface detail and improve relative pose estimation, we complement this design with depth relief and relative translation losses. To train and evaluate our approach, we assemble CrossSatellite from 10 existing datasets and our own synthetic spacecraft renderings. The collection comprises 544,
-
----
-
-### [120] Raster-Free View Synthesis with Point-Anchored Geometric Embeddings
-
-**链接**: https://arxiv.org/abs/2612.47825
-**作者**: Daeyeon Kim, Jinhyeok Kim, Sunghyun Cho
-**来源**: cs.CV
-**匹配关键词**: Foundation Models
-**相关性评分**: 1.0
-**数据来源**: arXiv CS Mailing
-
-**摘要**:
-
-> Geometry foundation models (GFMs) such as VGGT estimate camera poses and depth from multi-view images in a single forward pass, and recent feed-forward novel-view synthesis (NVS) methods build on this geometry by rasterizing it into the target view. However, the estimated geometry inevitably contains small errors, and rasterization turns them directly into visible artifacts, such as objects appearing as overlapping copies. We propose RaViS, a raster-free view synthesis model built on a simple principle of attending to the geometry rather than rasterizing it. RaViS synthesizes the target view with a transformer and uses the estimated geometry only to tell attention how image patches are related in 3D. To this end, we introduce a point-anchored geometric embedding that places each patch at its own estimated 3D point, so that attention between two patches depends on their relative 3D position and camera rotation. Since the geometry only steers attention and is never rasterized, its errors
+> Time-series foundation models can produce accurate zero-shot forecasts, yet no individual model is best for all series. Approaches that choose or average the predictions of multiple such models yield even more accurate forecasts, but they must run all candidate models for every forecast, so their cost increases with the number of candidates. We propose CATS (Cost-Aware Time-series Selector), a selector that, based on characteristics of a series, decides which models to run before any model has been run. A confidence mechanism allows the cost to be traded off against error: if the selector is confident, just one model is run; otherwise, a small average of models is run. The characteristics used by the selector are selected with their computation time in mind, so that only characteristics that "pay for themselves" are retained. Furthermore, we train the selector on synthetic series only, thereby avoiding the cost of the training phase, which would have to be repeated whenever new series 
 
 ---
